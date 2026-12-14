@@ -59,5 +59,9 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script src="flutter_bootstrap.js" async></script>
+  <script>
+    // offline: keep the app on the phone (see sakinah_sw.js)
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sakinah_sw.js');
+  </script>
 </body>
 </html>

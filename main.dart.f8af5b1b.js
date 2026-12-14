@@ -24398,7 +24398,7 @@ $iGl:1}
 A.ai7.prototype={
 $1(a){var s=A.cB().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"https://www.gstatic.com/flutter-canvaskit/95122026668d749d712dbdb069255e7385e5029f/":s)+a},
+return(s==null?"canvaskit/":s)+a},
 $S:73}
 A.J_.prototype={
 giR(){var s=this.b
