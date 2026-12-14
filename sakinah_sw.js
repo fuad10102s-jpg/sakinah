@@ -1,7 +1,7 @@
 'use strict';
 // Sakinah offline cache, registered by index.html (Flutter's own worker is deprecated and only
 // unregisters itself). Build with `flutter build web --no-web-resources-cdn --web-content-hash`,
-// then put the build time in place of 20261214161857 (a changed file makes browsers install the new worker)
+// then put the build time in place of 20261214163010 (a changed file makes browsers install the new worker)
 // and copy this file over flutter_service_worker.js too, in case Flutter's loader registers that one.
 //
 // - Install stays small and quick; once active, the engine (CanvasKit) and the hashed files of
@@ -11,7 +11,7 @@
 // - Everything else, and Google Fonts: cache first (hashed names change when a file changes).
 // - The Quran recitation (everyayah.com) is not stored: it needs the internet.
 
-const VERSION = '20261214161857';
+const VERSION = '20261214163010';
 const CACHE = 'sakinah-' + VERSION;
 const FRESH = /(\/|index\.html|flutter_bootstrap\.js|manifest\.json|version\.json|precache_manifest\.json)$/;
 const CORE = ['./', 'flutter_bootstrap.js', 'manifest.json', 'favicon.png', 'icons/Icon-192.png'];
