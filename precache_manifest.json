@@ -2,21 +2,21 @@
   "version": 1,
   "entries": [
     {
-      "url": "assets/AssetManifest.bc240d39.bin",
-      "hash": "bc240d39",
-      "size": 390,
+      "url": "assets/AssetManifest.0d0659a8.bin",
+      "hash": "0d0659a8",
+      "size": 306,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.bin.83378e3c.json",
-      "hash": "83378e3c",
-      "size": 522,
+      "url": "assets/AssetManifest.bin.fa01bbc1.json",
+      "hash": "fa01bbc1",
+      "size": 410,
       "urlHashed": true
     },
     {
-      "url": "assets/FontManifest.8a48a095.json",
-      "hash": "8a48a095",
-      "size": 396,
+      "url": "assets/FontManifest.e98c9dfb.json",
+      "hash": "e98c9dfb",
+      "size": 265,
       "urlHashed": true
     },
     {
@@ -26,21 +26,15 @@
       "urlHashed": true
     },
     {
-      "url": "assets/assets/fonts/Amiri-Bold.cfccb794.ttf",
-      "hash": "cfccb794",
-      "size": 413480,
+      "url": "assets/assets/fonts/Amiri-Bold.0f61fc89.ttf",
+      "hash": "0f61fc89",
+      "size": 78936,
       "urlHashed": true
     },
     {
-      "url": "assets/assets/fonts/Amiri-Regular.ab391c41.ttf",
-      "hash": "ab391c41",
-      "size": 431116,
-      "urlHashed": true
-    },
-    {
-      "url": "assets/assets/fonts/NotoNaskhArabic.67b5a525.ttf",
-      "hash": "67b5a525",
-      "size": 307592,
+      "url": "assets/assets/fonts/NotoNaskhArabic.7ee7ffea.ttf",
+      "hash": "7ee7ffea",
+      "size": 74980,
       "urlHashed": true
     },
     {
@@ -87,7 +81,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "0ca9dd64",
+      "hash": "04638a0a",
       "size": 14531,
       "urlHashed": false
     },
@@ -117,14 +111,14 @@
     },
     {
       "url": "index.html",
-      "hash": "bb9bb28e",
-      "size": 5138,
+      "hash": "31243ed1",
+      "size": 20295,
       "urlHashed": false
     },
     {
-      "url": "main.dart.1c79ceca.js",
-      "hash": "1c79ceca",
-      "size": 2939836,
+      "url": "main.dart.ba155d0b.js",
+      "hash": "ba155d0b",
+      "size": 2940077,
       "urlHashed": true
     },
     {
@@ -135,8 +129,8 @@
     },
     {
       "url": "sakinah_sw.js",
-      "hash": "697b7dd2",
-      "size": 4072,
+      "hash": "7cd3b9b9",
+      "size": 4775,
       "urlHashed": false
     },
     {
