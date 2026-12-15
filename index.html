@@ -41,7 +41,17 @@
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
   <!-- app colours while Flutter loads (no white flash) -->
   <style>html, body { background: linear-gradient(#EDE4D6, #D9C7A9); min-height: 100%; margin: 0; }
-    @media (prefers-color-scheme: dark) { html, body { background: linear-gradient(#231C16, #130F0B); } }</style>
+    @media (prefers-color-scheme: dark) { html, body { background: linear-gradient(#231C16, #130F0B); } }
+    #load { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 14px; padding: 24px; text-align: center; font: 600 15px -apple-system, system-ui, sans-serif; color: #7A6248; }
+    #load img { width: 88px; border-radius: 20px; }
+    #load i { width: 26px; height: 26px; border: 3px solid #8A553040; border-top-color: #A9693B; border-radius: 50%;
+      animation: turn 1s linear infinite; }
+    #load button { display: none; border: 0; border-radius: 22px; padding: 12px 24px; background: #8A5530; color: #fff;
+      font: inherit; }
+    @keyframes turn { to { transform: rotate(360deg); } }
+    @media (prefers-color-scheme: dark) { #load { color: #C9B79C; } }</style>
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
@@ -50,6 +60,44 @@
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
+  <!-- shown until the app draws its first frame -->
+  <div id="load">
+    <img src="icons/Icon-192.png" alt="">
+    <i></i>
+    <span>Opening Sakinah…<br>The first time takes a little longer.</span>
+    <button onclick="location.reload()">Try again</button>
+  </div>
+  <script>
+    (function () {
+      var box = document.getElementById('load');
+      function say(text, failed) {
+        if (!box) return;
+        box.querySelector('span').textContent = text;
+        box.querySelector('button').style.display = 'block';
+        if (failed) box.querySelector('i').style.display = 'none';
+      }
+      var slow = setTimeout(function () { say('The internet is slow. Still loading…'); }, 30000);
+      function failed() { say('Sakinah could not be loaded. Please check the internet.', true); }
+      addEventListener('error', function (e) { if (e.target && e.target.tagName === 'SCRIPT') failed(); }, true);
+      addEventListener('unhandledrejection', failed);
+      addEventListener('flutter-first-frame', function () {
+        clearTimeout(slow);
+        if (box) box.remove();
+        box = null;
+        // offline: keep the app on the phone (see sakinah_sw.js). Only now, so that it does not slow the start.
+        if (!('serviceWorker' in navigator)) return;
+        var sw = navigator.serviceWorker;
+        function send() {
+          if (!sw.controller) return;
+          sw.controller.postMessage(performance.getEntriesByType('resource').map(function (r) { return r.name; }));
+        }
+        sw.addEventListener('controllerchange', send); // first visit, or a new version has taken over
+        sw.register('sakinah_sw.js').then(send).catch(function () {});
+        setTimeout(send, 10000); // the letters load after the first frame
+        setTimeout(send, 40000);
+      });
+    })();
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
@@ -59,9 +107,5 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script src="flutter_bootstrap.js" async></script>
-  <script>
-    // offline: keep the app on the phone (see sakinah_sw.js)
-    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sakinah_sw.js');
-  </script>
 </body>
 </html>

@@ -2,21 +2,21 @@
   "version": 1,
   "entries": [
     {
-      "url": "assets/AssetManifest.5397760c.bin",
-      "hash": "5397760c",
-      "size": 334,
+      "url": "assets/AssetManifest.bc240d39.bin",
+      "hash": "bc240d39",
+      "size": 390,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.bin.542ba32c.json",
-      "hash": "542ba32c",
-      "size": 450,
+      "url": "assets/AssetManifest.bin.83378e3c.json",
+      "hash": "83378e3c",
+      "size": 522,
       "urlHashed": true
     },
     {
-      "url": "assets/FontManifest.b87ce10f.json",
-      "hash": "b87ce10f",
-      "size": 481,
+      "url": "assets/FontManifest.3d647a96.json",
+      "hash": "3d647a96",
+      "size": 396,
       "urlHashed": true
     },
     {
@@ -50,15 +50,15 @@
       "urlHashed": true
     },
     {
-      "url": "assets/fonts/MaterialIcons-Regular.227da013.otf",
-      "hash": "227da013",
-      "size": 6116,
+      "url": "assets/assets/quran.4ec974dd.txt",
+      "hash": "4ec974dd",
+      "size": 1366630,
       "urlHashed": true
     },
     {
-      "url": "assets/fonts/fallback/Roboto-Regular.79e85140.ttf",
-      "hash": "79e85140",
-      "size": 171676,
+      "url": "assets/fonts/MaterialIcons-Regular.ad5d9744.otf",
+      "hash": "ad5d9744",
+      "size": 8108,
       "urlHashed": true
     },
     {
@@ -74,78 +74,6 @@
       "urlHashed": true
     },
     {
-      "url": "canvaskit/canvaskit.js",
-      "hash": "4719b51c",
-      "size": 87031,
-      "urlHashed": false
-    },
-    {
-      "url": "canvaskit/canvaskit.wasm",
-      "hash": "f3c2ff16",
-      "size": 7315452,
-      "urlHashed": false
-    },
-    {
-      "url": "canvaskit/chromium/canvaskit.js",
-      "hash": "b836e30a",
-      "size": 86270,
-      "urlHashed": false
-    },
-    {
-      "url": "canvaskit/chromium/canvaskit.wasm",
-      "hash": "e269e717",
-      "size": 5463539,
-      "urlHashed": false
-    },
-    {
-      "url": "canvaskit/skwasm.js",
-      "hash": "02e82120",
-      "size": 63987,
-      "urlHashed": false
-    },
-    {
-      "url": "canvaskit/skwasm.wasm",
-      "hash": "eee8d996",
-      "size": 3612593,
-      "urlHashed": false
-    },
-    {
-      "url": "canvaskit/skwasm_heavy.js",
-      "hash": "545e678b",
-      "size": 64100,
-      "urlHashed": false
-    },
-    {
-      "url": "canvaskit/skwasm_heavy.wasm",
-      "hash": "7f038b46",
-      "size": 5232730,
-      "urlHashed": false
-    },
-    {
-      "url": "canvaskit/webparagraph/canvaskit.js",
-      "hash": "6a95972e",
-      "size": 76114,
-      "urlHashed": false
-    },
-    {
-      "url": "canvaskit/webparagraph/canvaskit.wasm",
-      "hash": "01f0337c",
-      "size": 3753480,
-      "urlHashed": false
-    },
-    {
-      "url": "canvaskit/wimp.js",
-      "hash": "7a8fd95f",
-      "size": 59634,
-      "urlHashed": false
-    },
-    {
-      "url": "canvaskit/wimp.wasm",
-      "hash": "ff8c68c4",
-      "size": 3605233,
-      "urlHashed": false
-    },
-    {
       "url": "favicon.png",
       "hash": "7441422e",
       "size": 633,
@@ -159,8 +87,8 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "a1ca4cbb",
-      "size": 14687,
+      "hash": "aea03ef4",
+      "size": 14531,
       "urlHashed": false
     },
     {
@@ -189,14 +117,14 @@
     },
     {
       "url": "index.html",
-      "hash": "94414095",
-      "size": 2753,
+      "hash": "bb9bb28e",
+      "size": 5138,
       "urlHashed": false
     },
     {
-      "url": "main.dart.8a8bc1cc.js",
-      "hash": "8a8bc1cc",
-      "size": 2563747,
+      "url": "main.dart.a311952d.js",
+      "hash": "a311952d",
+      "size": 2906216,
       "urlHashed": true
     },
     {
@@ -207,8 +135,8 @@
     },
     {
       "url": "sakinah_sw.js",
-      "hash": "c3e2ffe1",
-      "size": 3784,
+      "hash": "697b7dd2",
+      "size": 4072,
       "urlHashed": false
     },
     {
