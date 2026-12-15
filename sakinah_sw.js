@@ -1,7 +1,7 @@
 'use strict';
 // Sakinah offline cache, registered by index.html after the first frame (Flutter's own worker is deprecated
 // and only unregisters itself). Build with `flutter build web --web-content-hash`, then put the build time in
-// place of 20261215134424 (a changed file makes browsers install the new worker) and copy this file over
+// place of 20261215135416 (a changed file makes browsers install the new worker) and copy this file over
 // flutter_service_worker.js too: phones that opened the first version still have that one registered.
 //
 // - Everything the app has loaded (engine from www.gstatic.com, code, fonts) is sent here by index.html and
@@ -11,7 +11,7 @@
 // - Everything else: cache first (hashed names change when a file changes).
 // - The Quran recitation (everyayah.com) is not stored: it needs the internet.
 
-const CACHE = 'sakinah-20261215134424';
+const CACHE = 'sakinah-20261215135416';
 const FRESH = /(\/|index\.html|flutter_bootstrap\.js|manifest\.json|version\.json|precache_manifest\.json)$/;
 const CORE = ['./', 'flutter_bootstrap.js', 'manifest.json', 'favicon.png', 'icons/Icon-192.png'];
 const HOSTS = ['www.gstatic.com', 'fonts.gstatic.com', 'fonts.googleapis.com']; // engine and fonts
