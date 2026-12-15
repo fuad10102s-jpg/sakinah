@@ -53,7 +53,7 @@
       animation: turn 1s linear infinite; }
     #load button { display: none; border: 0; border-radius: 22px; padding: 12px 24px; background: #8A5530; color: #fff;
       font: inherit; }
-    #new { position: fixed; z-index: 9; bottom: calc(env(safe-area-inset-bottom) + 100px); left: 50%; transform: translateX(-50%);
+    .float { position: fixed; z-index: 9; bottom: calc(env(safe-area-inset-bottom) + 100px); left: 50%; transform: translateX(-50%);
       border: 0; border-radius: 22px; padding: 12px 22px; background: #6E8B4E; color: #fff; white-space: nowrap;
       font: 700 14px -apple-system, system-ui, sans-serif; box-shadow: 0 4px 14px #0006; }
     @keyframes turn { to { transform: rotate(360deg); } }
@@ -113,9 +113,10 @@
         }
         // a newer version is on the phone, ready for the next start
         sw.addEventListener('message', function (e) {
-          if (!e.data || !e.data.ready || e.data.ready === '20261215145436' || document.getElementById('new')) return;
+          if (!e.data || !e.data.ready || e.data.ready === '20261215152043' || document.getElementById('new')) return;
           var b = document.createElement('button');
           b.id = 'new';
+          b.className = 'float';
           b.textContent = 'New version ready · Update';
           b.onclick = function () { location.reload(); };
           document.body.appendChild(b);
@@ -126,6 +127,71 @@
         setTimeout(send, 10000); // the letters load after the first frame
         setTimeout(send, 40000);
       });
+    })();
+  </script>
+  <script>
+    // place and compass for the Qibla page (lib/qibla_web.dart)
+    window.qibla = (function () {
+      var heading, problem, timer, button, heard;
+      var type = 'ondeviceorientationabsolute' in window ? 'deviceorientationabsolute' : 'deviceorientation';
+      function turned(e) {
+        var degrees, weak = false;
+        if (typeof e.webkitCompassHeading === 'number') { // iPhone; below 0 = not known yet
+          if (e.webkitCompassAccuracy < 0) return;
+          degrees = e.webkitCompassHeading;
+          weak = e.webkitCompassAccuracy > 25;
+        } else if (e.absolute && typeof e.alpha === 'number') {
+          degrees = 360 - e.alpha;
+        } else {
+          return;
+        }
+        heard = true;
+        var side = screen.orientation ? screen.orientation.angle : window.orientation || 0;
+        if (heading) heading((degrees + side + 360) % 360, weak);
+      }
+      function listen() {
+        heard = false;
+        addEventListener(type, turned);
+        timer = setTimeout(function () { if (!heard && problem) problem('none'); }, 4000);
+      }
+      function ask() {
+        return DeviceOrientationEvent.requestPermission().then(function (r) {
+          if (button) button.remove();
+          button = null;
+          if (!problem) return; // the page was closed meanwhile
+          if (r === 'granted') listen(); else problem('denied');
+        });
+      }
+      return {
+        place: function (ok, no) {
+          if (!navigator.geolocation) return no();
+          navigator.geolocation.getCurrentPosition(
+            function (p) { ok(p.coords.latitude, p.coords.longitude); }, function () { no(); }, { maximumAge: 3600000, timeout: 20000 });
+        },
+        start: function (onHeading, onProblem) {
+          this.stop();
+          heading = onHeading;
+          problem = onProblem;
+          if (!window.DeviceOrientationEvent) return problem('none');
+          if (!DeviceOrientationEvent.requestPermission) return listen();
+          // iPhones allow the compass only from a tap on the page itself, unless it was allowed before
+          ask().catch(function () {
+            if (!problem || button) return;
+            problem('ask');
+            button = document.createElement('button');
+            button.className = 'float';
+            button.textContent = 'Turn on the compass';
+            button.onclick = function () { ask().catch(function () { if (problem) problem('denied'); }); };
+            document.body.appendChild(button);
+          });
+        },
+        stop: function () {
+          removeEventListener(type, turned);
+          clearTimeout(timer);
+          if (button) button.remove();
+          heading = problem = button = null;
+        }
+      };
     })();
   </script>
   <!-- flutter_bootstrap.js, written here to save a trip to the server -->
@@ -170,7 +236,7 @@ addEventListener("message", eventListener);
     if (!window._flutter) {
   window._flutter = {};
 }
-_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.3b14fd59.js"},{}],"assetManifest":"AssetManifest.bin.fa01bbc1.json","fontManifest":"FontManifest.e98c9dfb.json","extraAssets":{"NOTICES":"NOTICES.8154901c","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.b75370c7.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.e98c9dfb.json","AssetManifest.bin":"AssetManifest.0d0659a8.bin"}};
+_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.a58b7780.js"},{}],"assetManifest":"AssetManifest.bin.fa01bbc1.json","fontManifest":"FontManifest.a3d0e251.json","extraAssets":{"NOTICES":"NOTICES.8154901c","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.5343b9c8.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.a3d0e251.json","AssetManifest.bin":"AssetManifest.0d0659a8.bin"}};
 
     // No serviceWorkerSettings: Flutter's own worker would fight with sakinah_sw.js and delay the start by up to 4 s.
     _flutter.loader.load();
