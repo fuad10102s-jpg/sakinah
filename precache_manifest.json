@@ -2,20 +2,20 @@
   "version": 1,
   "entries": [
     {
-      "url": "assets/AssetManifest.bin.783753b4.json",
-      "hash": "783753b4",
-      "size": 490,
+      "url": "assets/AssetManifest.0cb0fa34.bin",
+      "hash": "0cb0fa34",
+      "size": 574,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.c1951994.bin",
-      "hash": "c1951994",
-      "size": 366,
+      "url": "assets/AssetManifest.bin.2fee8775.json",
+      "hash": "2fee8775",
+      "size": 770,
       "urlHashed": true
     },
     {
-      "url": "assets/FontManifest.aedcf9d8.json",
-      "hash": "aedcf9d8",
+      "url": "assets/FontManifest.c8236e7e.json",
+      "hash": "c8236e7e",
       "size": 265,
       "urlHashed": true
     },
@@ -56,9 +56,27 @@
       "urlHashed": true
     },
     {
-      "url": "assets/fonts/MaterialIcons-Regular.ce13ccc4.otf",
-      "hash": "ce13ccc4",
-      "size": 15280,
+      "url": "assets/assets/sounds/right.2f2505b8.wav",
+      "hash": "2f2505b8",
+      "size": 26504,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/sounds/tick.e772c61c.wav",
+      "hash": "e772c61c",
+      "size": 2248,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/sounds/wrong.2a3b4c5f.wav",
+      "hash": "2a3b4c5f",
+      "size": 24298,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/MaterialIcons-Regular.bbd44f80.otf",
+      "hash": "bbd44f80",
+      "size": 15384,
       "urlHashed": true
     },
     {
@@ -87,7 +105,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "bd991fed",
+      "hash": "f5198a7f",
       "size": 14531,
       "urlHashed": false
     },
@@ -117,14 +135,14 @@
     },
     {
       "url": "index.html",
-      "hash": "226bbe17",
-      "size": 31807,
+      "hash": "2d721186",
+      "size": 32459,
       "urlHashed": false
     },
     {
-      "url": "main.dart.df89d60f.js",
-      "hash": "df89d60f",
-      "size": 3284953,
+      "url": "main.dart.af108ad5.js",
+      "hash": "af108ad5",
+      "size": 3288897,
       "urlHashed": true
     },
     {
