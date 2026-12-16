@@ -1,0 +1,730 @@
+@phrases
+# First words | Erayada ugu horreeya
+How are you doing? | Sidee tahay?
+I'm doing well. | Waan fiicanahay.
+What do you mean? | Maxaad ula jeeddaa?
+Let me know. | Ii soo sheeg.
+Let me think. | Aan ka fikiro.
+Take your time. | Ha degdegin.
+Don't worry. | Ha walwalin.
+It depends. | Waxay ku xiran tahay.
+I have no idea. | Wax fikrad ah kama hayo.
+That makes sense. | Taasi waa macquul.
+Nice to meet you. | Waan ku faraxsanahay inaan kula kulmo.
+What's your name? | Magacaa?
+Where are you from? | Xaggee ka timid?
+Where do you live? | Xaggee ku nooshahay?
+What do you do? | Maxaad qabataa?
+How have you been? | Sidee ahayd beryahan?
+Long time no see. | Muddo dheer isma aynaan arag.
+Good to see you again. | Waan ku faraxsanahay inaan mar kale ku arko.
+See you later. | Mar dambe ayaan is arki doonnaa.
+Have a nice day. | Maalin wanaagsan.
+Can you help me? | Ma i caawin kartaa?
+Could you explain this? | Ma ii sharxi kartaa tan?
+Please speak slowly. | Fadlan si tartiib ah u hadal.
+Could you say that again? | Ma ku celin kartaa taas?
+I don't understand. | Ma fahmin.
+How do you say this in English? | Sidee tan loogu yiraahdaa Ingiriisi?
+What does this word mean? | Eraygan muxuu ka dhigan yahay?
+Can you show me? | Ma i tusi kartaa?
+I need some help. | Waxaan u baahanahay caawimo.
+Thanks for your help. | Waad ku mahadsan tahay caawimadaada.
+# About yourself | Is-barasho
+My name is Ahmed. | Magacaygu waa Axmed.
+I'm from Somalia. | Waxaan ka imid Soomaaliya.
+I live in Mogadishu with my family. | Waxaan Muqdisho kula noolahay qoyskayga.
+I'm thirty years old. | Soddon jir ayaan ahay.
+I'm married and I have two children. | Waan guursaday, laba carruur ah ayaana leeyahay.
+I work as a teacher. | Waxaan u shaqeeyaa macallin ahaan.
+I speak Somali and a little English. | Waxaan ku hadlaa Soomaali iyo Ingiriisi yar.
+I started learning English this year. | Sannadkan ayaan bilaabay barashada Ingiriisiga.
+I like football and reading. | Waxaan jeclahay kubadda cagta iyo akhriska.
+In my free time, I visit my friends. | Waqtiga firaaqada, saaxiibbaday ayaan booqdaa.
+# Every day | Maalin walba
+I just woke up. | Hadda ayaan soo toosay.
+I'm getting ready. | Waan is diyaarinayaa.
+I'm on my way. | Waan soo socdaa.
+I'm running late. | Waan soo daahayaa.
+I'll be there soon. | Dhawaan ayaan halkaas iman doonaa.
+I'm going to work. | Waxaan aadayaa shaqada.
+I'm taking a break. | Waxaan qaadanayaa nasasho.
+I'm a little tired. | Wax yar ayaan daalanahay.
+I'm going home. | Waxaan aadayaa guriga.
+See you tomorrow. | Berri ayaan is arki doonnaa.
+# Feelings and opinions | Dareen iyo aragti
+I think so. | Sidaas ayaan u malaynayaa.
+I don't think so. | Sidaas uma malaynayo.
+I agree with you. | Waan kugu raacsanahay.
+I'm not sure. | Ma hubo.
+In my opinion... | Aragtidayda...
+That's a good idea. | Taasi waa fikrad wanaagsan.
+I'm really happy. | Aad ayaan u faraxsanahay.
+I'm a bit worried. | Wax yar ayaan walwalsanahay.
+I feel much better. | Hadda aad ayaan uga roonahay.
+I'm proud of you. | Waan kugu faanayaa.
+By the way... | Intaanan illoobin...
+To be honest... | Run ahaantii...
+As far as I know... | Inta aan ogahay...
+That's not what I meant. | Taasi ma aha waxa aan ula jeeday.
+What do you think? | Maxaad ka qabtaa?
+It doesn't matter. | Dhib ma leh.
+That's up to you. | Adiga ayay kugu xiran tahay.
+I couldn't agree more. | Si buuxda ayaan kugu raacsanahay.
+# Asking questions | Su'aalo weydiin
+What time is it? | Saacaddu waa immisa?
+What are you doing? | Maxaad samaynaysaa?
+Who is that? | Qofkaasi waa kuma?
+Whose phone is this? | Taleefankan yaa leh?
+Which one do you want? | Midkee ayaad rabtaa?
+Why are you late? | Maxaad u soo daahday?
+When does it start? | Goorma ayay bilaabmaysaa?
+How often do you go there? | Immisa jeer ayaad halkaas tagtaa?
+How many people are there? | Immisa qof ayaa jooga?
+How much time do we have? | Waqti intee le'eg ayaan haysannaa?
+Can I ask you something? | Wax ma ku weydiin karaa?
+Is everything okay? | Wax walba ma hagaagsan yihiin?
+# Daily life | Nolol maalmeed
+I have to wake up early. | Waa inaan goor hore soo tooso.
+I want to drink some water. | Waxaan rabaa inaan biyo cabbo.
+I need to make breakfast. | Waxaan u baahanahay inaan quraac diyaariyo.
+I need to get dressed. | Waxaan u baahanahay inaan dharka xirto.
+I want to take a shower. | Waxaan rabaa inaan qubaysto.
+I need to wash my face. | Waxaan u baahanahay inaan wejigayga dhaqo.
+I forgot to brush my teeth. | Waxaan illoobay inaan ilkahayga cadaydo.
+I have to leave the house. | Waa inaan guriga ka baxo.
+I don't want to get out of bed. | Ma doonayo inaan sariirta ka kaco.
+I'd like to make tea. | Waxaan jeclaan lahaa inaan shaah kariyo.
+I should probably clean the room. | Waxaa habboon inaan qolka nadiifiyo.
+I need to take a short break. | Waxaan u baahanahay inaan nasasho gaaban qaato.
+Did you forget to turn off the lights? | Ma illowday inaad nalalka damiso?
+Could you please close the door? | Fadlan, ma awooddaa inaad albaabka xirto?
+May I open the window? | Ma ii bannaan tahay inaan daaqadda furo?
+I have to do the laundry. | Waa inaan dharka dhaqo.
+I'm planning to cook dinner. | Waxaan qorshaynayaa inaan casho kariyo.
+I remembered to set an alarm. | Waxaan xusuustay inaan saacad digniin ah dejiyo.
+Can you wash the dishes? | Ma awooddaa inaad weelka dhaqdo?
+I should probably go to bed early. | Waxaa habboon inaan goor hore seexdo.
+# In a shop | Dukaanka
+How much is this? | Immisa ayay tani joogtaa?
+That's too expensive. | Taasi aad ayay qaali u tahay.
+Do you have a cheaper one? | Ma haysaa mid ka jaban?
+I'm just looking. | Kaliya waan eegayaa.
+I'll take it. | Waan qaadanayaa.
+Can I pay by card? | Kaarka ma ku bixin karaa?
+Do you have any change? | Ma haysaa lacag sarif ah?
+Can I get a receipt? | Ma heli karaa rasiid?
+Is there a discount? | Qiimo dhimis ma jirtaa?
+That's all, thank you. | Intaas ayaa igu filan, mahadsanid.
+# Shopping and money | Wax iibsasho iyo lacag
+I need to buy some groceries. | Waxaan u baahanahay inaan raashin soo iibsado.
+I'd like to exchange the shirt. | Waxaan jeclaan lahaa inaan shaarka beddelo.
+I want to return the item. | Waxaan rabaa inaan shayga celiyo.
+I forgot to ask for a receipt. | Waxaan illoobay inaan rasiid codsado.
+Do I have to pay in cash? | Ma qasab baa inaan lacag caddaan ah ku bixiyo?
+I should probably compare the prices. | Waxaa habboon inaan qiimayaasha isbarbardhigo.
+I'd like to choose a different color. | Waxaan jeclaan lahaa inaan midab kale doorto.
+I need to check the price. | Waxaan u baahanahay inaan qiimaha hubiyo.
+May I try on the shoes? | Ma ii bannaan tahay inaan kabaha tijaabiyo?
+I've decided to order the product. | Waxaan go'aansaday inaan alaabta dalbado.
+I should probably set a budget. | Waxaa habboon inaan miisaaniyad dejiyo.
+I forgot to pay the bill. | Waxaan illoobay inaan biilka bixiyo.
+I need to withdraw some money. | Waxaan u baahanahay inaan lacag la baxo.
+When are you going to transfer the money? | Goormaad doonaysaa inaad lacagta wareejiso?
+I want to check the balance. | Waxaan rabaa inaan haraaga hubiyo.
+I'm trying to save some money. | Waxaan isku dayayaa inaan lacag kaydsado.
+May I ask for a discount? | Ma ii bannaan tahay inaan qiimo dhimis codsado?
+I want to cancel the order. | Waxaan rabaa inaan dalabka baajiyo.
+I'm planning to visit the market. | Waxaan qorshaynayaa inaan suuqa tago.
+# Yesterday and before | Shalay iyo wixii hore
+I woke up late this morning. | Saaka goor dambe ayaan soo toosay.
+I went to the market yesterday. | Shalay suuqa ayaan tagay.
+I saw him last week. | Toddobaadkii hore ayaan arkay isaga.
+We had dinner together. | Waan wada cashaynay.
+She called me an hour ago. | Saacad ka hor ayay i soo wacday.
+I didn't go to work on Monday. | Isniintii shaqada ma aadin.
+Did you sleep well? | Si fiican ma u seexatay?
+What did you do yesterday? | Maxaad samaysay shalay?
+I lost my phone. | Taleefankayga ayaa iga lumay.
+I have finished my work. | Shaqadaydii waan dhammeeyay.
+Have you eaten? | Wax ma cuntay?
+I've never been to Nairobi. | Weligay Nayroobi ma tagin.
+# The way | Jidka
+Where is the nearest bus stop? | Xaggee ku taallaa meesha baska ugu dhow?
+How can I get there? | Sideen halkaas ku tagi karaa?
+Is it far from here? | Meeshan ma ka fog tahay?
+Go straight ahead. | Toos u soco.
+Turn left. | Bidix u leexo.
+Turn right. | Midig u leexo.
+I'm looking for this address. | Waxaan raadinayaa cinwaankan.
+How long does it take? | Intee ayay qaadanaysaa?
+I'm lost. | Waan lumay.
+Have a safe trip. | Safar nabad ah.
+# Food | Cunto
+Are you ready to order some food? | Diyaar ma u tahay inaad cunto dalbato?
+Can you cut the vegetables? | Ma awooddaa inaad khudaarta jarjarto?
+I'm trying to bake some bread. | Waxaan isku dayayaa inaan rooti dubo.
+I want to cook some rice. | Waxaan rabaa inaan bariis kariyo.
+I'll try to make a salad. | Waxaan isku dayi doonaa inaan saladh diyaariyo.
+I'd like to ask for the bill. | Waxaan jeclaan lahaa inaan biilka codsado.
+I need to choose a meal. | Waxaan u baahanahay inaan cunto doorto.
+I have to prepare lunch. | Waa inaan qado diyaariyo.
+May I read the menu? | Ma ii bannaan tahay inaan liiska cuntada akhriyo?
+I forgot to wash the fruit. | Waxaan illoobay inaan miraha dhaqo.
+Do you want to make some coffee? | Ma rabtaa inaad qaxwo diyaariso?
+Did you remember to bring a bottle of water? | Ma xusuusatay inaad dhalo biyo ah keento?
+Can you heat the soup? | Ma awooddaa inaad maraq kululeyso?
+I should probably save the leftovers. | Waxaa habboon inaan cuntada hartay kaydiyo.
+Could you please set the table? | Fadlan, ma awooddaa inaad miiska cuntada diyaariso?
+Are you ready to serve the food? | Diyaar ma u tahay inaad cuntada miiska keento?
+I'm planning to buy fresh fruit. | Waxaan qorshaynayaa inaan miro cusub iibsado.
+I've decided to invite a friend to lunch. | Waxaan go'aansaday inaan saaxiib qado ku casuumo.
+Would you like to try a new dish? | Ma jeclaan lahayd inaad cunto cusub tijaabiso?
+I'd like to reserve a table. | Waxaan jeclaan lahaa inaan miis sii qabsado.
+# Polite English | Edebta hadalka
+Excuse me. | Iga raalli ahow.
+I'm sorry I'm late. | Waan ka xumahay inaan soo daahay.
+No problem at all. | Wax dhib ah ma leh.
+You're welcome. | Adaa mudan.
+After you. | Adigu hore u soco.
+Do you mind if I sit here? | Dhib ma kugu tahay haddii aan halkan fariisto?
+Would you mind waiting a minute? | Ma i sugi kartaa daqiiqad?
+That's very kind of you. | Aad ayaad u naxariis badan tahay.
+Congratulations! | Hambalyo!
+I'm sorry for your loss. | Samir iyo iimaan Ilaahay ha kaa siiyo.
+Get well soon. | Ilaahay ha ku caafiyo.
+Please say hello to your family. | Fadlan qoyskaaga ii salaan.
+# Making plans | Ballan samayn
+What are your plans for today? | Maxaad maanta qorshaysatay?
+Are you free tomorrow? | Berri ma firaaqo baad tahay?
+Would you like to join us? | Ma jeclaan lahayd inaad nagu soo biirto?
+That sounds great. | Taasi waxay u muuqataa wax fiican.
+I'd love to. | Aad baan u jeclaan lahaa.
+Maybe next time. | Waxaa laga yaabaa marka xigta.
+What time works for you? | Waqtigee kugu habboon?
+Let's meet at five. | Aan kulanno shanta saac.
+I'll let you know. | Waan kuu soo sheegi doonaa.
+I'm looking forward to it. | Si xiiso leh ayaan u sugayaa.
+Let's keep in touch. | Aan xiriirka sii wadno.
+Thanks for your time. | Waad ku mahadsan tahay waqtigaaga.
+# Time | Waqtiga
+The shop opens at eight. | Dukaanku siddeedda ayuu furmaa.
+We are open from Monday to Friday. | Isniinta ilaa Jimcaha waan furannahay.
+I'll finish in half an hour. | Nus saac kadib ayaan dhammayn doonaa.
+It's my first time here. | Waa markii iigu horreysay ee aan halkan imaado.
+I'll see you the day after tomorrow. | Saadambe ayaan ku arki doonaa.
+I've been waiting for an hour. | Saacad ayaan sugayay.
+I do it once a week. | Toddobaadkii hal mar ayaan sameeyaa.
+It's already late. | Waaba goor dambe.
+# Family and friends | Qoys iyo saaxiibbo
+I'm planning to visit my family. | Waxaan qorshaynayaa inaan qoyskayga booqdo.
+I want to send a greeting. | Waxaan rabaa inaan salaan diro.
+I need to buy a gift. | Waxaan u baahanahay inaan hadiyad iibsado.
+I have to help my sister. | Waa inaan walaashay caawiyo.
+I'll try to help my brother. | Waxaan isku dayi doonaa inaan walaalkay caawiyo.
+Do you want to invite the neighbors? | Ma rabtaa inaad deriska casuunto?
+I'm planning to meet a friend. | Waxaan qorshaynayaa inaan saaxiib la kulmo.
+I'd like to celebrate the occasion. | Waxaan jeclaan lahaa inaan munaasabadda u dabaaldego.
+I remembered to call my parents. | Waxaan xusuustay inaan waalidkayga waco.
+Would you like to attend the wedding? | Ma jeclaan lahayd inaad arooska ka qaybgasho?
+I'd like to introduce myself. | Waxaan jeclaan lahaa inaan is baro.
+Can you help with the preparations? | Ma awooddaa inaad diyaargarowga ka caawiso?
+May I join the conversation? | Ma ii bannaan tahay inaan wada sheekaysiga ku biiro?
+I want to listen to the story. | Waxaan rabaa inaan sheekada dhageysto.
+I want to share the good news. | Waxaan rabaa inaan warka wanaagsan la wadaago.
+I'm trying to keep in touch with my friends. | Waxaan isku dayayaa inaan saaxiibbaday xiriir la yeesho.
+I have to apologize to my friend. | Waa inaan saaxiibkay raalli geliyo.
+I've decided to organize a gathering. | Waxaan go'aansaday inaan isku imaatin abaabulo.
+I forgot to thank the host. | Waxaan illoobay inaan martigeliyaha u mahadceliyo.
+I want to spend time with my family. | Waxaan rabaa inaan waqti la qaato qoyskayga.
+# On the phone | Taleefanka
+Hello, who's calling? | Haloow, waa kuma?
+Can I speak to Amina, please? | Fadlan, Aamina ma la hadli karaa?
+Just a moment, please. | Daqiiqad sug, fadlan.
+She's not here at the moment. | Hadda halkan ma joogto.
+Can I leave a message? | Fariin ma uga tagi karaa?
+I can't hear you well. | Si fiican kuuma maqlayo.
+The line is bad. | Khadku waa xun yahay.
+I'll call you back in ten minutes. | Toban daqiiqo kadib ayaan ku soo wici doonaa.
+You have the wrong number. | Lambar khaldan ayaad soo wacday.
+Please send me a text. | Fadlan fariin qoraal ah ii soo dir.
+# Phone and computer | Taleefan iyo kombiyuutar
+I'm trying to open the app. | Waxaan isku dayayaa inaan app-ka furo.
+Did you remember to save the file? | Ma xusuusatay inaad faylka kaydiso?
+I have to restart the computer. | Waa inaan kombiyuutarka dib u shido.
+I forgot to charge the phone. | Waxaan illoobay inaan taleefanka dallaco.
+Can I connect to Wi-Fi? | Ma awoodaa inaan Wi-Fi ku xirmo?
+I want to reset the password. | Waxaan rabaa inaan furaha sirta dib u dejiyo.
+Do I have to update the system? | Ma qasab baa inaan nidaamka cusboonaysiiyo?
+Can you download the document? | Ma awooddaa inaad dukumentiga soo dejiso?
+When are you going to install the software? | Goormaad doonaysaa inaad barnaamijka rakibto?
+I remembered to back up the data. | Waxaan xusuustay inaan xogta nuqul kayd ah ka sameeyo.
+I'm trying to upload the photo. | Waxaan isku dayayaa inaan sawirka kor u geliyo.
+I need to test the application. | Waxaan u baahanahay inaan app-ka tijaabiyo.
+I'll try to fix the error. | Waxaan isku dayi doonaa inaan qaladka saxo.
+Did you forget to log out of the account? | Ma illowday inaad akoonka ka baxdo?
+I'm trying to log in to the website. | Waxaan isku dayayaa inaan website-ka galo.
+Do I have to create an account? | Ma qasab baa inaan akoon sameeyo?
+I'd like to change the settings. | Waxaan jeclaan lahaa inaan dejimaha beddelo.
+I want to protect my personal data. | Waxaan rabaa inaan xogtayda gaarka ah ilaaliyo.
+Could you please check the internet connection? | Fadlan, ma awooddaa inaad xiriirka internetka hubiso?
+I'm trying to write some code. | Waxaan isku dayayaa inaan kood qoro.
+# Working together | Wada shaqayn
+Are you available now? | Hadda ma firaaqo baad tahay?
+Let's get started. | Aan bilowno.
+I'll get back to you. | Dib ayaan kuugula soo xiriiri doonaa.
+Could you send me the details? | Ma ii soo diri kartaa faahfaahinta?
+I'll check it. | Waan hubin doonaa.
+Keep me updated. | Wixii cusub ii soo sheeg.
+I'm working on it. | Waan ka shaqaynayaa.
+It's almost ready. | Waxay ku dhowdahay inay diyaar noqoto.
+We need more time. | Waxaan u baahanahay waqti dheeraad ah.
+Let's discuss it later. | Aan mar dambe ka wada hadalno.
+# At work | Shaqada
+Are you ready to start the meeting? | Diyaar ma u tahay inaad kulanka bilowdo?
+I have to meet the client. | Waa inaan macmiilka la kulmo.
+I need to book a meeting room. | Waxaan u baahanahay inaan qol kulan sii qabsado.
+I should probably check the schedule. | Waxaa habboon inaan jadwalka hubiyo.
+I have to finish the report. | Waa inaan warbixinta dhammeeyo.
+I need to make a phone call. | Waxaan u baahanahay inaan wicitaan sameeyo.
+I forgot to reply to the message. | Waxaan illoobay inaan fariinta ka jawaabo.
+Could you please share the document? | Fadlan, ma awooddaa inaad dukumentiga la wadaagto?
+Did you remember to send an email? | Ma xusuusatay inaad email dirto?
+I'm trying to prepare a presentation. | Waxaan isku dayayaa inaan bandhig diyaariyo.
+Can you print the document? | Ma awooddaa inaad dukumentiga daabacdo?
+Could you please explain the process? | Fadlan, ma awooddaa inaad habka shaqada sharaxdo?
+I'm trying to solve the problem. | Waxaan isku dayayaa inaan dhibaatada xalliyo.
+I need to organize the tasks. | Waxaan u baahanahay inaan hawlaha habeeyo.
+I'd like to request more information. | Waxaan jeclaan lahaa inaan xog dheeraad ah codsado.
+I'll try to check the details. | Waxaan isku dayi doonaa inaan faahfaahinta hubiyo.
+I have to update the file. | Waa inaan faylka cusboonaysiiyo.
+I'm planning to complete the project. | Waxaan qorshaynayaa inaan mashruuca dhammeeyo.
+Do I have to sign the form? | Ma qasab baa inaan foomka saxiixo?
+I'd like to speak to the manager. | Waxaan jeclaan lahaa inaan maamulaha la hadlo.
+# Job interview | Wareysiga shaqada
+Tell me about yourself. | Iiga warran naftaada.
+I studied business at university. | Jaamacadda waxaan ku bartay ganacsi.
+I have five years of experience. | Shan sano oo khibrad ah ayaan leeyahay.
+I worked for a trading company. | Shirkad ganacsi ayaan u shaqayn jiray.
+I learn quickly. | Si dhakhso ah ayaan wax u bartaa.
+I work well with other people. | Dadka kale si fiican ayaan ula shaqeeyaa.
+What are your strengths? | Maxaad ku fiican tahay?
+Why do you want this job? | Maxaad shaqadan u rabtaa?
+What are the working hours? | Saacadaha shaqadu waa immisa?
+What is the salary? | Mushaharku waa immisa?
+When can you start? | Goorma ayaad bilaabi kartaa?
+I can start next week. | Toddobaadka soo socda ayaan bilaabi karaa.
+# At the doctor | Dhakhtarka
+I don't feel well. | Waan jirranahay.
+I have a headache. | Madax ayaa i xanuunaya.
+My stomach hurts. | Calool ayaa i xanuunaysa.
+I have a fever and a cough. | Qandho iyo qufac ayaan qabaa.
+It started two days ago. | Laba maalmood ka hor ayay bilaabatay.
+It hurts here. | Halkan ayaa i xanuunaya.
+I'm allergic to this medicine. | Daawadan xasaasiyad ayaan ka qabaa.
+How many times a day should I take it? | Maalintii immisa jeer ayaan qaataa?
+Take one pill after food. | Hal kiniin qaado cuntada kadib.
+Drink plenty of water and rest. | Biyo badan cab oo naso.
+Do I need an operation? | Qalliin ma u baahanahay?
+I feel better today. | Maanta waan ka roonahay.
+# Health | Caafimaad
+I need to make an appointment. | Waxaan u baahanahay inaan ballan qabsado.
+Do you want to go for a walk? | Ma rabtaa inaad socod u baxdo?
+I'm trying to drink more water. | Waxaan isku dayayaa inaan biyo badan cabbo.
+I should probably get some rest. | Waxaa habboon inaan xoogaa nasto.
+I need to check my temperature. | Waxaan u baahanahay inaan heerkulkayga cabbiro.
+I want to explain my symptoms. | Waxaan rabaa inaan calaamadahayga sharaxo.
+I have to visit the clinic. | Waa inaan rugta caafimaadka tago.
+I'm trying to get enough sleep. | Waxaan isku dayayaa inaan hurdo igu filan helo.
+I should probably see a doctor. | Waxaa habboon inaan dhakhtar la kulmo.
+I'll try to exercise regularly. | Waxaan isku dayi doonaa inaan jimicsi joogto ah sameeyo.
+I've decided to eat more vegetables. | Waxaan go'aansaday inaan khudaar badan cuno.
+Could you please take a deep breath? | Fadlan, ma awooddaa inaad neef dheer qaadato?
+I'm trying to reduce stress. | Waxaan isku dayayaa inaan walbahaarka yareeyo.
+I don't want to visit the dentist. | Ma doonayo inaan dhakhtarka ilkaha tago.
+I'd like to ask for medical advice. | Waxaan jeclaan lahaa inaan talo caafimaad weydiiyo.
+I forgot to call the clinic. | Waxaan illoobay inaan rugta caafimaadka waco.
+I need to check the appointment time. | Waxaan u baahanahay inaan waqtiga ballanta hubiyo.
+I'm trying to keep a healthy routine. | Waxaan isku dayayaa inaan hab nololeed caafimaad leh joogteeyo.
+I have to wash my hands. | Waa inaan gacmahayga dhaqo.
+I should probably make time to relax. | Waxaa habboon inaan waqti nasasho u helo.
+# Travel | Safar
+I need to book a ticket. | Waxaan u baahanahay inaan tigidh sii qabsado.
+I have to pack a suitcase. | Waa inaan boorso safar diyaariyo.
+I'd like to visit the city. | Waxaan jeclaan lahaa inaan magaalada booqdo.
+I need to cross the street. | Waxaan u baahanahay inaan waddada ka gudbo.
+I should probably ask for directions. | Waxaa habboon inaan jidka weydiiyo.
+I need to check the route. | Waxaan u baahanahay inaan jidka hubiyo.
+Can you call a taxi? | Ma awooddaa inaad taksi wacdo?
+When are you going to arrive at the airport? | Goormaad doonaysaa inaad garoonka diyaaradaha tagto?
+I'm trying to catch the bus. | Waxaan isku dayayaa inaan baska raaco.
+I need to check my passport. | Waxaan u baahanahay inaan baasaboorkayga hubiyo.
+I'm trying to find the hotel. | Waxaan isku dayayaa inaan hoteelka helo.
+Would you like to visit a museum? | Ma jeclaan lahayd inaad madxaf booqato?
+I want to buy a return ticket. | Waxaan rabaa inaan tigidh soo noqosho iibsado.
+I don't want to walk to the station. | Ma doonayo inaan saldhigga lug ku tago.
+I forgot to check the map. | Waxaan illoobay inaan khariidadda eego.
+I'm planning to rent a car. | Waxaan qorshaynayaa inaan baabuur kiraysto.
+I'd like to change the reservation. | Waxaan jeclaan lahaa inaan ballanta beddelo.
+Do you want to plan the trip? | Ma rabtaa inaad safarka qorsheyso?
+Did you remember to book a hotel room? | Ma xusuusatay inaad qol hoteel sii qabsato?
+May I take some photos? | Ma ii bannaan tahay inaan sawirro qaado?
+# Learning | Waxbarasho
+I want to learn English. | Waxaan rabaa inaan English barto.
+May I ask a question? | Ma ii bannaan tahay inaan su'aal weydiiyo?
+Could you please repeat the sentence? | Fadlan, ma awooddaa inaad jumladda ku celiso?
+I'd like to listen to the recording. | Waxaan jeclaan lahaa inaan codka duuban dhageysto.
+I'm trying to learn new words. | Waxaan isku dayayaa inaan erayo cusub barto.
+Can you write a sentence? | Ma awooddaa inaad jumlad qorto?
+I'd like to read a book. | Waxaan jeclaan lahaa inaan buug akhriyo.
+I have to check the spelling. | Waa inaan higgaadda hubiyo.
+I need to practice speaking. | Waxaan u baahanahay inaan ku celceliyo ku hadalka.
+I'll try to answer the question. | Waxaan isku dayi doonaa inaan su'aasha ka jawaabo.
+I'm trying to improve my pronunciation. | Waxaan isku dayayaa inaan dhawaaqayga hagaajiyo.
+Can you explain the idea? | Ma awooddaa inaad fikradda sharaxdo?
+Would you like to join the class? | Ma jeclaan lahayd inaad fasalka ku biirto?
+May I use a dictionary? | Ma ii bannaan tahay inaan qaamuus isticmaalo?
+I have to study for the exam. | Waa inaan imtixaanka u diyaar garoobo.
+When are you going to finish the homework? | Goormaad doonaysaa inaad shaqada guriga dhammeyso?
+I need to take notes. | Waxaan u baahanahay inaan qoraallo kooban sameeyo.
+Do you want to watch an English lesson? | Ma rabtaa inaad cashar English ah daawato?
+I should probably review the lesson. | Waxaa habboon inaan casharka dib u eego.
+I'll try to correct the mistake. | Waxaan isku dayi doonaa inaan qaladka saxo.
+# Goals | Yoolal
+I should probably set a goal. | Waxaa habboon inaan yool dejiyo.
+I'm trying to improve my habits. | Waxaan isku dayayaa inaan caadooyinkayga hagaajiyo.
+I've decided to change my routine. | Waxaan go'aansaday inaan habkayga maalinlaha ah beddelo.
+I need to manage my time. | Waxaan u baahanahay inaan waqtigayga maareeyo.
+I have to finish the task. | Waa inaan hawsha dhammeeyo.
+Are you ready to start a new project? | Diyaar ma u tahay inaad mashruuc cusub bilowdo?
+I want to learn a new skill. | Waxaan rabaa inaan xirfad cusub barto.
+I need to ask for feedback. | Waxaan u baahanahay inaan jawaab celin codsado.
+I need to make a plan. | Waxaan u baahanahay inaan qorshe sameeyo.
+I'm trying to track my progress. | Waxaan isku dayayaa inaan horumarkayga la socdo.
+I have to make a decision. | Waa inaan go'aan gaaro.
+I'll try to keep practicing. | Waxaan isku dayi doonaa inaan ku celcelinta sii wado.
+I've decided to make better use of my time. | Waxaan go'aansaday inaan waqtigayga si fiican uga faa'iidaysto.
+I need to prepare for tomorrow. | Waxaan u baahanahay inaan berri u diyaar garoobo.
+I should probably review my goals. | Waxaa habboon inaan yoolalkayga dib u eego.
+I'm trying to learn from my mistakes. | Waxaan isku dayayaa inaan khaladaadkayga wax ka barto.
+I should probably try a different approach. | Waxaa habboon inaan hab kale tijaabiyo.
+I need to consider the options. | Waxaan u baahanahay inaan xulashooyinka ka fiirsado.
+@grammar
+# am, is, are
+> Soomaaligu wuxuu dhihi karaa "waan faraxsanahay". Ingiriisigu mar walba wuxuu u baahan yahay am, is ama are.
+> I am. You, we, they are. He, she, it is.
+I am happy. | Waan faraxsanahay.
+She is a doctor. | Iyadu waa dhakhtar.
+They are at home. | Guriga ayay joogaan.
+x He happy. | He is happy.
+# Every day: I work, he works
+> Waxa caadada ah ee soo noqnoqda. Marka laga hadlayo he, she ama it, falka waxaa lagu daraa -s.
+I work every day. | Maalin walba waan shaqeeyaa.
+He works in a bank. | Bangi ayuu ka shaqeeyaa.
+She goes to school. | Dugsiga ayay aaddaa.
+x He work here. | He works here.
+# Now: I am working
+> Waxa hadda socda: am, is ama are, kadibna falka oo leh -ing.
+I am eating now. | Hadda wax ayaan cunayaa.
+They are playing outside. | Dibadda ayay ku ciyaarayaan.
+It is raining. | Roob ayaa da'aya.
+x I working now. | I am working now.
+# Yesterday: I worked
+> Waxa dhammaaday: falka waxaa lagu daraa -ed. Falal badan way is beddelaan, sida go oo noqda went. Ka eeg liiska Irregular verbs.
+I worked yesterday. | Shalay waan shaqeeyay.
+We went to the market. | Suuqa ayaan tagnay.
+She bought a dress. | Dhar ayay iibsatay.
+x I go yesterday. | I went yesterday.
+# Tomorrow: will, going to
+> Qorshe aad hore u go'aansatay: going to. Wax aad hadda go'aansatay ama ballan: will.
+I'm going to visit my mother. | Hooyaday ayaan booqan doonaa.
+I will help you. | Waan ku caawin doonaa.
+It will be hot tomorrow. | Berri kulayl ayay noqon doontaa.
+x I will to go. | I will go.
+# Questions: do, does, did
+> Su'aasha waxaa lagu bilaabaa do, does ama did (wixii tegay). Falka ka dambeeya isma beddelo.
+Do you like tea? | Shaaha ma jeceshahay?
+Does he live here? | Halkan ma deggan yahay?
+Did you see it? | Ma aragtay?
+x Did you saw it? | Did you see it?
+# No: don't, doesn't, didn't
+> Diidmadu waa don't, doesn't ama didn't, kadibna falka asalka ah.
+I don't eat meat. | Hilib ma cuno.
+He doesn't know. | Ma oga.
+We didn't go. | Ma aannaan tagin.
+x He don't know. | He doesn't know.
+# a, an, the
+> a: wax aan weli la aqoon, ama mid ka mid ah. an: marka eraygu ku bilaabmo cod shaqal ah. the: waxa labadiinnu garanaysaan, sida -ka iyo -ta ee Soomaaliga.
+I bought a car. | Baabuur ayaan iibsaday.
+The car is new. | Baabuurku waa cusub yahay.
+She ate an apple. | Tufaax ayay cuntay.
+x I am teacher. | I am a teacher.
+# red car, not car red
+> Soomaaligu wuxuu yiraahdaa "baabuur cas". Ingiriisiga tilmaantu magaca ayay ka hor timaadaa, mana beddelanto marka ay wax badan yihiin.
+a red car | baabuur cas
+two big houses | laba guri oo waaweyn
+cold water | biyo qabow
+x a car red | a red car
+# One and many
+> Badi waxaa lagu daraa -s. Qaar way is beddelaan: man, men. child, children. person, people. Waxa aan la tirin karin -s ma qaataan: water, money, information.
+I have two brothers. | Laba walaal ayaan leeyahay.
+The children are sleeping. | Carruurtu way hurdaan.
+I need some information. | Xoogaa xog ah ayaan u baahanahay.
+x two childs | two children
+# in, on, at
+> Waqti: at iyo saacadda, on iyo maalinta, in iyo bisha ama sannadka. Meel: in waa gudaha, on waa korka, at waa barta la joogo.
+at five o'clock | shanta saac
+on Friday | Jimcaha
+in the morning | subaxdii
+The keys are on the table. | Furayaashu miiska ayay saaran yihiin.
+x in Monday | on Monday
+# can, should, must
+> can: kari kara. should: waxaa habboon. must: waa qasab. Falka ka dambeeya ma qaato "to".
+I can swim. | Waan dabaalan karaa.
+You should rest. | Waxaa habboon inaad nasato.
+You must stop here. | Waa inaad halkan istaagtaa.
+x He can to drive. | He can drive.
+# I have done
+> have ama has, kadibna qaybta saddexaad ee falka. Wax dhacay oo natiijadoodu hadda muuqato, ama weli iyo abid.
+I have lost my key. | Furahaygii waa iga lumay.
+She has gone home. | Guriga ayay aadday.
+Have you ever tried it? | Weligaa ma tijaabisay?
+x I have saw it. | I have seen it.
+# he and his, she and her
+> Qofka leh wax ayaa la eegayaa, ma aha waxa uu leeyahay. Nin: he, his. Naag: she, her.
+His sister is a nurse. | Walaashiis waa kalkaaliso.
+Her brother lives abroad. | Walaalkeed dibadda ayuu ku nool yahay.
+Their house is big. | Gurigoodu waa weyn yahay.
+x Amina lost his bag. | Amina lost her bag.
+# bigger, the biggest
+> Eray gaaban: -er iyo the -est. Eray dheer: more iyo the most.
+This one is cheaper. | Kani waa ka jaban yahay.
+She is taller than me. | Iyadu way iga dheer tahay.
+It's the best restaurant in town. | Waa makhaayadda magaalada ugu fiican.
+x more cheaper | cheaper
+@verbs
+be, was, been | ahow
+have, had, had | haysasho
+go, went, gone | tag
+come, came, come | kaalay
+do, did, done | samee
+make, made, made | diyaari
+get, got, got | hel
+give, gave, given | sii
+take, took, taken | qaado
+bring, brought, brought | keen
+see, saw, seen | arag
+hear, heard, heard | maqal
+say, said, said | dheh
+tell, told, told | u sheeg
+speak, spoke, spoken | hadal
+read, read, read | akhri
+write, wrote, written | qor
+know, knew, known | garo
+think, thought, thought | fikir
+understand, understood, understood | faham
+teach, taught, taught | wax bar
+eat, ate, eaten | cun
+drink, drank, drunk | cab
+sleep, slept, slept | seexo
+wake, woke, woken | toos
+buy, bought, bought | iibso
+sell, sold, sold | iibi
+pay, paid, paid | bixi lacag
+spend, spent, spent | kharash garee
+send, sent, sent | dir
+find, found, found | hel wax lumay
+lose, lost, lost | lumi
+leave, left, left | ka tag
+meet, met, met | la kulan
+sit, sat, sat | fariiso
+stand, stood, stood | istaag
+run, ran, run | orod
+drive, drove, driven | baabuur wad
+fly, flew, flown | duul
+swim, swam, swum | dabaalo
+begin, began, begun | bilow
+forget, forgot, forgotten | illow
+feel, felt, felt | dareen
+hold, held, held | gacanta ku hay
+keep, kept, kept | kaydi
+break, broke, broken | jebi
+cut, cut, cut | jar
+put, put, put | dhig
+wear, wore, worn | xiro
+win, won, won | guulayso
+build, built, built | dhis
+choose, chose, chosen | dooro
+grow, grew, grown | koro
+fall, fell, fallen | dhac
+show, showed, shown | tus
+lend, lent, lent | ammaahi
+catch, caught, caught | qabo
+throw, threw, thrown | tuur
+hurt, hurt, hurt | dhaawac
+let, let, let | u oggolow
+@sounds
+# P and B
+> Soomaaligu ma laha P. Bushimaha isku xir, kadib neef xoog leh ka saar. Gacanta afka horgee: marka P la yiraahdo neefta waad dareemaysaa.
+pack | back
+pig | big
+park | bark
+cap | cab
+pear | bear
+rope | robe
+# V and F
+> V waxaa la sameeyaa iyadoo ilkaha sare ay taabanayaan bushinta hoose, codkuna dhawaaqayo. F waa neef keliya.
+van | fan
+leave | leaf
+vine | fine
+save | safe
+very | ferry
+# V and B
+> B: bushimuhu way is xiraan. V: ma xirmaan, ilkaha ayaa bushinta taabta.
+vest | best
+vote | boat
+vet | bet
+van | ban
+# Z and S
+> Z waa S codku la socdo, sida shinnida oo kale: zzz.
+zip | sip
+eyes | ice
+prize | price
+zoo | Sue
+plays | place
+# TH as in think
+> Carrabka geli ilkaha dhexdooda, kadib neef sii daa. Ma aha T, mana aha S.
+think | sink
+three | tree
+thin | tin
+thank | tank
+bath | bat
+# TH as in this
+> Carrabku isla meeshii, laakiin codku ha la socdo. Ma aha D.
+they | day
+then | den
+there | dare
+those | doze
+# SH and CH
+> SH waa neef socota. CH wuxuu ku bilaabmaa T: t-sh.
+ship | chip
+shop | chop
+wash | watch
+cash | catch
+share | chair
+# Short i and long ee
+> Codka gaaban iyo kan dheer macnaha ayay beddelaan. Ha degdegin marka uu dheer yahay.
+ship | sheep
+live | leave
+sit | seat
+fill | feel
+bit | beat
+# a, e and u
+> cat: afka si weyn u fur. cut: gaaban, afkuna wax yar ha furnaado.
+bad | bed
+man | men
+cat | cut
+hat | hut
+bag | bug
+# Words with S at the start
+> Ha ku darin "i" hore. Waa school, ma aha "ischool".
+school
+street
+speak
+start
+stop
+sport
+# Silent letters
+> Xarfo qaar waa la qoraa laakiin lama dhawaaqo: k, w, t, h, l.
+know
+write
+listen
+hour
+half
+Wednesday
+# The end -ed
+> Saddex dhawaaq ayay leedahay: t (worked), d (played), id (wanted).
+worked
+helped
+played
+called
+wanted
+needed
+@talks
+# Meeting someone | Is-barasho
+A Hello, my name is Hodan. What's your name? | Salaan, magacaygu waa Hodan. Magacaa?
+B Hi Hodan, I'm Ali. Nice to meet you. | Salaan Hodan, waxaan ahay Cali. Waan ku faraxsanahay inaan kula kulmo.
+A Nice to meet you too. Where are you from? | Aniguna waan ku faraxsanahay. Xaggee ka timid?
+B I'm from Hargeisa, but I live in Mogadishu now. | Hargeysa ayaan ka imid, laakiin hadda Muqdisho ayaan ku noolahay.
+A What do you do? | Maxaad qabataa?
+B I work for a phone company. And you? | Shirkad taleefan ayaan u shaqeeyaa. Adiguse?
+A I'm a student. I'm studying English. | Arday ayaan ahay. Ingiriisi ayaan baranayaa.
+B Your English is very good! | Ingiriisigaagu aad ayuu u fiican yahay!
+# In a restaurant | Makhaayadda
+A Good evening. Are you ready to order? | Fiid wanaagsan. Diyaar ma u tahay inaad dalbato?
+B Yes. I'd like rice and fish, please. | Haa. Bariis iyo kalluun ayaan rabaa, fadlan.
+A Would you like something to drink? | Wax aad cabto ma rabtaa?
+B A bottle of water and a mango juice. | Dhalo biyo ah iyo casiir cambe.
+A Anything else? | Wax kale?
+B No, thank you. Can I have the bill, please? | Maya, mahadsanid. Biilka ma heli karaa, fadlan?
+A Of course. It's twelve dollars. | Dabcan. Waa laba iyo toban doollar.
+B Here you are. The food was very good. | Waa kan. Cuntadu aad ayay u fiicnayd.
+# Buying a shirt | Shaar iibsi
+A Hello. Can I help you? | Salaan. Ma ku caawin karaa?
+B Yes, I'm looking for a white shirt. | Haa, shaar cad ayaan raadinayaa.
+A What size do you wear? | Cabbirkee ayaad xirataa?
+B Medium. Can I try it on? | Dhexdhexaad. Ma tijaabin karaa?
+A Sure. The changing room is over there. | Haa. Qolka dharka lagu beddesho waa halkaas.
+B It fits well. How much is it? | Wuu i le'eg yahay. Waa immisa?
+A It's twenty dollars. | Waa labaatan doollar.
+B Can you give me a discount? | Qiimo dhimis ma ii samayn kartaa?
+A You can have it for eighteen. | Siddeed iyo toban ayaad ku qaadan kartaa.
+B Great, I'll take it. | Waa hagaag, waan qaadanayaa.
+# Asking the way | Jidka weydiin
+A Excuse me, how can I get to the hospital? | Iga raalli ahow, sideen isbitaalka ku tagi karaa?
+B Go straight and turn left at the bank. | Toos u soco, bangigana bidix uga leexo.
+A Is it far? | Ma fog tahay?
+B No, it's about ten minutes on foot. | Maya, qiyaastii waa toban daqiiqo oo lug ah.
+A Can I take a bus? | Bas ma raaci karaa?
+B Yes, bus number four stops there. | Haa, baska lambarka afar ayaa halkaas istaaga.
+A Thank you so much. | Aad ayaad u mahadsan tahay.
+B You're welcome. Have a nice day. | Adaa mudan. Maalin wanaagsan.
+# A phone call | Wicitaan
+A Hello, can I speak to Mr Yusuf? | Haloow, Mudane Yuusuf ma la hadli karaa?
+B He's in a meeting. Who's calling? | Shir ayuu ku jiraa. Waa kuma?
+A This is Amina from the bank. | Waa Aamina oo bangiga ka socota.
+B Would you like to leave a message? | Ma rabtaa inaad fariin ka tagto?
+A Yes, please ask him to call me back. | Haa, fadlan u sheeg inuu i soo waco.
+B Does he have your number? | Lambarkaaga ma hayaa?
+A Yes, he does. | Haa, wuu hayaa.
+B All right. I'll tell him. | Waa hagaag. Waan u sheegi doonaa.
+# At the doctor | Dhakhtarka
+A Good morning. What's the problem? | Subax wanaagsan. Maxaa ku haya?
+B I have a bad headache and a fever. | Madax xanuun daran iyo qandho ayaan qabaa.
+A How long have you felt like this? | Muddo intee le'eg ayaad sidan dareemaysay?
+B Since Sunday. | Laga soo bilaabo Axaddii.
+A Are you taking any medicine? | Wax daawo ah ma qaadanaysaa?
+B Only some pills for the pain. | Kiniinno xanuunka ah oo keliya.
+A Take this twice a day and drink a lot of water. | Kan maalintii laba jeer qaado, biyo badanna cab.
+B Thank you, doctor. | Mahadsanid, dhakhtar.
+A Come back if you don't feel better in three days. | Soo noqo haddii aadan saddex maalmood gudahood ku fiicnaan.
+# Job interview | Wareysi shaqo
+A Thank you for coming. Please have a seat. | Waad ku mahadsan tahay imaatinka. Fadlan fariiso.
+B Thank you for the opportunity. | Waad ku mahadsan tahay fursadda.
+A Can you tell me about yourself? | Naftaada ma iiga warrami kartaa?
+B I'm an accountant. I have five years of experience. | Xisaabiye ayaan ahay. Shan sano oo khibrad ah ayaan leeyahay.
+A Why do you want to work here? | Maxaad u rabtaa inaad halkan ka shaqayso?
+B Your company is growing, and I want to grow with it. | Shirkaddiinnu way koraysaa, aniguna waxaan rabaa inaan la koro.
+A Can you work under pressure? | Cadaadis ma ku shaqayn kartaa?
+B Yes. I plan my work and stay calm. | Haa. Shaqadayda ayaan qorsheeyaa, waana is dejiyaa.
+A Do you have any questions? | Wax su'aalo ah ma qabtaa?
+B Yes. When will I hear from you? | Haa. Goorma ayaan jawaab idinka heli doonaa?
+# At the airport | Garoonka diyaaradaha
+A Good afternoon. Your passport and ticket, please. | Galab wanaagsan. Baasaboorkaaga iyo tigidhkaaga, fadlan.
+B Here you are. | Waa kuwan.
+A How many bags do you have? | Immisa boorso ayaad wadataa?
+B Just one. I'll keep this small one with me. | Mid keliya. Tan yar aniga ayaa sidanaya.
+A Would you like a window seat? | Kursi daaqadda u dhow ma rabtaa?
+B Yes, please. | Haa, fadlan.
+A Your gate is number five. Boarding starts at ten. | Albaabkaagu waa lambar shan. Raacistu tobanka ayay bilaabmaysaa.
+B Thank you. Where is the gate? | Mahadsanid. Albaabku waa xaggee?
