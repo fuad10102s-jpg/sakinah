@@ -2,15 +2,15 @@
   "version": 1,
   "entries": [
     {
-      "url": "assets/AssetManifest.9cce3e7c.bin",
-      "hash": "9cce3e7c",
-      "size": 574,
+      "url": "assets/AssetManifest.3508c259.bin",
+      "hash": "3508c259",
+      "size": 638,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.bin.1d6bd0dd.json",
-      "hash": "1d6bd0dd",
-      "size": 770,
+      "url": "assets/AssetManifest.bin.4e4115ff.json",
+      "hash": "4e4115ff",
+      "size": 854,
       "urlHashed": true
     },
     {
@@ -26,9 +26,9 @@
       "urlHashed": true
     },
     {
-      "url": "assets/assets/english.0d6d6516.txt",
-      "hash": "0d6d6516",
-      "size": 508909,
+      "url": "assets/assets/english.1b1ec3f4.txt",
+      "hash": "1b1ec3f4",
+      "size": 581997,
       "urlHashed": true
     },
     {
@@ -47,6 +47,12 @@
       "url": "assets/assets/fonts/UthmanicHafs.a0636e68.ttf",
       "hash": "a0636e68",
       "size": 242368,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/pictures.e89503b6.webp",
+      "hash": "e89503b6",
+      "size": 646096,
       "urlHashed": true
     },
     {
@@ -105,7 +111,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "f2a0d9f7",
+      "hash": "5a369145",
       "size": 14531,
       "urlHashed": false
     },
@@ -135,14 +141,14 @@
     },
     {
       "url": "index.html",
-      "hash": "713a9be3",
-      "size": 33371,
+      "hash": "187e3d11",
+      "size": 33758,
       "urlHashed": false
     },
     {
-      "url": "main.dart.9ee25042.js",
-      "hash": "9ee25042",
-      "size": 3508613,
+      "url": "main.dart.80302ae5.js",
+      "hash": "80302ae5",
+      "size": 3531393,
       "urlHashed": true
     },
     {

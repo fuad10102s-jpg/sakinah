@@ -113,7 +113,7 @@
         }
         // a newer version is on the phone, ready for the next start
         sw.addEventListener('message', function (e) {
-          if (!e.data || !e.data.ready || e.data.ready === '20261217135301' || document.getElementById('new')) return;
+          if (!e.data || !e.data.ready || e.data.ready === '20261217142305' || document.getElementById('new')) return;
           var b = document.createElement('button');
           b.id = 'new';
           b.className = 'float';
@@ -234,10 +234,15 @@
       var Ear = window.SpeechRecognition || window.webkitSpeechRecognition, ear;
       return {
         able: !!speaker,
-        say: function (text, slow, done) {
+        voices: function () {
+          return speaker ? speaker.getVoices().filter(function (v) { return /^en/i.test(v.lang) && !toys.test(v.name); })
+            .map(function (v) { return [v.voiceURI, v.lang.replace('_', '-'), v.name].join('|'); }).join('\n') : '';
+        },
+        say: function (text, slow, wish, done) {
           if (!speaker) return done(false);
           if (speaker.speaking || speaker.pending) speaker.cancel();
-          var u = now = new SpeechSynthesisUtterance(text), v = voice(), over = false;
+          var u = now = new SpeechSynthesisUtterance(text), over = false;
+          var v = wish && speaker.getVoices().filter(function (x) { return x.voiceURI === wish; })[0] || voice();
           function end(ok) {
             if (over) return;
             over = true;
@@ -417,7 +422,7 @@ addEventListener("message", eventListener);
     if (!window._flutter) {
   window._flutter = {};
 }
-_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.9ee25042.js"},{}],"assetManifest":"AssetManifest.bin.1d6bd0dd.json","fontManifest":"FontManifest.d2dd3b45.json","extraAssets":{"NOTICES":"NOTICES.8154901c","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.a1b334e5.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.d2dd3b45.json","AssetManifest.bin":"AssetManifest.9cce3e7c.bin"}};
+_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.80302ae5.js"},{}],"assetManifest":"AssetManifest.bin.4e4115ff.json","fontManifest":"FontManifest.d2dd3b45.json","extraAssets":{"NOTICES":"NOTICES.8154901c","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.a1b334e5.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.d2dd3b45.json","AssetManifest.bin":"AssetManifest.3508c259.bin"}};
 
     // No serviceWorkerSettings: Flutter's own worker would fight with sakinah_sw.js and delay the start by up to 4 s.
     _flutter.loader.load();

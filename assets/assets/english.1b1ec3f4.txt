@@ -3338,6 +3338,513 @@ spade | majarafad | He is digging with a spade. | Majarafad ayuu wax ku qodayaa.
 string | xadhig yar | Use a piece of string. | Gabal xadhig ah isticmaal.
 ladle | malqacad weyn | Serve the soup with a ladle. | Maraqa malqacad weyn ku shub.
 lighter | shide | Do you have a lighter? | Shide ma haysaa?
+# Phrasal verbs for work and life | Falal laba erey ah oo shaqo iyo nolol
+% B2
+back up | taageer, nuqul kaydi | Back up your files every week. | Faylashaada toddobaad kasta nuqul ka kaydi.
+catch up | gaar, ka daba gaar | I need a day to catch up with my work. | Maalin aan shaqadayda ka daba gaaro ayaan u baahanahay.
+cheer up | farxad geli | We tried to cheer up the children. | Waxaan isku daynay inaan carruurta farxad gelinno.
+come down with | qaad cudur | I think I will come down with a cold. | Waxaan u malaynayaa inuu hargab i haynayo.
+count on | isku hallee | You can always count on your brother. | Mar walba walaalkaa waad isku hallayn kartaa.
+do without | ka maarm | We cannot do without electricity. | Koronto kama maarmi karno.
+drop out | ka har (waxbarasho) | Many pupils drop out before the exam. | Arday badan ayaa imtixaanka ka hor ka hadha.
+end up | ku dambee | Drive slowly or you will end up in hospital. | Tartiib u wad, haddii kale isbitaal ayaad ku dambaynaysaa.
+figure out | fahan, ogow | I can't figure out how this works. | Ma fahmi karo sida uu u shaqeeyo.
+get away with | ka fakasho ciqaab | He thinks he can get away with it. | Wuxuu u malaynayaa inuu ka fakan karo.
+get over | ka bogso | It took her months to get over the loss. | Bilo ayay ku qaadatay inay khasaaraha ka soo kabato.
+give in | u hoggaansan | Don't give in to pressure. | Cadaadis ha u hoggaansamin.
+go through | soo mar dhib | They had to go through a lot. | Wax badan ayay soo mareen.
+hand in | gudbi | Please hand in your homework. | Fadlan shaqada guriga gudbi.
+hold on | sug, adkee | Hold on, I am coming. | Sug, waan soo socdaa.
+keep on | sii wad | Keep on trying. | Isku dayga sii wad.
+leave out | ka reeb | Don't leave out any details. | Faahfaahin ha ka reebin.
+look into | baadh | The manager will look into it. | Maamulaha ayaa arrinta baadhi doona.
+look up | raadi (eray) | Look up the word in a dictionary. | Erayga qaamuuska ka raadi.
+pass away | geeriyood | When did your grandfather pass away? | Awoowgaa goorma ayuu geeriyooday?
+pay back | celi deyn | I will pay back the money in May. | Lacagta Maajo ayaan celin doonaa.
+settle down | deg, guri yagleel | He wants to settle down and marry. | Wuxuu rabaa inuu dego oo guursado.
+show up | soo muuqo | Did anybody show up? | Cid ma timid?
+sort out | xalli, kala hagaaji | Let's sort out this problem today. | Dhibaatadan maanta aan xallinno.
+stand for | u taagan | What do these letters stand for? | Xarfahani maxay u taagan yihiin?
+stand out | ka soo bax | Her work will always stand out. | Shaqadeedu mar walba way ka soo bixi doontaa.
+take up | bilow caado | I want to take up swimming. | Waxaan rabaa inaan dabaasha bilaabo.
+turn up | iman, cod kordhi | Could you turn up the radio? | Raadiyaha codka ma u kordhin kartaa?
+use up | dhammee | Don't use up all the hot water. | Biyaha kulul oo dhan ha dhammayn.
+wear out | duug | Cheap shoes wear out quickly. | Kabaha jaban dhaqso ayay u duugoobaan.
+# Feelings and reactions | Dareen iyo falcelin
+% B2
+anxious | walaacsan | She is anxious about the results. | Natiijooyinka ayay ka walaacsan tahay.
+astonished | aad u yaabban | We were astonished by the price. | Qiimaha aad ayaan ula yaabnay.
+content | ku qanacsan | He is content with a simple life. | Nolol fudud ayuu ku qanacsan yahay.
+delighted | aad u faraxsan | I am delighted to meet you. | Aad ayaan ugu faraxsanahay kulankaaga.
+devastated | qalbi jabay | They were devastated by the news. | Warka aad ayay ugu qalbi jabeen.
+disgusted | karaahiyaysaday | I was disgusted by the smell. | Urta waan karaahiyaysaday.
+eager | u hamuun qaba | The pupils are eager to learn. | Ardaydu waxbarashada way u hamuun qabaan.
+enthusiastic | xamaasad leh | Our guide was very enthusiastic. | Hagaheennu xamaasad badan ayuu lahaa.
+exhausted | aad u daalan | I was exhausted after the journey. | Safarka kadib aad ayaan u daallanaa.
+furious | aad u caraysan | My father was furious with me. | Aabbahay aad ayuu iiga caraysnaa.
+guilt | dareen dambi | She could not sleep for guilt. | Dareen dambi ayay la seexan kari wayday.
+homesick | guriga u xiisan | I felt homesick in the first month. | Bishii koowaad guriga ayaan u xiisay.
+impressed | la dhacsan | We were impressed by her English. | Ingiriisigeeda waan la dhacnay.
+indifferent | aan dan ka lahayn | He seemed indifferent to the result. | Natiijada wuxuu u muuqday mid aan dan ka lahayn.
+offended | ka xumaaday | I hope you are not offended. | Waxaan rajaynayaa inaadan ka xumaan.
+puzzled | la yaabban | The doctor looked puzzled. | Dhakhtarku wuxuu u muuqday mid yaabban.
+relieved | nafisay | I am relieved that you are safe. | Waan nafisay inaad ammaan tahay.
+satisfied | ku qanacsan | Are you satisfied with the service? | Adeegga ma ku qanacsan tahay?
+suspicious | shakisan | The guard became suspicious. | Ilaaliyihii wuu shakiyay.
+sympathy | u damqasho | She listened with sympathy. | Damqasho ayay ku dhegeysatay.
+# Building and engineering | Dhismo iyo injineernimo
+% B2
+brick | leben, bulukeeti | The wall is made of brick. | Derbigu leben ayuu ka samaysan yahay.
+cement | shamiinto | We ran out of cement. | Shamiintadii way naga dhammaatay.
+concrete | shub | The bridge is built of concrete. | Buundadu shub ayay ka dhisan tahay.
+crane | wiish | A crane lifted the beams. | Wiish ayaa tiirarka kor u qaaday.
+foundation | aasaas | The foundation must be strong. | Aasaasku waa inuu xoog badnaadaa.
+steel | bir adag | The frame is made of steel. | Qaab-dhismeedku bir adag ayuu ka samaysan yahay.
+blueprint | naqshad | The engineer showed us the blueprint. | Injineerku naqshadda ayuu na tusay.
+labourer | xoogsade | Each labourer carries a heavy load. | Xoogsade kastaa culays badan ayuu qaadaa.
+drill | qalab wax daloosha | He made a hole with a drill. | Qalab wax daloosha ayuu god ku sameeyay.
+pillar | tiir | One pillar supports the whole roof. | Hal tiir ayaa saqafka oo dhan haya.
+tunnel | god dhulka hoostiisa mara | The train goes through a tunnel. | Tareenku god dhulka hoostiisa ah ayuu maraa.
+warehouse | bakhaar | The rice is stored in a warehouse. | Bariiska bakhaar ayaa lagu kaydiyaa.
+# Ships, sea and trade | Maraakiib, bad iyo ganacsi
+% B2
+anchor | barroosin | They dropped the anchor near the island. | Barroosinkii jasiiradda agteeda ayay ku rideen.
+cargo | xamuul | The cargo was unloaded at night. | Xamuulka habeenkii ayaa la dejiyay.
+captain | kabtan | The captain knows these waters. | Kabtanku biyahan wuu yaqaan.
+crew | shaqaalaha markabka | The crew slept on the deck. | Shaqaaluhu sagxadda markabka ayay ku seexdeen.
+harbour | dekad | The harbour is full of small boats. | Dekedda doomo yaryar ayaa ka buuxa.
+customs | kastam | Our bags were opened at customs. | Boorsooyinkeenna kastamka ayaa lagu furay.
+merchant | ganacsade | His grandfather was a merchant in Aden. | Awoowgiis wuxuu ahaa ganacsade Cadan jooga.
+voyage | safar badeed | The voyage took three weeks. | Safarka badeed saddex toddobaad ayuu qaatay.
+pirate | burcad badeed | The film is about a pirate. | Filimku burcad badeed ayuu ku saabsan yahay.
+wreck | markab degay | Divers found the wreck in 1998. | Quusayaashu markabka degay 1998 ayay heleen.
+tide | mad iyo jiis | The boats go out with the tide. | Doomuhu jiiska ayay la baxaan.
+net | shabaq | They pulled in the net before dawn. | Waaberiga ka hor ayay shabaqa soo jiideen.
+# The media and the internet | Warbaahinta iyo internetka
+% B2
+advertisement | xayaysiis | I saw the advertisement on television. | Xayaysiiska telefishinka ayaan ku arkay.
+article | maqaal | He wrote an article about the drought. | Maqaal abaarta ku saabsan ayuu qoray.
+editor | tifaftire | The editor changed the title. | Tifaftiruhu cinwaanka ayuu beddelay.
+documentary | filim dokumenti ah | We watched a documentary about whales. | Filim nibiriga ku saabsan ayaan daawannay.
+subtitle | qoraal hoose | The film has an English subtitle. | Filimku qoraal Ingiriisi ah ayuu leeyahay.
+privacy | asturnaan | Think about your privacy online. | Asturnaantaada internetka ka fikir.
+download | soo deji | You can download the book for free. | Buugga bilaash ayaad ku soo dejisan kartaa.
+upload | geli internet | It takes hours to upload a film. | Filim in la geliyo saacado ayay qaadataa.
+software | barnaamij | The software is old and slow. | Barnaamijku waa duug oo waa gaabis.
+hacker | jabsade | A hacker stole the passwords. | Jabsade ayaa ereyada sirta ah xaday.
+subscriber | macmiil joogto ah | Each subscriber pays a dollar a month. | Macmiil kastaa bishii doollar ayuu bixiyaa.
+trend | isbeddel socda | The trend started last year. | Isbeddelku sannadkii hore ayuu bilaabmay.
+# Science of the body | Sayniska jirka
+% B2
+muscle | muruq | The heart is a muscle. | Wadnuhu waa muruq.
+lung | sambab | Smoke damages the lung. | Qiiqu sambabka ayuu dhaawacaa.
+kidney | kelli | He gave his sister a kidney. | Walaashiis kelli ayuu siiyay.
+liver | beer (jir) | The liver cleans the blood. | Beerku dhiigga ayay nadiifisaa.
+nerve | dareemayaal | The nerve was damaged. | Dareemayaashu way dhaawacmeen.
+cell | unug | Every cell needs oxygen. | Unug kastaa wuxuu u baahan yahay ogsijiin.
+gene | hidde-side | One gene causes the disease. | Hal hidde-side ayaa cudurka keena.
+immune | difaac jireed leh | After the fever you are immune. | Qandhada kadib difaac ayaad leedahay.
+antibiotic | antibaayootig | An antibiotic does not help against flu. | Antibaayootigu hargabka wax kama taro.
+diagnosis | cudur garasho | We are waiting for the diagnosis. | Cudur garashada ayaan sugaynaa.
+therapy | daaweyn | He needs therapy for his leg. | Lugtiisa daaweyn ayuu u baahan yahay.
+epidemic | cudur faafa | The epidemic spread along the river. | Cudurku webiga dhinaciisa ayuu ku faafay.
+# How people speak | Sida dadku u hadlaan
+% B2
+gossip | xan | Don't listen to gossip. | Xanta ha dhegeysan.
+quarrel | khilaaf | They had a quarrel about land. | Dhul ayay ku khilaafeen.
+compliment | amaan | Thank you, that is a nice compliment. | Mahadsanid, waa amaan fiican.
+insult | cay | It was meant as a joke, not an insult. | Waxaa loola jeeday kaftan, cay ma ahayn.
+hint | tilmaan yar | Give me a hint. | Tilmaan yar i sii.
+remark | hadal, faallo | She made a kind remark about my work. | Shaqadayda hadal fiican ayay ka tiri.
+statement | bayaan | The company published a statement. | Shirkaddu bayaan ayay soo saartay.
+whisper | faq | He said it in a whisper. | Faq ayuu ku yiri.
+murmur | guuxid | There was a murmur in the hall. | Hoolka guux ayaa ka jiray.
+slang | luqad suuq | Teenagers use a lot of slang. | Dhallinyaradu luqad suuq badan ayay isticmaalaan.
+proverb | maahmaah | There is a proverb about patience. | Maahmaah dulqaadka ku saabsan ayaa jirta.
+mother tongue | afka hooyo | Somali is my mother tongue. | Soomaaligu waa afkayga hooyo.
+# Adverbs that sharpen | Falkaabyo macnaha adkeeya
+% B2
+actually | runtii | Actually, I have never been there. | Runtii, weligay halkaas ma tagin.
+apparently | sida la sheegay | Apparently, the road is closed. | Sida la sheegay, waddadu way xiran tahay.
+approximately | ku dhawaad | It takes approximately two hours. | Ku dhawaad laba saacadood ayay qaadataa.
+barely | si dhib leh | I could barely hear him. | Si dhib leh ayaan ku maqlayay.
+briefly | si kooban | Let me explain briefly. | Aan si kooban u sharxo.
+constantly | si joogto ah | She is constantly on the phone. | Si joogto ah ayay taleefanka ugu jirtaa.
+deliberately | si ula kac ah | He did it deliberately. | Si ula kac ah ayuu u sameeyay.
+entirely | gebi ahaan | I entirely agree. | Gebi ahaan waan ku raacsanahay.
+fortunately | nasiib wanaag | Fortunately, nobody was hurt. | Nasiib wanaag, cidna ma dhaawacmin.
+unfortunately | nasiib darro | Unfortunately, we are closed. | Nasiib darro, waan xiranahay.
+gradually | si tartiib ah | The pain will gradually stop. | Xanuunku si tartiib ah ayuu u joogsan doonaa.
+hardly | ku dhawaad ma | There is hardly any water left. | Ku dhawaad biyo ma harin.
+merely | uun | I am merely asking. | Waan weydiinayaa uun.
+mostly | badanaa | The land is mostly desert. | Dhulku badankiisu waa saxare.
+obviously | sida cad | Obviously, we need more time. | Sida cad, waqti dheeraad ah ayaan u baahannahay.
+occasionally | marmar | We occasionally eat out. | Marmar ayaan dibadda wax ku cunnaa.
+particularly | gaar ahaan | It is not particularly cold. | Si gaar ah uma qabooba.
+previously | hore | He previously worked in a bank. | Hore bangi ayuu uga shaqayn jiray.
+rarely | dhif | It rarely rains here. | Halkan dhif ayuu roob ka da'aa.
+roughly | qiyaas ahaan | There were roughly fifty people. | Qiyaas ahaan konton qof ayaa joogtay.
+simultaneously | isku mar | The two shots came simultaneously. | Labada xabbadood isku mar ayay dhaceen.
+# Formal verbs, A to D | Falal rasmi ah, A ilaa D
+% C1
+accelerate | dedeji | The new road will accelerate trade. | Waddada cusub ganacsiga ayay dedejin doontaa.
+accumulate | urur | Debts accumulate quickly. | Deymuhu dhaqso ayay isu urursadaan.
+adhere | u hoggaansan | We must adhere to the rules. | Waa inaan xeerarka u hoggaansannaa.
+aggravate | sii xumee | Scratching will aggravate the wound. | Xoqiddu dhaawaca way sii xumaynaysaa.
+alter | beddel | Nothing can alter the past. | Wax la soo dhaafay waxba ma beddeli karaan.
+amend | wax ka beddel | They voted to amend the law. | Waxay u codeeyeen in sharciga wax laga beddelo.
+aspire | hiigso | Many young people aspire to study abroad. | Dhallinyaro badan ayaa hiigsata inay dibadda wax ku bartaan.
+attribute | u sabee | They attribute the success to teamwork. | Guusha waxay u sababeeyaan wada shaqayn.
+avert | ka hortag | Quick action can avert a disaster. | Tallaabo degdeg ah ayaa musiibo ka hortegi karta.
+bestow | sii sharaf | They bestow the prize once a year. | Abaalmarinta sannadkii mar ayay bixiyaan.
+coincide | isku beeg | The two holidays coincide this year. | Labada ciid sannadkan way isku beegmaan.
+compel | ku qasab | Hunger may compel people to leave. | Gaajadu dadka way ku qasbi kartaa inay tagaan.
+compile | ururi | We need to compile a list. | Waa inaan liis ururinnaa.
+comply | u hoggaansan | All companies must comply with the law. | Shirkadaha oo dhan waa inay sharciga u hoggaansamaan.
+comprise | ka koobnow | The islands comprise three villages. | Jasiiraduhu saddex tuulo ayay ka kooban yihiin.
+condemn | cambaaree | All leaders condemn the attack. | Hoggaamiyayaasha oo dhan weerarka way cambaareeyaan.
+confer | wada tasho, sii | The lawyers asked to confer in private. | Qareennadu waxay codsadeen inay gaar u wada tashadaan.
+conform | la jaanqaad | She refuses to conform. | Way diiddaa inay dadka la jaanqaaddo.
+constitute | ka dhigan | Women constitute half of the workforce. | Haweenku waa kala bar shaqaalaha.
+contemplate | ka fikir qoto dheer | He would never contemplate leaving. | Weligiis kama fikirayn inuu tago.
+curb | xakamee | The law aims to curb corruption. | Sharcigu wuxuu ujeeddadiisu tahay inuu musuqa xakameeyo.
+deduce | soo saar gunaanad | What can we deduce from this? | Maxaan tan ka soo saari karnaa?
+deem | u arag | The judge may deem it necessary. | Garsooruhu wuu u arki karaa lagama maarmaan.
+depict | sawir | These paintings depict village life. | Sawirradani nolosha tuulada ayay muujiyaan.
+deprive | u diid | Nobody should deprive a child of school. | Cidina waa inaysan ilmo dugsi u diidin.
+deter | ka baji | High prices deter buyers. | Qiimaha sare iibsadayaasha wuu ka bajiyaa.
+devise | hindis | We must devise a better plan. | Waa inaan qorshe ka fiican hindisnaa.
+diminish | yaraaday | His influence began to diminish. | Saameyntiisu way bilaabatay inay yaraato.
+disclose | shaaci | I cannot disclose the name. | Magaca ma shaacin karo.
+discourage | niyad jabi | Don't let one failure discourage you. | Hal guuldarro yaysan ku niyad jebin.
+disregard | iska indho tir | Please disregard my last message. | Fadlan fariintaydii u dambaysay iska indho tir.
+divert | leexi | They want to divert the river. | Waxay rabaan inay webiga leexiyaan.
+# Formal verbs, E to O | Falal rasmi ah, E ilaa O
+% C1
+elicit | soo saar | Her question will elicit an honest answer. | Su'aasheedu jawaab daacad ah ayay soo saari doontaa.
+embark | guda gal | We are about to embark on a new project. | Waxaan ku dhow nahay inaan mashruuc cusub guda galno.
+encounter | la kulan | You may encounter some problems. | Dhibaatooyin qaar waad la kulmi kartaa.
+encompass | ka koobnow | The plan must encompass the whole region. | Qorshuhu waa inuu gobolka oo dhan koobaa.
+endorse | taageer | The union will not endorse him. | Ururku ma taageeri doono.
+entail | u baahnow, keen | What does the job entail? | Shaqadu maxay u baahan tahay?
+entitle | xaq u sii | This card will entitle you to free travel. | Kaarkani wuxuu xaq kuu siinayaa safar bilaash ah.
+envisage | male | I envisage no difficulties. | Dhib ma malaynayo.
+eradicate | ciribtir | We can eradicate polio. | Dabaysha waan ciribtiri karnaa.
+erode | nabaad guuri, wiiq | Lies erode trust. | Beentu kalsoonida ayay wiiqdaa.
+evolve | is beddel si tartiib ah | Languages evolve over time. | Luqaduhu waqti ka dib way isbeddelaan.
+exaggerate | buunbuuni | He tends to exaggerate. | Wuu jecel yahay inuu buunbuuniyo.
+exclude | ka saar | We cannot exclude that possibility. | Suurtagalnimadaas meesha kama saari karno.
+exert | ku dadaal, adeegso | They exert pressure on small shops. | Cadaadis ayay dukaamada yaryar ku saaraan.
+exploit | ka faa'iidayso | Some employers exploit their workers. | Loo-shaqeeyayaasha qaar shaqaalahooda way ka faa'iidaystaan.
+flourish | barwaaqow | Small businesses flourish here. | Ganacsiyada yaryar halkan way ku barwaaqoobaan.
+foster | kobci | Good schools foster curiosity. | Dugsiyada fiican xiisaha ayay kobciyaan.
+grasp | fahan, qabo | It is hard to grasp the scale of it. | Way adag tahay in la fahmo baaxaddeeda.
+halt | jooji | They called for a halt to the fighting. | Waxay ku baaqeen in dagaalka la joojiyo.
+implement | hirgeli | It will take years to implement the reform. | Dib u habaynta hirgelinteedu sannado ayay qaadan doontaa.
+incorporate | ku dar | Try to incorporate more vegetables. | Isku day inaad khudaar badan ku darto.
+induce | keen, ku dhiirri geli | The drug may induce sleep. | Dawadu hurdo way keeni kartaa.
+infer | ka qiyaas | I infer from your silence that you agree. | Aamusnaantaada waxaan ka fahmayaa inaad raacsan tahay.
+inflict | gaadhsii dhib | They did not inflict much damage. | Waxyeello badan ma gaadhsiin.
+inhibit | hor istaag | Fear can inhibit learning. | Cabsidu waxbarashada way hor istaagi kartaa.
+initiate | bilow | Who will initiate the talks? | Yaa wada hadallada bilaabi doona?
+intervene | soo dhexgal | The army refused to intervene. | Ciidanku wuu diiday inuu soo dhexgalo.
+invoke | adeegso (sharci) | He tried to invoke an old law. | Wuxuu isku dayay inuu sharci hore adeegsado.
+lament | ka baroor | Old people lament the loss of the songs. | Dadka waayeelka ahi heesaha lumay way ka baroortaan.
+manipulate | maamul si khiyaano ah | It is easy to manipulate a photo. | Sawir in la khiyaaneeyo waa fudud tahay.
+merge | isku biir | The two banks will merge next year. | Labada bangi sannadka dambe way isku biirayaan.
+nurture | korin | Parents nurture their children's talents. | Waalidku hibooyinka carruurtooda ayay koriyaan.
+obstruct | xannib | Parked cars obstruct the road. | Baabuurta taagan waddada ayay xannibaan.
+oblige | waajib ku yeel | The contract will oblige us to pay. | Heshiisku wuu nagu waajibin doonaa inaan bixinno.
+# Formal verbs, P to W | Falal rasmi ah, P ilaa W
+% C1
+persist | sii jir | If the pain should persist, see a doctor. | Haddii xanuunku sii jiro, dhakhtar u tag.
+plunge | hoos u dhac | Prices may plunge overnight. | Qiimuhu habeen qudhiis ayuu hoos u dhici karaa.
+postpone | dib u dhig | We had to postpone the wedding. | Arooska waa inaan dib u dhignaa noqotay.
+prevail | guulayso, ku badnow | In the end, reason will prevail. | Ugu dambayn caqligu wuu guulaysan doonaa.
+prohibit | mamnuuc | The rules prohibit loud music. | Xeerarku muusigga dheer way mamnuucaan.
+prolong | dheeree | There is no need to prolong the meeting. | Shirka in la dheereeyo loo baahna ma aha.
+provoke | ka caraysii | Don't provoke the dog. | Eyga ha ka caraysiin.
+reassure | u xaqiiji, deji | The nurse tried to reassure him. | Kalkaalisadu waxay isku dayday inay dejiso.
+reinforce | xooji | The new facts reinforce my view. | Xaqiiqooyinka cusub ra'yigayga way xoojiyaan.
+relocate | guur | The company plans to relocate. | Shirkaddu waxay qorsheeysaa inay guurto.
+render | ka dhig | The storm may render the road useless. | Duufaantu waddada waxay ka dhigi kartaa mid aan waxtar lahayn.
+resemble | u ekow | You resemble your mother. | Hooyadaa ayaad u egtahay.
+resign | is casil | The minister had to resign. | Wasiirku waa inuu is casilaa noqotay.
+restrain | xakamee | He could not restrain his tears. | Ilmadiisa ma xakamayn karin.
+resume | dib u bilow | Classes resume on Saturday. | Xiisaduhu Sabtida ayay dib u bilaabmaan.
+revise | dib u eeg | We have to revise our plans. | Qorshayaasheenna waa inaan dib u eegnaa.
+revive | dib u noolee | They want to revive the old festival. | Waxay rabaan inay dabbaaldeggii hore dib u nooleeyaan.
+seize | qabso | Seize the opportunity. | Fursadda qabso.
+speculate | mala-awaal | I would rather not speculate. | Waxaan ka doorbidi lahaa inaanan mala-awaalin.
+stimulate | kici | Games stimulate the mind. | Ciyaaruhu maskaxda ayay kiciyaan.
+substitute | beddel | You can substitute honey for sugar. | Sonkorta malab ayaad ku beddeli kartaa.
+supplement | kabi | She works at night to supplement her income. | Habeenkii ayay shaqaysaa si ay dakhligeeda u kabto.
+suppress | cabburi | They tried to suppress the report. | Waxay isku dayeen inay warbixinta qariyaan.
+surpass | dhaaf | The pupil may surpass his teacher. | Ardaygu macallinkiisa wuu dhaafi karaa.
+testify | markhaati ka fur | Two men agreed to testify. | Laba nin ayaa oggolaatay inay markhaati furaan.
+trigger | kici | A small mistake can trigger a crisis. | Qalad yar ayaa dhibaato kicin kara.
+unveil | daah fur | They will unveil the statue on Friday. | Taallada Jimcaha ayay daah furi doonaan.
+uphold | ilaali, taageer | A judge must uphold the law. | Garsooruhu waa inuu sharciga ilaaliyaa.
+utilise | adeegso | We should utilise every drop of water. | Dhibic kasta oo biyo ah waa inaan ka faa'iidaysannaa.
+violate | ku xadgudub | These acts violate human rights. | Falalkani xuquuqda aadanaha ayay ku xadgudbaan.
+wither | engeg | Without rain the crops will wither. | Roob la'aan dalagyadu way engegi doonaan.
+yield | dhal, u hoggaansan | The land can yield two harvests. | Dhulku laba goosasho ayuu dhali karaa.
+# Nouns of ideas | Magacyada fikradaha
+% C1
+abundance | badnaan | There is an abundance of fish. | Kalluun aad u badan ayaa jira.
+ambiguity | macno laba geesood ah | The law is full of ambiguity. | Sharciga macno laba geesood ah ayaa ka buuxa.
+analysis | falanqayn | A closer analysis shows the opposite. | Falanqayn dhow waxay muujinaysaa lidkeeda.
+aspiration | hiigsi | Her aspiration is to become a judge. | Hiigsigeedu waa inay garsoore noqoto.
+asset | hanti | His patience is a great asset. | Dulqaadkiisu waa hanti weyn.
+barrier | caqabad | Language is no longer a barrier. | Luqaddu hadda caqabad ma aha.
+bias | eex | Every historian has some bias. | Taariikhyahan kastaa eex ayuu leeyahay.
+boundary | xuduud | The river forms a natural boundary. | Webigu xuduud dabiici ah ayuu sameeyaa.
+burden | culays | He did not want to be a burden. | Ma doonayn inuu culays noqdo.
+catalyst | kiciye | The strike was a catalyst for change. | Shaqo joojintu isbeddel ayay kicisay.
+clash | isku dhac | There was a clash between two ideas. | Laba fikradood ayaa isku dhacay.
+compromise | tanaasul | Neither side would accept a compromise. | Labada dhinac midna tanaasul ma aqbalin.
+consensus | isku raac | We reached a consensus. | Isku raac ayaan gaarnay.
+constraint | xaddidaad | Time is our main constraint. | Waqtigu waa xaddidaaddeenna ugu weyn.
+contradiction | is burin | There is a contradiction in his story. | Sheekadiisa is burin ayaa ku jirta.
+controversy | muran | The book caused a controversy. | Buuggu muran ayuu dhaliyay.
+dilemma | labalabayn | I am in a dilemma. | Labalabayn ayaan ku jiraa.
+dispute | khilaaf | The dispute went to court. | Khilaafku maxkamadda ayuu tagay.
+endeavour | dadaal | It was a joint endeavour. | Waxay ahayd dadaal wadajir ah.
+essence | nuxur | Trust is the essence of marriage. | Kalsoonidu waa nuxurka guurka.
+ethic | anshax | She has a strong work ethic. | Anshax shaqo oo adag ayay leedahay.
+excuse | marmarsiiyo | There is no excuse for this. | Tan marmarsiiyo ma leh.
+feature | astaan | The main feature is a large window. | Astaanta ugu weyn waa daaqad weyn.
+flaw | cillad | The plan has one flaw. | Qorshuhu hal cillad ayuu leeyahay.
+framework | qaab-dhismeed | We need a clear framework. | Qaab-dhismeed cad ayaan u baahannahay.
+glimpse | jaleec | I caught a glimpse of the sea. | Badda jaleec ayaan ka helay.
+insight | aragti qoto dheer | The diary gives an insight into his life. | Xusuus-qorku aragti ayuu noloshiisa ka bixiyaa.
+legacy | dhaxal | His songs are his legacy. | Heesihiisu waa dhaxalkiisa.
+loophole | dalool sharci | They found a loophole in the contract. | Heshiiska dalool ayay ka heleen.
+milestone | guul muhiim ah | The thousandth patient was a milestone. | Bukaankii kunaad guul muhiim ah ayuu ahaa.
+norm | caado guud | Large families are the norm here. | Qoysaska waaweyni halkan waa caado.
+obstacle | caqabad | Money is not the only obstacle. | Lacagtu ma aha caqabadda keliya.
+pattern | qaab soo noqnoqda | I see a pattern in these mistakes. | Qaladaadkan qaab soo noqnoqda ayaan ku arkaa.
+paradigm | qaab fikir | The discovery changed the paradigm. | Helitaanku qaabkii fikirka ayuu beddelay.
+prejudice | nacayb hore | Education fights prejudice. | Waxbarashadu nacaybka hore ayay la dagaallantaa.
+prestige | sumcad | The job has prestige but little pay. | Shaqadu sumcad ayay leedahay, laakiin mushahar yar.
+prospect | rajo mustaqbal | There is little prospect of rain. | Rajo yar oo roob ah ayaa jirta.
+rationale | sababayn | What is the rationale behind this? | Sababta ka dambaysa waa maxay?
+remedy | dawo, xal | There is no simple remedy. | Xal fudud ma jiro.
+scope | baaxad | That is beyond the scope of this book. | Taasi baaxadda buuggan way ka baxsan tahay.
+shortage | yaraan | There is a shortage of teachers. | Macallimiin yaraan ayaa jirta.
+tendency | u janjeerid | He has a tendency to talk too much. | Wuu u janjeeraa inuu aad u hadlo.
+threshold | marinka, xad | She stopped at the threshold. | Marinka albaabka ayay istaagtay.
+transition | kala guur | The transition was peaceful. | Kala guurku nabad ayuu ahaa.
+uncertainty | hubaal la'aan | Uncertainty is bad for business. | Hubaal la'aantu ganacsiga way u daran tahay.
+virtue | wanaag, akhlaaq | Patience is a virtue. | Dulqaadku waa wanaag.
+# Adjectives for essays | Tilmaamo maqaallo
+% C1
+abstract | aan la taaban karin | Justice is an abstract idea. | Caddaaladdu waa fikrad aan la taaban karin.
+adverse | taban | The drug has no adverse effects. | Dawadu saameyn taban ma leh.
+ample | ku filan oo badan | There is ample space for everyone. | Qof walba boos ku filan ayaa u jira.
+arbitrary | aan sabab lahayn | The decision was arbitrary. | Go'aanku sabab ma lahayn.
+bold | geesinimo leh | It was a bold decision. | Waxay ahayd go'aan geesinimo leh.
+brief | kooban | His answer was brief. | Jawaabtiisu way kooban tahay.
+chronic | raaga | She suffers from chronic pain. | Xanuun raaga ayay la dhibaatoodaa.
+collective | wadajir ah | It is our collective responsibility. | Waa mas'uuliyaddeenna wadajirka ah.
+concrete evidence | caddayn la taaban karo | There is no concrete evidence. | Caddayn la taaban karo ma jirto.
+confidential | sir ah | This information is confidential. | Macluumaadkani waa sir.
+conventional | caadi ah | They use conventional methods. | Habab caadi ah ayay isticmaalaan.
+deficient | ka dhiman | The soil is deficient in iron. | Ciidda birtu way ka dhiman tahay.
+deliberate | ula kac ah | It was a deliberate lie. | Waxay ahayd been ula kac ah.
+diverse | kala duwan | The city has a diverse population. | Magaaladu dad kala duwan ayay leedahay.
+dominant | ugu xoog badan | English is the dominant language online. | Ingiriisigu waa luqadda ugu badan internetka.
+dubious | shaki leh | His excuse sounds dubious. | Marmarsiiyadiisu shaki ayay leedahay.
+eligible | xaq u leh | You are eligible for a grant. | Deeq waad u qalantaa.
+explicit | cad oo toos ah | The instructions were explicit. | Tilmaamuhu way caddaayeen.
+fragile | jilicsan, jabi og | The peace is still fragile. | Nabaddu weli way jilicsan tahay.
+fundamental | aasaasi ah | There is a fundamental difference. | Farqi aasaasi ah ayaa jira.
+futile | aan waxtar lahayn | It would be futile to argue. | Murankii waxtar ma lahaan lahaa.
+hypothetical | mala-awaal ah | It is a hypothetical question. | Waa su'aal mala-awaal ah.
+imminent | soo dhow | A storm is imminent. | Duufaan ayaa soo dhow.
+implicit | dadban | There was an implicit threat. | Hanjabaad dadban ayaa ku jirtay.
+incompatible | aan isla jaanqaadi karin | The two systems are incompatible. | Labada nidaam isma jaanqaadi karaan.
+indigenous | dhaladka ah | They respect the indigenous people. | Dadka dhaladka ah way ixtiraamaan.
+intricate | murugsan | The carpet has an intricate design. | Roogu naqshad murugsan ayuu leeyahay.
+irrelevant | aan khusayn | Your age is irrelevant. | Da'daadu waxba ma khusayso.
+legitimate | sharci ah | It is a legitimate concern. | Waa walaac sax ah.
+lucrative | faa'iido badan | Fishing can be a lucrative business. | Kalluumaysigu ganacsi faa'iido badan ayuu noqon karaa.
+moderate | dhexdhexaad ah | The wind will be moderate. | Dabayshu way dhexdhexaad ahaan doontaa.
+notorious | sumcad xun | The road is notorious for accidents. | Waddadu shilal ayay caan ku tahay.
+obscure | aan caan ahayn | He wrote an obscure poem. | Gabay aan caan ahayn ayuu qoray.
+persistent | aan ka harin | She has a persistent cough. | Qufac aan ka harin ayay qabtaa.
+plentiful | badan | Water was plentiful in those days. | Waagaas biyuhu way badnaayeen.
+prominent | caan ah, muuqda | He is a prominent lawyer. | Waa qareen caan ah.
+prone | u nugul | The area is prone to floods. | Aaggu daadadka wuu u nugul yahay.
+reckless | aan taxaddar lahayn | He was fined for reckless driving. | Wadid taxaddar la'aan ah ayaa lagu ganaaxay.
+redundant | aan loo baahnayn | This sentence is redundant. | Jumladdan looma baahna.
+robust | adag, xooggan | We need a robust system. | Nidaam adag ayaan u baahannahay.
+skeptical | shakisan | I am skeptical about the numbers. | Tirooyinka waan ka shakisanahay.
+solitary | keli ah | A solitary tree stood on the hill. | Geed keli ah ayaa taagta ku yiil.
+spacious | ballaaran | The flat is bright and spacious. | Gurigu waa iftiin badan yahay oo waa ballaaran.
+stark | cad oo daran | There is a stark contrast between them. | Farqi aad u cad ayaa u dhexeeya.
+tangible | la taaban karo | We need tangible results. | Natiijooyin la taaban karo ayaan u baahannahay.
+tedious | caajis badan | It is a tedious job. | Waa shaqo caajis badan.
+unanimous | isku raac buuxa | The vote was unanimous. | Codku wuxuu ahaa isku raac buuxa.
+viable | suurtagal ah | Is it a viable plan? | Ma qorshe suurtagal ah baa?
+vigorous | firfircoon | He takes vigorous exercise every day. | Maalin walba jimicsi adag ayuu sameeyaa.
+# Doubt, degree and time | Shaki, heer iyo waqti
+% C1
+arguably | lagu doodi karo | It is arguably his best book. | Waxaa lagu doodi karaa inuu yahay buuggiisa ugu fiican.
+allegedly | sida la sheegtay | He allegedly took the money. | Sida la sheegtay lacagta ayuu qaatay.
+conversely | dhanka kale | Conversely, some prices have fallen. | Dhanka kale, qiimaha qaar wuu dhacay.
+inevitably | si aan laga fursan karin | Mistakes will inevitably happen. | Qaladaadku si aan laga fursan karin ayay u dhici doonaan.
+meanwhile | isla markaas | Meanwhile, the children were asleep. | Isla markaas, carruurtu way hurdeen.
+nonetheless | si kastaba | It was hard; nonetheless, we finished. | Way adkayd; si kastaba waan dhammaynay.
+notably | gaar ahaan | Many came, notably the young. | Dad badan ayaa yimid, gaar ahaan dhallinyarada.
+presumably | malaha | You are hungry, presumably. | Malaha waad gaajaysan tahay.
+primarily | ugu horrayn | The book is primarily for teachers. | Buuggu ugu horrayn macallimiinta ayuu u yahay.
+reluctantly | iyada oo aan la rabin | He reluctantly agreed. | Isagoo aan rabin ayuu oggolaaday.
+respectively | siday u kala horreeyaan | Ali and Omar are ten and twelve respectively. | Cali iyo Cumar waa toban iyo laba iyo toban siday u kala horreeyaan.
+seemingly | sida muuqata | It was a seemingly simple question. | Waxay ahayd su'aal sida muuqata fudud.
+subsequently | kadib | He was subsequently released. | Kadib waa la sii daayay.
+thereby | sidaas darteedna | They cut costs, thereby saving jobs. | Kharashka ayay yareeyeen, sidaas darteedna shaqooyin badbaadiyeen.
+virtually | ku dhawaad | Virtually everyone was there. | Ku dhawaad qof walba wuu joogay.
+whereby | taasoo lagu | There is a system whereby neighbours share water. | Waxaa jira nidaam deriska biyaha ku wadaagaan.
+# Words of the learned, A to E | Erayada aqoonyahanka, A ilaa E
+% C2
+aberration | leexasho caadiga | One bad year was an aberration. | Hal sannad oo xun leexasho ayay ahayd.
+abstain | ka aamus, ka joog | Two members chose to abstain. | Laba xubnood waxay doorteen inay codka ka aamusaan.
+abyss | god aan gunti lahayn | The country stood at the edge of an abyss. | Dalku wuxuu taagnaa god gunti la'aan ah geeskiisa.
+acquiesce | aqbal aamusnaan ah | I could not acquiesce in such a lie. | Been noocaas ah ma aqbali karin.
+adamant | go'aan adag | She was adamant that he should stay. | Way ku adkaysatay inuu joogo.
+aesthetic | quruxda la xiriira | The choice was purely aesthetic. | Doorashadu quruxda oo keliya ayay ku saabsanayd.
+affluent | hanti leh | They live in an affluent suburb. | Xaafad hodan ah ayay deggan yihiin.
+alacrity | diyaar u ahaansho | He accepted with alacrity. | Si diyaar ah ayuu u aqbalay.
+amalgam | isku dhis | The dish is an amalgam of two kitchens. | Cuntadu waa isku dhis laba jikood.
+anachronism | wax waqtigiisii dhaafay | A typewriter is an anachronism today. | Makiinadda qoraalku maanta waa wax waqtigiisii dhaafay.
+anomaly | wax aan caadi ahayn | The machine found an anomaly. | Mashiinku wax aan caadi ahayn ayuu helay.
+antipathy | nacayb | I feel no antipathy towards him. | Nacayb uma qabo isaga.
+apathy | dan la'aan | Apathy is worse than anger. | Dan la'aantu carada way ka daran tahay.
+apocryphal | aan la hubin runnimadeeda | The story is probably apocryphal. | Sheekadu malaha run ma aha.
+atrocious | aad u xun | The weather was atrocious. | Cimiladu aad ayay u xumayd.
+avarice | hunguri xumo | His avarice ruined the family. | Hunguri xumidiisu qoyska ayay burburisay.
+banal | caadi oo aan xiiso lahayn | The speech was banal. | Khudbaddu xiiso ma lahayn.
+belligerent | dagaal doon ah | His tone was belligerent. | Codkiisu dagaal doon ayuu ahaa.
+blatant | cad oo aan la qarin | It was a blatant lie. | Waxay ahayd been cad.
+brevity | koobnaan | Brevity is the soul of wit. | Koobnaantu waa nafta xariifnimada.
+cacophony | buuq codad ah | We woke to a cacophony of birds. | Buuq shimbiro ah ayaan ku toosnay.
+candour | run sheegid | I appreciate your candour. | Run sheegiddaada waan qaddarinayaa.
+catharsis | dareen nadiifin | Writing was a kind of catharsis. | Qorriinku wuxuu ahaa nooc dareen nadiifin ah.
+caustic | afmiishaar | She is famous for her caustic humour. | Kaftankeeda afmiishaarka ah ayay caan ku tahay.
+clandestine | qarsoodi ah | They held clandestine meetings. | Shirar qarsoodi ah ayay qabteen.
+cogent | qancin leh | He made a cogent argument. | Dood qancin leh ayuu keenay.
+commensurate | u dhigma | The pay is commensurate with experience. | Mushaharku waayo-aragnimada ayuu u dhigmaa.
+conundrum | halxiraale adag | It is a moral conundrum. | Waa halxiraale anshaxeed.
+culpable | dambi leh | The court found him culpable. | Maxkamaddu dambi ayay ku heshay.
+cursory | dusha ka dhaaf | A cursory look is not enough. | Dusha ka dhaaf kuma filna.
+dearth | yaraan | There is a dearth of good translators. | Turjumaanno fiican yaraan ayaa ka jirta.
+debacle | fashil weyn | The election was a debacle. | Doorashadu fashil weyn ayay ahayd.
+decorum | edeb rasmi ah | He behaved with great decorum. | Edeb weyn ayuu ku dhaqmay.
+demise | geeri, dhammaad | The radio hastened the demise of the newspaper. | Raadiyuhu dhammaadka wargeyska ayuu dedejiyay.
+derogatory | liidid ah | Don't use derogatory words. | Erayo liidid ah ha isticmaalin.
+despondent | rajo beelay | She grew despondent after the third letter. | Warqaddii saddexaad kadib rajo ayay beeshay.
+dichotomy | laba u kala qaybsan | It is a false dichotomy. | Waa laba u kala qaybin been ah.
+disdain | yasid | He looked at the food with disdain. | Cuntada yasid ayuu ku eegay.
+dogma | caqiido aan la doodin | Science should have no dogma. | Saynisku waa inaysan lahaan caqiido aan la doodin.
+ebullient | farxad la qarxaya | The bride was ebullient. | Aroosaddu farxad ayay la qarxaysay.
+egregious | aad u xun oo cad | It was an egregious error. | Waxay ahayd qalad aad u xun.
+emulate | ku dayo | He tries to emulate his teacher. | Macallinkiisa ayuu isku dayaa inuu ku daydo.
+enigma | qarsoodi la yaab leh | He remains an enigma to us. | Weli qarsoodi ayuu nagu yahay.
+ephemeral | aan raagin | Fame is ephemeral. | Caannimadu ma raagto.
+equanimity | xasillooni | She took the loss with equanimity. | Khasaaraha xasillooni ayay ku qaadatay.
+esoteric | dad yar oo keliya garto | The book is too esoteric for me. | Buuggu aniga aad ayuu iigu adag yahay.
+exquisite | aad u qurxoon | The cloth is exquisite. | Maradu aad ayay u qurxoon tahay.
+# Words of the learned, F to O | Erayada aqoonyahanka, F ilaa O
+% C2
+facetious | kaftan aan munaasab ahayn | I was being facetious, forgive me. | Waan kaftamayay, i cafi.
+fastidious | aad u dooran og | He is fastidious about his clothes. | Dharkiisa aad ayuu u fiiro gaar ah siiyaa.
+fervent | xamaasad badan | She is a fervent supporter. | Waa taageere xamaasad badan.
+flagrant | cad oo xad gudub ah | It was a flagrant breach of the rules. | Waxay ahayd xadgudub cad.
+foible | caado yar oo daciif ah | Every man has his foible. | Nin kastaa caado yar oo daciif ah ayuu leeyahay.
+fortuitous | nasiib ku yimid | Our meeting was fortuitous. | Kulankeennu nasiib ayuu ku yimid.
+garrulous | hadal badan | The garrulous driver never stopped. | Darawalkii hadalka badnaa weligiis ma joogsan.
+gratuitous | aan loo baahnayn | The film is full of gratuitous violence. | Filimka rabshad aan loo baahnayn ayaa ka buuxda.
+gregarious | dad jecel | He was gregarious and well liked. | Dad ayuu jeclaa, waana la jeclaa.
+hackneyed | aad loo isticmaalay | Avoid hackneyed phrases. | Weedhaha aad loo isticmaalay ka fogow.
+hapless | nasiib daran | The hapless tourist lost everything. | Dalxiisihii nasiibka darnaa wax walba wuu lumiyay.
+heresy | bidco, ra'yi la diido | To doubt him was heresy. | In laga shakiyo waxay ahayd bidco.
+hubris | kibir xad dhaaf ah | It was hubris that destroyed him. | Kibirka ayaa burburiyay.
+iconoclast | caado jebiye | The poet was an iconoclast. | Gabyaagu caado jebiye ayuu ahaa.
+immutable | aan is beddelin | There are no immutable laws of fashion. | Labbisku xeerar aan is beddelin ma laha.
+impasse | meel la isku mari waayay | The talks reached an impasse. | Wada hadalladu meel la isku mari waayay ayay gaareen.
+impeach | xil ka qaadid maxkamadeed | Parliament voted to impeach him. | Baarlamaanku wuxuu u codeeyay in xilka laga qaado.
+impetuous | degdeg badan | He regretted his impetuous words. | Erayadiisii degdegga ahaa wuu ka qoomamooday.
+implacable | aan la qancin karin | She was his implacable enemy. | Waxay ahayd cadowgiisa aan la qancin karin.
+inadvertent | aan ula kac ahayn | It was an inadvertent mistake. | Waxay ahayd qalad aan ula kac ahayn.
+incisive | fiiqan oo cad | She asked an incisive question. | Su'aal fiiqan ayay weydiisay.
+incongruous | aan meesha ku habboonayn | He looked incongruous in a suit. | Suudhka kuma habboonayn.
+indelible | aan tirtirmin | It left an indelible mark on me. | Raad aan tirtirmin ayay igu reebtay.
+ineffable | aan erayo lagu sheegi karin | There was an ineffable sadness in it. | Murugo aan la sheegi karin ayaa ku jirtay.
+inept | aan karti lahayn | The inept clerk lost our papers. | Karraanigii karti darnaa waraaqaheennii ayuu lumiyay.
+inexorable | aan la joojin karin | Time is inexorable. | Waqtiga lama joojin karo.
+insidious | si tartiib ah u dila | Debt is an insidious enemy. | Deyntu waa cadow si tartiib ah kuu dila.
+insular | dhinaciisa ku xiran | Small towns can be insular. | Magaalooyinka yaryar way isku xirnaan karaan.
+intransigent | tanaasul diid | Both sides remained intransigent. | Labada dhinacba tanaasul way diideen.
+inveterate | caado ku raagay | He is an inveterate liar. | Waa beenaale caado ku raagay.
+jeopardise | khatar geli | Don't jeopardise your future. | Mustaqbalkaaga khatar ha gelin.
+laconic | erayo yar | His reply was laconic: "No." | Jawaabtiisu erayo yar ayay ahayd: "Maya."
+laudable | mudan ammaan | It was a laudable attempt. | Waxay ahayd isku day ammaan mudan.
+lethargic | caajis iyo daal | The heat made us lethargic. | Kulaylku caajis ayuu nagu riday.
+magnate | hanti badane | The shipping magnate owned the port. | Hanti badanaha maraakiibta ayaa dekedda lahaa.
+malleable | la qaabayn karo | Young minds are malleable. | Maskaxda yaryar waa la qaabayn karaa.
+mundane | maalin walba ah | She finds beauty in mundane things. | Qurux ayay ka heshaa waxyaabaha maalin walba.
+nebulous | aan caddayn | The plan is still nebulous. | Qorshuhu weli ma cadda.
+nefarious | sharrow ah | They had no nefarious purpose. | Ujeeddo xun ma lahayn.
+oblivious | aan ka warqabin | He was oblivious to the danger. | Khatarta kama warqabin.
+omniscient | wax walba og | The story has an omniscient narrator. | Sheekadu waxay leedahay sheekeeye wax walba og.
+onerous | culays ah | It was an onerous duty. | Waxay ahayd waajib culus.
+opulent | hodantinimo badan | They met in an opulent palace. | Qasri hodantinimo badan ayay ku kulmeen.
+# Words of the learned, P to Z | Erayada aqoonyahanka, P ilaa Z
+% C2
+panacea | dawo wax walba | Technology is no panacea. | Tiknoolajiyadu dawo wax walba ma aha.
+paragon | tusaale dhammaystiran | She was a paragon of patience. | Waxay ahayd tusaalaha dulqaadka.
+parochial | aragti cidhiidhi ah | His view of the world is parochial. | Aragtidiisa dunidu way cidhiidhi tahay.
+parsimonious | bakhayl | The parsimonious old man kept every coin. | Odaygii bakhaylka ahaa lacag kasta wuu haystay.
+penchant | jacayl gaar ah | He has a penchant for old hats. | Koofiyado hore ayuu jecel yahay.
+perfunctory | si iska yeel ah | She gave a perfunctory smile. | Dhoollacaddayn iska yeel ah ayay samaysay.
+pernicious | aad u dhib badan | Gossip has a pernicious effect. | Xantu saameyn dhib badan ayay leedahay.
+perspicacious | fahmo dheer | A perspicacious reader will notice. | Akhriste fahmo dheeri wuu dareemi doonaa.
+plethora | aad u badan | There is a plethora of advice online. | Internetka talo aad u badan ayaa taal.
+precarious | aan deganayn | They lead a precarious existence. | Nolol aan deganayn ayay ku nool yihiin.
+precipitate | si degdeg ah u keen | One shot could precipitate a war. | Hal xabbad ayaa dagaal dedejin karta.
+prerogative | xaq gaar ah | It is a parent's prerogative to worry. | Walaacu waa xaqa gaarka ah ee waalidka.
+prodigious | baaxad weyn oo yaab leh | She has a prodigious memory. | Xusuus yaab leh ayay leedahay.
+prolific | wax badan soo saara | He was a prolific writer. | Wuxuu ahaa qoraa wax badan qora.
+propensity | u janjeerid dabiici ah | Goats have a propensity to escape. | Riyuhu waxay u janjeeraan inay baxsadaan.
+prosaic | caadi oo aan male lahayn | The truth is more prosaic. | Runtu way ka caadisan tahay.
+quandary | jahawareer go'aan | I was in a quandary. | Jahawareer go'aan ayaan ku jiray.
+quintessential | tusaalaha ugu saxan | It is the quintessential port town. | Waa magaalo dekadeed tusaalaha ugu saxan.
+raze | dhulka la simid | They threatened to raze the village. | Waxay ku hanjabeen inay tuulada dhulka la simaan.
+recalcitrant | madax adag | The recalcitrant donkey would not move. | Dameerkii madaxa adkaa dhaqaaqi kari waayay.
+redolent | urta ama xusuusta wata | The kitchen was redolent of cardamom. | Jikadu waxay ka urtay hayl.
+remiss | dayacay waajib | I would be remiss not to thank you. | Waan dayacan lahaa haddaanan kuu mahadcelin.
+replete | ka buuxa | The report is replete with errors. | Warbixinta qaladaad ayaa ka buuxa.
+revere | aad u qaddari | They revere their poets. | Gabyaayadooda aad ayay u qaddariyaan.
+rudimentary | aasaasi ah oo fudud | My French is rudimentary. | Faransiiskaygu waa aasaasi.
+scathing | dhaleecayn adag | The review was scathing. | Qiimayntu dhaleecayn adag ayay ahayd.
+serendipity | nasiib wanaag kedis ah | They met by serendipity. | Nasiib wanaag kedis ah ayay ku kulmeen.
+spurious | been abuur ah | The claim proved spurious. | Sheegashadu been ayay noqotay.
+stoic | dulqaad badan | He was stoic about the pain. | Xanuunka dulqaad badan ayuu ku qaatay.
+surreptitious | si dhuumasho ah | She took a surreptitious look at her watch. | Saacaddeeda si dhuumasho ah ayay u eegtay.
+temerity | dhac ku ahaan | He had the temerity to ask for more. | Wuxuu ku dhacay inuu wax kale weydiisto.
+trepidation | cabsi gariir leh | I opened the letter with trepidation. | Warqadda cabsi ayaan ku furay.
+trite | la daalay | The remark was trite but true. | Hadalku waa la daalay, laakiin run ayuu ahaa.
+truculent | dagaal badan | The boy was truculent all evening. | Wiilku fiidkii oo dhan dagaal ayuu doonayay.
+untenable | aan la difaaci karin | His position became untenable. | Mowqifkiisu wuxuu noqday mid aan la difaaci karin.
+vacuous | madhan | It was a vacuous speech. | Waxay ahayd khudbad madhan.
+venerable | waayeel la ixtiraamo | The venerable judge retired. | Garsoorihii la ixtiraami jiray wuu hawlgabay.
+vicarious | dad kale ku raaxaysi | Reading gives us vicarious adventures. | Akhrisku wuxuu na siiyaa tacabbur aan dad kale ku noolaanno.
+volatile | si degdeg ah isu beddela | Oil prices are volatile. | Qiimaha shidaalku degdeg ayuu isu beddelaa.
+voracious | aan ka dhergin | She is a voracious reader. | Waa akhriste aan ka dhergin.
+wane | sii yaraaday | His popularity began to wane. | Caannimadiisu way bilaabatay inay sii yaraato.
+whimsical | male-awaal kaftan leh | The garden has a whimsical charm. | Beertu soo jiidasho male-awaal leh ayay leedahay.
+zealous | aad u dadaal badan | The zealous guard checked twice. | Ilaaliyihii dadaalka badnaa laba jeer ayuu hubiyay.
 @grammar
 # am, is, are
 % A1
@@ -4772,6 +5279,227 @@ A Might I ask why? Surely nobody is better qualified. | Ma weydiin karaa sababta
 B On paper, perhaps. But my heart is in the classroom, not the office. | Warqad ahaan, malaha. Laakiin qalbigaygu fasalka ayuu ku jiraa, ma aha xafiiska.
 A I can hardly argue with that, much as I would like to. | Taas kama doodi karo, in kasta oo aan jeclaan lahaa.
 B Should you need an old teacher's opinion, my door is always open. | Haddii aad u baahato ra'yiga macallin hore, albaabkaygu mar walba waa furan yahay.
+# At the bus stop | Istaanka baska
+% A1
+A Excuse me, does this bus go to the market? | Iga raalli ahow, baskani suuqa ma aadaa?
+B No, it goes to the hospital. You need number five. | Maya, isbitaalka ayuu aadaa. Lambar shan ayaad u baahan tahay.
+A When does number five come? | Lambar shan goorma ayuu yimaadaa?
+B In ten minutes, I think. | Toban daqiiqo gudahood, ayaan u malaynayaa.
+A How much is the ticket? | Tigidhku waa immisa?
+B Half a dollar. You pay the driver. | Nus doollar. Darawalka ayaad siinaysaa.
+A Thank you very much. | Aad baad u mahadsan tahay.
+B You're welcome. Look, here it comes! | Adaa mudan. Eeg, waa kan soo socda!
+# At the fruit shop | Dukaanka miraha
+% A1
+A Good morning. Can I help you? | Subax wanaagsan. Ma ku caawin karaa?
+B Yes, please. I want some mangoes. | Haa, fadlan. Cambe ayaan rabaa.
+A How many would you like? | Immisa ayaad rabtaa?
+B Six, please. Are they sweet? | Lix, fadlan. Ma macaan yihiin?
+A Very sweet. They are from Afgooye. | Aad ayay u macaan yihiin. Afgooye ayay ka yimaadeen.
+B Good. And a kilo of bananas. | Fiican. Iyo kiilo muus ah.
+A That's four dollars, please. | Waa afar doollar, fadlan.
+B Here you are. Goodbye! | Waa kan. Nabad gelyo!
+# My new neighbor | Deriskayga cusub
+% A1
+A Hello! Are you our new neighbor? | Salaan! Ma adigaa ah deriskeenna cusub?
+B Yes, I am. My name is Faisal. | Haa, waa aniga. Magacaygu waa Faysal.
+A Welcome, Faisal! I'm Hibo. I live next door. | Soo dhowow, Faysal! Waxaan ahay Hibo. Guriga xiga ayaan ku noolahay.
+B Nice to meet you. Is there a mosque near here? | Waan ku faraxsanahay kulankaaga. Masjid ma u dhow yahay halkan?
+A Yes, at the end of this street. | Haa, waddadan dhammaadkeeda.
+B And where do you buy bread? | Rootigase xaggee ka iibsataa?
+A From the small shop on the corner. It opens at six. | Dukaanka yar ee geeska. Lixda ayuu furmaa.
+B Thank you. You are very kind. | Mahadsanid. Aad ayaad u naxariis badan tahay.
+# At the barber | Timo jarista
+% A2
+A Hi, do you have time for me now? | Salaan, hadda waqti ma ii haysaa?
+B Sit down, please. You're next. How would you like it? | Fadlan fadhiiso. Adigaa xiga. Sidee ayaad rabtaa?
+A Short at the sides, but not too short on top. | Dhinacyada gaabi, laakiin dusha aad ha u gaabin.
+B No problem. Is it for something special? | Dhib ma leh. Wax gaar ah ma u tahay?
+A My brother is getting married tomorrow. | Walaalkay ayaa berri guursanaya.
+B Congratulations! Then we must do the beard too. | Hambalyo! Markaa garka sidoo kale waa inaan sameynaa.
+A Good idea. How long will it take? | Fikrad fiican. Intee ayay qaadan doontaa?
+B About twenty minutes. Would you like some tea while you wait? | Ilaa labaatan daqiiqo. Shaah ma rabtaa inta aad sugayso?
+A Yes, please. With a little sugar. | Haa, fadlan. Sonkor yar leh.
+B There, finished. What do you think? | Waa tan, waan dhammeeyay. Maxaad u malaynaysaa?
+A Perfect! I look like a different man. | Aad u fiican! Nin kale ayaan u ekahay.
+# Lost in the city | Magaalada ku lumid
+% A2
+A Are you lost? You look worried. | Ma luntay? Waxaad u muuqataa qof walwalsan.
+B Yes, a little. I'm looking for the Sahafi Hotel. | Haa, xoogaa. Waxaan raadinayaa Hoteelka Saxafi.
+A You're going the wrong way. It's behind you. | Jid qaldan ayaad u socotaa. Waa gadaashaada.
+B Oh no. I have walked for half an hour! | Alla! Nus saac ayaan soconayay!
+A Don't worry. Go back to the traffic lights and turn right. | Ha walwalin. Nalalka taraafikada ku noqo oo midig u leexo.
+B Right at the traffic lights. And then? | Midig nalalka. Kadibna?
+A Go straight on until you see a blue building. It's opposite. | Toos u soco ilaa aad aragto dhisme buluug ah. Waa ka soo horjeedkiisa.
+B Is it far? | Ma fog tahay?
+A Ten minutes on foot. Or I can call you a taxi. | Toban daqiiqo oo lug ah. Ama tagsi ayaan kuu yeeri karaa.
+B No, thanks. I'll walk. You've been very helpful. | Maya, mahadsanid. Waan lugaynayaa. Aad ayaad ii caawisay.
+# A birthday present | Hadiyad dhalasho
+% A2
+A It's Mum's birthday on Sunday. What are we going to give her? | Axadda waa dhalashada hooyo. Maxaan siinaynaa?
+B Last year we gave her a scarf. She never wears it. | Sannadkii hore masar ayaan siinnay. Weligeed ma xirato.
+A Because you chose the color! | Maxaa yeelay adigaa midabka doortay!
+B All right, all right. What about a phone? | Waa yahay, waa yahay. Taleefan ka warran?
+A Too expensive. How much money do you have? | Aad ayuu u qaali yahay. Immisa lacag ah ayaad haysaa?
+B Fifteen dollars. And you? | Shan iyo toban doollar. Adiguse?
+A Twenty. We could buy her a good teapot. The old one is broken. | Labaatan. Waxaan u iibin karnaa kildhi shaah oo fiican. Kii hore wuu jaban yahay.
+B That's better than my idea. And I'll make a cake. | Taasi way ka fiican tahay fikraddayda. Aniguna keeg ayaan samaynayaa.
+A Please don't. We'll buy one. | Fadlan ha samayn. Mid ayaan iibsanaynaa.
+# Returning a phone | Taleefan celin
+% B1
+A Good afternoon. I bought this phone here two weeks ago, and it keeps switching itself off. | Galab wanaagsan. Taleefankan laba toddobaad ka hor ayaan halkan ka iibsaday, iskiisna wuu u damayaa.
+B I'm sorry to hear that. Have you tried charging it overnight? | Waan ka xumahay. Ma isku dayday inaad habeenkii oo dhan jaarjarto?
+A Yes, several times. It works for an hour, and then the screen goes black. | Haa, dhowr jeer. Saacad ayuu shaqeeyaa, kadib shaashaddu way madowdaa.
+B Do you still have the receipt? | Rasiidka weli ma haysaa?
+A Of course. Here it is. You said there was a one-year guarantee. | Dabcan. Waa kan. Waxaad sheegteen inuu leeyahay dammaanad sannad ah.
+B That's right. We can repair it, but it will take about ten days. | Waa sax. Waan dayactiri karnaa, laakiin toban maalmood ayay qaadan doontaa.
+A Ten days is too long. I need it for work. Could you give me a new one instead? | Toban maalmood aad ayay u dheer tahay. Shaqada ayaan ugu baahanahay. Mid cusub ma i siin kartaa beddelkiisa?
+B I'd have to ask the manager. If it broke within fourteen days, we usually can. | Waa inaan maamulaha weydiiyaa. Haddii afar iyo toban maalmood gudahood uu ku jabo, badanaa waan awoodnaa.
+A Today is the fourteenth day. | Maanta waa maalinta afar iyo tobnaad.
+B Then you're just in time. Give me five minutes. | Markaa waqtigii ayaad timid. Shan daqiiqo i sii.
+# Giving advice to a friend | Saaxiib talo siin
+% B1
+A You look terrible. Haven't you slept? | Aad ayaad u daallan tahay u eg tahay. Miyaadan seexan?
+B Not much. I've got two exams this week, and I haven't started on the second one. | Wax badan maya. Toddobaadkan laba imtixaan ayaan leeyahay, kan labaadna weli ma bilaabin.
+A If I were you, I'd make a plan instead of staying up all night. | Haddaan ahaan lahaa adiga, qorshe ayaan samayn lahaa halkii aan habeenkii oo dhan soo jeedi lahaa.
+B I've tried that. The plan was wonderful. I didn't follow it. | Waan isku dayay. Qorshuhu wuu fiicnaa. Ma raacin.
+A What makes it so difficult? | Maxaa sidaas u adkaynaya?
+B My phone, mostly. I look at it for a minute, and an hour is gone. | Taleefankayga, inta badan. Daqiiqad ayaan eegaa, saacadna way tagtay.
+A Then give it to me until Thursday. | Markaa aniga i sii ilaa Khamiista.
+B Are you serious? What if somebody calls? | Ma dhab baa? Ka warran haddii qof i soo waco?
+A I'll tell them you're studying. They'll be very impressed. | Waxaan u sheegi doonaa inaad wax baranayso. Aad ayay kuula dhici doonaan.
+B All right, but you mustn't read my messages. | Waa yahay, laakiin waa inaadan fariimahayga akhrin.
+A I promise. Now go home, sleep for two hours, and then begin with the hardest chapter. | Waan ballan qaadayaa. Hadda guriga tag, laba saacadood seexo, kadibna cutubka ugu adag ka bilow.
+# An accident on the road | Shil waddada ka dhacay
+% B1
+A Are you all right? I saw the whole thing from the shop. | Ma fiican tahay? Dukaanka ayaan ka arkay wixii dhacay oo dhan.
+B I think so. My knee hurts, but I can stand. | Waan u malaynayaa. Jilibka ayaa i xanuunaya, laakiin waan istaagi karaa.
+A Sit down for a moment. You were riding slowly; he didn't even look. | In yar fadhiiso. Si tartiib ah ayaad u waday; xitaa ma eegin.
+B Did you get the number of the car? | Lambarka baabuurka ma qaadatay?
+A Yes, I wrote it on my hand. It was a white taxi. | Haa, gacantayda ayaan ku qoray. Wuxuu ahaa tagsi cad.
+B Thank you. I was too shocked to notice anything. | Mahadsanid. Aad ayaan u naxay oo waxba ma dareemin.
+A Shall I call an ambulance, or is there somebody I can phone for you? | Ambalaas ma u yeeraa, mise ma jiraa qof aan kuu waco?
+B Could you call my sister? Her number is in my phone, but the screen is broken. | Walaashay ma ii wici kartaa? Lambarkeedu taleefankayga ayuu ku jiraa, laakiin shaashaddu way jabtay.
+A Use mine. What's her number? | Kayga isticmaal. Lambarkeedu waa immisa?
+B You're very kind. I'm glad you were here. | Aad ayaad u naxariis badan tahay. Waan ku faraxsanahay inaad halkan joogtay.
+# Asking for a pay rise | Mushahar kordhin codsi
+% B2
+A Thanks for seeing me. I'd like to talk about my salary, if this is a good moment. | Waad ku mahadsan tahay inaad i aragtay. Waxaan jeclaan lahaa inaan mushaharkayga ka hadlo, haddii waqtigu fiican yahay.
+B Go ahead. I had a feeling this was coming. | Soo wad. Waan dareemayay inay tani imanayso.
+A I've been here for three years, and since January I've also been doing Samira's work. | Saddex sano ayaan halkan joogay, Janaayo ilaa haddana shaqadii Samiira ayaan sidoo kale qabanayay.
+B That's true, and we've noticed. The trouble is that the budget for this year has already been fixed. | Waa run, waana dareennay. Dhibku waa in miisaaniyadda sannadkan horeba loo go'aamiyay.
+A I understand that. But replacing me would cost considerably more than what I'm asking for. | Waan fahmayaa. Laakiin beddelkaygu wuxuu ku kici lahaa wax aad uga badan waxa aan codsanayo.
+B Is that a threat? | Ma hanjabaad baa taasi?
+A Not at all. I'd much rather stay. I just want you to see the whole picture. | Haba yaraatee. Waxaan doorbidi lahaa inaan sii joogo. Waxaan rabaa uun inaad sawirka oo dhan aragto.
+B Fair enough. What figure did you have in mind? | Waa caddaalad. Tiradee ayaad maskaxda ku haysay?
+A Twelve percent, or eight percent and one day a week from home. | Laba iyo toban boqolkiiba, ama siddeed boqolkiiba iyo hal maalin toddobaadkii oo guriga ah.
+B The second is something I could defend. Give me until the end of the month. | Kan labaad waa wax aan difaaci karo. Dhammaadka bisha ilaa i sii.
+A I appreciate that. Could we put it in writing, so that neither of us forgets? | Waan kaaga mahadcelinayaa. Ma qoraal ku samayn karnaa, si aan midkeenna u illoobin?
+# Is social media good for us? | Baraha bulshadu ma noo fiican yihiin?
+% B2
+A I've deleted all my accounts. You should try it. | Akoonnadaydii oo dhan waan tirtiray. Waa inaad isku daydo.
+B And how do you keep in touch with your family abroad? | Sidee ayaad ula xiriirtaa qoyskaaga dibadda?
+A I ring them. It turns out that they have voices. | Waan wacaa. Waxaa soo baxday inay codad leeyihiin.
+B Very funny. But it isn't that simple. My mother sells her cloth through those pages. | Kaftan fiican. Laakiin sidaas uma fududa. Hooyaday maradeeda boggagaas ayay ku iibisaa.
+A I'm not against using it for business. What worries me is what it does to children. | Kama soo horjeedo in ganacsi loo isticmaalo. Waxa i walaacinaya waa waxa uu carruurta ku sameeyo.
+B People said the same about television, and before that about novels. | Dadku sidaas oo kale ayay telefishinka ka yiraahdeen, ka horna sheekooyinka qoran.
+A True, but a novel didn't send you messages at two in the morning. | Run, laakiin buug sheeko labada habeennimo fariimo kuuma soo diri jirin.
+B You have a point. So the problem isn't the thing itself, it's that it never ends. | Waad saxsan tahay. Markaa dhibku ma aha shayga laftiisa, ee waa inuusan weligiis dhammaan.
+A Exactly. A book has a last page. | Saxda ah. Buuggu bog ugu dambeeya ayuu leeyahay.
+B Then perhaps we should teach children to make their own last page. | Markaa malaha waa inaan carruurta baranno inay bogga ugu dambeeya iyagu sameeyaan.
+# The neighbour's music | Muusigga deriska
+% B2
+A I'm sorry to bother you so late, but could you turn the music down? | Waan ka xumahay inaan xilligan dambe ku dhibo, laakiin muusigga ma yarayn kartaa?
+B Is it really that loud? We're only a few people. | Dhab ahaan ma sidaas buu u cod dheer yahay? Dhowr qof oo keliya ayaan nahay.
+A The walls are thin. I can tell you what song you're playing in my kitchen. | Derbiyadu waa dhuuban yihiin. Jikadayda ayaan kaaga sheegi karaa heesta aad shidaysaan.
+B Oh. I had no idea. Why didn't you say something before? | Alla. Waxba kama ogayn. Maxaad hore wax u odhan weyday?
+A I did leave a note last month. | Bishii hore qoraal ayaan kuu dhaafay.
+B That was you? It had no name on it. I thought it was from the landlord. | Ma adiga ayay ahayd? Magac kuma qornayn. Waxaan u maleeyay inuu ka yimid mulkiilaha.
+A I should have knocked. I have a baby who wakes up at every sound. | Waa inaan garaacay. Ilmo yar oo sanqar kasta ku tooska ayaan leeyahay.
+B In that case, we'll stop now. My sister is leaving for Canada tomorrow, so it's a bit of a farewell. | Haddii ay sidaas tahay, hadda waan joojinaynaa. Walaashay berri ayay Kanada u baxaysaa, markaa waa sagootin yar.
+A Then don't stop altogether. Just close the window and turn down the bass. | Markaa gebi ahaan ha joojin. Daaqadda uun xir oo codka hoose yaree.
+B Thank you for understanding. And next time, knock. There will be cake. | Waad ku mahadsan tahay fahamkaaga. Marka xigtana, garaac. Keeg ayaa jiri doona.
+# Breaking difficult news to a patient | Bukaan war adag u sheegid
+% C1
+A Please, sit down. I have your results here, and I'd like to go through them with you calmly. | Fadlan, fadhiiso. Natiijooyinkaagii halkan ayaan ku hayaa, waxaanan jeclaan lahaa inaan si deggan kuula eego.
+B That doesn't sound good. | Taasi uma dhawaaqayso wax fiican.
+A It's serious, but it's also something we know how to treat. You have type two diabetes. | Waa arrin dhab ah, laakiin sidoo kale waa wax aan naqaan sida loo daaweeyo. Waxaad qabtaa sonkorta nooca labaad.
+B Are you quite sure? I feel perfectly well. | Ma hubtaa? Aad ayaan u fiicanahay.
+A Many people do at this stage, which is precisely why it's so often missed. | Dad badan ayaa marxaladdan sidaas dareema, waana sababta saxda ah ee badanaa loo seego.
+B My father lost a leg to it. | Aabbahay lug ayuu ku waayay.
+A I know, and I'm sorry. But his was found very late, whereas yours has been caught early. | Waan ogahay, waana ka xumahay. Laakiin kiisa aad ayuu u daahay, halka kaaga goor hore la helay.
+B So what am I supposed to do? Give up everything I enjoy? | Markaa maxaan sameeyaa? Ma wax walba oo aan jeclahay ayaan ka tagaa?
+A Not everything. Let's start with two changes, not twenty: less sugar in your tea, and half an hour of walking a day. | Wax walba maya. Aan ka bilowno laba isbeddel, labaatan maya: sonkorta shaaha oo yaraata, iyo nus saac oo socod ah maalintii.
+B And if that isn't enough? | Haddii taasi ku filnaan weydo?
+A Then we have good medicines. But I'd be surprised if you didn't manage a great deal by yourself. | Markaa daawooyin fiican ayaan haynaa. Laakiin waan la yaabi lahaa haddaadan wax badan iskaa u qaban.
+B Could you write that down for my wife? She won't believe me about the tea. | Taas xaaskayga ma u qori kartaa? Shaaha kama rumaysan doonto.
+# A disagreement about inheritance | Khilaaf dhaxal
+% C1
+A Before we go any further, may I suggest that nobody raises their voice today? | Intaanan sii wadin, ma soo jeedin karaa in cidina maanta codkeeda kor u qaadin?
+B I have no intention of shouting. I merely want what was promised to me. | Ujeeddo qaylo ah ma lihi. Waxaan rabaa uun wixii la ii ballan qaaday.
+A By whom, if I may ask? There is nothing about it in the will. | Yaa ballan qaaday, haddaan weydiin karo? Dardaaranka wax ku saabsan kuma qorna.
+B By Father himself, the summer before he died. You were abroad at the time. | Aabbe laftiisa, xagaagii uusan dhiman ka hor. Adigu markaas dibadda ayaad joogtay.
+A I don't doubt that you believe that. But you can see how it looks from where I'm sitting. | Kama shakinayo inaad taas rumaysan tahay. Laakiin waad arki kartaa siday halkan aan fadhiyo uga muuqato.
+B It looks as though I'm after the land. I'm after the well. He dug it with me, not with you. | Waxay u muuqataa inaan dhulka raadinayo. Ceelka ayaan raadinayaa. Aniga ayuu ila qoday, adiga maya.
+A That's the first time you've mentioned the well. | Waa markii ugu horraysay ee aad ceelka sheegto.
+B Nobody asked. You've all been talking about square metres. | Cidina ma weydiin. Dhammaantiin mitir laba jibbaaran ayaad ka hadlaysaan.
+A Then let me put it to you differently. Suppose the land is divided equally, and the well stays yours, provided that the rest of us may draw from it. | Markaa aan si kale kuugu dhigo. Ka soo qaad in dhulka si siman loo qaybiyo, ceelkuna kaaga ahaado, haddii inteenna kale ay ka dhaansan karto.
+B Draw from it, yes. Sell from it, no. | Ka dhaansan, haa. Ka iibin, maya.
+A I think we could all live with that. Shall I have it drawn up? | Waxaan u malaynayaa inaan dhammaanteen ku noolaan karno. Ma qoraal ka samaysiiyaa?
+B Do. And put his name on it, not mine. | Samee. Magaciisana ku qor, kayga maya.
+# The consultant's advice | Talada la-taliyaha
+% C1
+A I've read your report twice, and I have to say that I find the conclusion hard to swallow. | Warbixintaada laba jeer ayaan akhriyay, waana inaan iraahdaa gunaanadka way igu adag tahay inaan liqo.
+B I'd be worried if you didn't. What troubles you most? | Waan walaaci lahaa haddaanay kugu adkaan. Maxaa kugu dhibaya ugu badan?
+A You claim that our most loyal customers are the ones losing us money. | Waxaad sheeganaysaa in macaamiisheenna ugu daacadsan ay yihiin kuwa lacagta naga lumiya.
+B Some of them. They order little, return a lot, and expect to speak to the director. | Qaarkood. Wax yar ayay dalbadaan, wax badan ayay soo celiyaan, waxayna filayaan inay agaasimaha la hadlaan.
+A They've been with us since the first shop. | Dukaankii koowaad ilaa hadda way nala joogeen.
+B I'm not suggesting that you show them the door. I'm suggesting that you stop building the business around them. | Ma soo jeedinayo inaad albaabka tustaan. Waxaan soo jeedinayaa inaad joojisaan inaad ganacsiga iyaga ku dhistaan.
+A And what would you say to them? | Maxaad iyaga ku odhan lahayd?
+B The truth, politely: that the old prices belong to the old shop. | Runta, si edeb leh: in qiimihii hore uu leeyahay dukaankii hore.
+A My mother would have had you thrown out of the office for that sentence. | Hooyaday jumladdaas awgeed ayay xafiiska kaaga saari lahayd.
+B From what I've heard of her, she would have thrown me out and then raised the prices. | Wixii aan ka maqlay, way i saari lahayd, kadibna qiimaha ayay kordhin lahayd.
+A That is, I'm afraid, entirely accurate. | Taasi, waan ka baqayaa, gebi ahaan waa sax.
+# Declining an honour | Sharaf diidid
+% C2
+A The committee was unanimous. We should like to name the new library after you. | Guddigu isku raac ayuu ahaa. Waxaan jeclaan lahayn inaan maktabadda cusub magacaaga u bixinno.
+B That is extraordinarily kind, and I should like you to know that I am not being coy when I say no. | Taasi waa naxariis aan caadi ahayn, waxaanan jeclaan lahaa inaad ogaato inaanan iska dhigayn markaan maya leeyahay.
+A May one ask why? It is hardly a controversial proposal. | Ma la weydiin karaa sababta? Soo jeedintu muran badan ma leh.
+B A building with one's name on it is a sort of tombstone that lets in the rain. | Dhisme magacaagu ku qoran yahay waa nooc dhagax qabri ah oo roobku soo galo.
+A You do realise that the alternative is the minister. | Waad og tahay in beddelku yahay wasiirka.
+B Ah. I had not been told that there was a threat involved. | Haa. La iima sheegin inay hanjabaadi ku jirto.
+A I should never put it so crudely. | Weligay sidaas u qallafsan uma dhigi lahayn.
+B No, you put it beautifully, which is worse. Have you considered naming it after somebody who actually taught people to read? | Maya, si qurxoon ayaad u dhigtay, taasoo ka sii daran. Ma ka fikirteen inaad u bixisaan qof dhab ahaan dadka akhriska baray?
+A Had you anyone in mind? | Qof ma maskaxda ku haysay?
+B Mrs Asha Guled, who kept forty of us quiet under a tree for six years with a single book. | Marwo Caasha Guuleed, oo afartan naga mid ah lix sano geed hoostiis aamusnaan ku haysay hal buug oo keliya.
+A I don't believe the committee has ever heard of her. | Uma malaynayo in guddigu weligiis maqlay.
+B Then you begin to see the point of putting up a sign. | Markaa waxaad bilaabaysaa inaad aragto ujeeddada calaamad la taago.
+# On leaving a city | Magaalo ka tagid
+% C2
+A So it's true. You've sold the flat. | Markaa waa run. Guriga waad iibisay.
+B Signed on Tuesday. I keep expecting to feel something, and all I feel is a strong desire to clean the oven. | Talaadadii ayaan saxiixay. Waxaan sii filayaa inaan wax dareemo, waxa kaliya ee aan dareemayaana waa rabitaan badan oo foornada nadiifinteeda ah.
+A Thirty years, though. You can't tell me that it leaves you cold. | Soddon sano laakiin. Ima odhan kartid waxba iima aha.
+B It doesn't leave me cold; it leaves me quiet, which people will insist on mistaking for the same thing. | Waxba iima aha ma aha; aamusnaan ayuu igu reebaa, dadkuna waxay ku adkaystaan inay isku mid u qaataan.
+A I always assumed that you'd be the last of us to go. | Waxaan mar walba filayay inaad noogu dambayn doonto.
+B So did I. Then one morning I caught myself giving directions by shops that closed ten years ago. | Aniguna sidaas oo kale. Kadib subax ayaan isqabtay anigoo jidka ku tilmaamaya dukaamo toban sano ka hor xirmay.
+A That isn't a reason to leave. It's practically a qualification for staying. | Taasi sabab lagu tago ma aha. Ku dhawaad waa shahaado lagu joogo.
+B For a museum, perhaps. I'd rather be a stranger somewhere than a guide to what isn't there. | Matxaf malaha. Waxaan doorbidi lahaa inaan meel shisheeye ka ahaado intii aan hage u noqon lahaa wax aan jirin.
+A And what am I supposed to do with your key? | Furahaaga maxaan ka sameeyaa?
+B Keep it. It won't open anything, but then, between friends, it never had to. | Hay. Waxba ma furi doono, laakiin saaxiibbo dhexdood, weligeed looma baahnayn.
+# The apology | Raalli gelinta
+% C2
+A I didn't think you'd come. | Uma malaynayn inaad imanayso.
+B Nor did I, until I was at the door. I nearly went home again, if that's any use to you. | Aniguna, ilaa aan albaabka imid. Waxaan ku dhowaaday inaan guriga ku noqdo, haddii ay taasi wax kuu tarayso.
+A You were going to say something at the funeral, and you didn't. | Aaska wax ayaad dhihi rabtay, mana odhan.
+B I was going to say that I was sorry for your loss, and it struck me, rather late, that I was part of it. | Waxaan rabay inaan iraahdo waan kaaga tacsiyadaynayaa khasaarahaaga, waxaana ii soo baxday, goor dambe, inaan qayb ka ahaa.
+A Four years, Idil. Not a line. | Afar sano, Idil. Xariiq xitaa maya.
+B I wrote a good many. They all explained too much, and an explanation is only an excuse in its Sunday clothes. | Qaar badan ayaan qoray. Dhammaantood wax badan ayay sharxayeen, sharraxaadina waa marmarsiiyo dhar ciideed xiran.
+A And have you brought one with you today? | Maantana mid ma la timid?
+B No. I was wrong, I knew it at the time, and I have no reason that would stand up to being said aloud. | Maya. Waan qaldanaa, waagaas ayaan ogaa, mana hayo sabab u adkaysan karta in cod dheer lagu sheego.
+A That's a poor sort of apology. | Taasi waa raalli gelin liidata.
+B It's the only one I have that's true. | Waa tan keliya ee aan hayo oo run ah.
+A Then you had better come in. The tea has been standing since three, and it will be undrinkable. | Markaa waa inaad soo gashaa. Shaahu saddexdii ayuu taagnaa, lamana cabi karo.
+B I shall drink every drop of it. | Dhibic kasta waan cabi doonaa.
 @stories
 # Hodan's morning | Subaxda Hodan
 % A1
@@ -6316,6 +7044,287 @@ Tell me the truth directly. | Give it to me straight. | Toos iigu sheeg.
 Let us stop for today. | Let's call it a day. | Maanta intaas aan ku joojinno.
 It depends on you. | It's your call. | Adiga ayay kugu xiran tahay.
 Wait and see. | Let's play it by ear. | Aan markaas ka eegno.
+@pictures
+man
+woman
+child
+boy
+girl
+grandfather
+grandmother
+baby
+family
+bread
+rice
+meat, beef
+fish
+chicken
+egg
+milk
+salt
+banana
+onion
+potato
+water
+tea
+morning, sunrise
+sunset, evening
+clock
+house, home
+door
+window
+key
+bed
+chair
+lamp, idea, bulb
+mirror
+shirt
+trousers
+dress
+shoes
+socks
+jacket, coat
+hat
+scarf
+glasses
+ring
+eye
+ear, listen
+nose
+mouth
+tooth
+hand
+finger
+arm, strong, muscle
+leg
+foot
+heart, love
+blood
+camel
+cow
+goat
+sheep
+dog
+cat
+bird
+horse
+lion
+snake
+one
+two
+three
+four
+five
+six
+seven
+eight
+nine
+ten
+hundred
+orange
+mango
+apple
+lemon
+watermelon
+tomato
+carrot
+salad
+soup
+cake
+juice
+coffee
+butter
+honey
+pepper
+cheese
+pasta
+sofa
+shower
+soap
+toothbrush
+television
+phone
+computer
+watch
+wallet
+umbrella
+camera
+card
+picture, photo
+newspaper
+radio
+toy
+ball
+box
+pencil
+ruler
+notebook
+bell
+park
+beach
+hotel
+post office
+sleep, asleep
+write
+run
+walk
+swim
+cry
+laugh
+think
+birthday
+beard
+tongue
+up
+down
+hello, goodbye
+yes
+no
+book, read, story
+pen
+paper, page
+road
+shop
+hospital
+school
+mosque
+bank
+office, building
+airport, departure
+arrival
+bridge
+village
+city
+happy, glad, smile
+sad
+angry
+afraid, fear
+tired, exhausted
+surprised
+sick
+money, cash
+coin
+gift, present
+medicine
+fever, temperature
+injection, vaccine
+car
+bus
+plane, flight
+ship
+bicycle
+ticket
+traffic light
+train
+lorry
+motorcycle
+taxi
+boat
+map
+suitcase, luggage
+petrol, fuel
+wheel
+sun, sunny
+moon, night
+star
+rain
+wind, windy
+sea, wave, ocean
+mountain
+desert
+tree
+flower
+fire
+stone
+snow, winter
+ice
+island
+cloud, cloudy
+spoon
+knife
+plate, meal
+fork
+bowl
+garlic
+corn
+beans
+nut
+grape
+pineapple
+party
+song
+music
+film, video
+game
+chess
+winner
+fishing
+museum
+puzzle
+duck
+rabbit
+mouse
+monkey
+elephant
+giraffe
+crocodile
+turtle
+bee
+ant
+mosquito
+spider
+butterfly
+donkey
+wing
+boots
+sandals
+gloves
+tie
+needle
+thread
+email
+envelope
+battery
+message
+internet, website
+scissors
+torch
+ladder
+screw
+bag
+basket
+receipt, bill
+world, Africa
+hot, heat
+cold
+sleepy
+funny, joke
+hammer
+bucket
+candle
+broom
+storm, thunder
+headache
+bandage
+ambulance
+leaf
+planet
+earth
+volcano
+police
+factory
+lock
+insect
+wood
+laboratory, science
+certificate
+plant, seed, grow
+harvest, crop
+anchor
+brick
+crane, construction
+lung
+solar
 @tenses
 # Present simple | Caado iyo xaqiiqo
 % A1
