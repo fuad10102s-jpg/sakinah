@@ -3712,6 +3712,283 @@ Interaction | Wada hadal ama dood kasta si dadaal la'aan ah ayaan uga qaybgeli k
 Interaction | Dad is khilaafsan waan dhexdhexaadin karaa.
 Writing | Qoraal qurux badan oo cad waan qori karaa: khudbad, qiimayn, maqaal.
 Writing | Ilo kala duwan waan soo koobi karaa oo dood isku xiran ka dhigi karaa.
+@drills
+# Present simple
+g She ___ (work) in a bank. | works
+g We ___ (not eat) late at night. | don't eat
+g My brother ___ (study) every evening. | studies
+g He ___ (not like) cold weather. | doesn't like
+g Water ___ (freeze) at zero degrees. | freezes
+g My parents ___ (live) in Garowe. | live
+c He speaks Arabic. | − | He doesn't speak Arabic.
+c They play football on Fridays. | − | They don't play football on Fridays.
+c She lives near the sea. | ? | Does she live near the sea?
+c You drink coffee. | ? | Do you drink coffee?
+m She don't know my name. | She doesn't know my name.
+m Does he works here? | Does he work here?
+m I am go to school every day. | I go to school every day.
+# Present continuous
+g Listen! Somebody ___ (knock) at the door. | is knocking
+g I ___ (not work) today. It's a holiday. | am not working
+g The children ___ (swim) in the sea now. | are swimming
+g She ___ (write) an email at the moment. | is writing
+g We ___ (wait) for the bus. | are waiting
+g He ___ (not listen) to you. | isn't listening / is not listening / he's not listening
+c She is cooking lunch. | − | She isn't cooking lunch. / She's not cooking lunch.
+c They are sleeping. | − | They aren't sleeping. / They're not sleeping.
+c He is using my phone. | ? | Is he using my phone?
+c You are looking for something. | ? | Are you looking for something?
+m I am knowing the answer. | I know the answer.
+m What you are doing? | What are you doing?
+m He is run in the park now. | He is running in the park now.
+# Present perfect
+g I ___ (lose) my passport. I can't find it. | have lost
+g She ___ (never see) the sea. | has never seen
+g They ___ (not arrive) yet. | haven't arrived
+g He ___ (break) his leg, so he can't play. | has broken
+g We ___ (know) each other for ten years. | have known
+g I ___ (already eat), thank you. | have already eaten
+c He has finished his homework. | − | He hasn't finished his homework.
+c They have left. | ? | Have they left?
+c She has been to Dubai. | ? | Has she been to Dubai?
+c I have read this book. | − | I haven't read this book.
+m I have went to the bank. | I have gone to the bank.
+m We have met him last week. | We met him last week.
+m I know him since 2010. | I have known him since 2010.
+# Present perfect continuous
+g I ___ (wait) here since nine o'clock. | have been waiting
+g It ___ (rain) all day. | has been raining
+g They ___ (build) that house for two years. | have been building
+g She ___ (not feel) well lately. | hasn't been feeling
+g How long have you ___ (learn) to drive? | been learning
+g My hands are dirty because I ___ (repair) the car. | have been repairing
+c He has been working too hard. | ? | Has he been working too hard?
+c You have been crying. | ? | Have you been crying?
+c They have been sleeping well. | − | They haven't been sleeping well.
+c She has been studying. | − | She hasn't been studying.
+m I am living here for five years. | I have been living here for five years.
+m She has been wait for an hour. | She has been waiting for an hour.
+m I have been knowing him for years. | I have known him for years.
+# Past simple
+g We ___ (go) to the beach last Friday. | went
+g He ___ (not come) to work yesterday. | didn't come
+g She ___ (buy) a new phone two days ago. | bought
+g I ___ (meet) my wife in 2015. | met
+g They ___ (not tell) me the truth. | didn't tell
+g The rain ___ (stop) an hour ago. | stopped
+c She called me last night. | − | She didn't call me last night.
+c They won the match. | ? | Did they win the match?
+c He went home early. | ? | Did he go home early?
+c I saw your message. | − | I didn't see your message.
+m I didn't went there. | I didn't go there.
+m Did you saw him? | Did you see him?
+m She buyed some bread. | She bought some bread.
+# Past continuous
+g I ___ (cook) when you called. | was cooking
+g They ___ (play) football at five o'clock yesterday. | were playing
+g She fell while she ___ (run). | was running
+g We ___ (not sleep) when you came home. | weren't sleeping
+g At midnight the baby ___ (cry) again. | was crying
+g It ___ (rain) when we left the mosque. | was raining
+c He was driving fast. | − | He wasn't driving fast.
+c They were talking about me. | ? | Were they talking about me?
+c You were watching TV. | ? | Were you watching TV?
+c We were listening. | − | We weren't listening.
+m While I was slept, the phone rang. | While I was sleeping, the phone rang.
+m They was working all night. | They were working all night.
+m I was seeing him yesterday at the shop. | I saw him yesterday at the shop.
+# Past perfect
+g The film ___ (start) when we got there. | had started
+g I didn't go because I ___ (forget) my ticket. | had forgotten
+g She ___ (never travel) alone before that day. | had never travelled / had never traveled
+g After he ___ (finish) his work, he went home. | had finished
+g We were late; the shop ___ (close). | had closed
+g They ___ (not eat) since morning, so they were hungry. | hadn't eaten
+c He had read the letter. | − | He hadn't read the letter.
+c They had met before. | ? | Had they met before?
+c She had lost her key. | ? | Had she lost her key?
+c I had seen that man before. | − | I hadn't seen that man before.
+m When I arrived, the train has left. | When I arrived, the train had left.
+m She had went home before I called. | She had gone home before I called.
+m I had ate before they came. | I had eaten before they came.
+# Past perfect continuous
+g We ___ (walk) for three hours when it got dark. | had been walking
+g He was tired because he ___ (work) all night. | had been working
+g They ___ (live) there for years before the war. | had been living
+g Her eyes were red. She ___ (cry). | had been crying
+g I ___ (not wait) long when the doctor called me. | hadn't been waiting
+g How long had you ___ (look) for a job? | been looking
+c She had been teaching for years. | ? | Had she been teaching for years?
+c They had been fighting. | ? | Had they been fighting?
+c He had been sleeping. | − | He hadn't been sleeping.
+c We had been expecting you. | − | We hadn't been expecting you.
+m I had waiting for an hour. | I had been waiting for an hour.
+m The road was wet because it has been raining. | The road was wet because it had been raining.
+m She had been work since dawn. | She had been working since dawn.
+# Future simple
+g I think it ___ (rain) tonight. | will rain
+g Don't worry, I ___ (not forget). | won't forget
+g She ___ (be) ten next month. | will be
+g Perhaps they ___ (come) later. | will come
+g I'm cold. I ___ (close) the door. | will close
+g He probably ___ (not agree). | won't agree
+c You will need a passport. | ? | Will you need a passport?
+c They will arrive tomorrow. | − | They won't arrive tomorrow.
+c She will help us. | ? | Will she help us?
+c It will take long. | − | It won't take long.
+m I will to call you. | I will call you.
+m She wills come tomorrow. | She will come tomorrow.
+m When he will arrive, I will tell him. | When he arrives, I will tell him.
+# Future continuous
+g At eight tonight, we ___ (have) dinner. | will be having
+g This time next week, I ___ (travel) to Mecca. | will be travelling / will be traveling
+g Don't call at noon. She ___ (teach). | will be teaching
+g They ___ (wait) for us at the station. | will be waiting
+g I ___ (not use) the car tonight, so you can take it. | won't be using
+g Will you ___ (stay) with us on Friday? | be staying
+c He will be sleeping at ten. | − | He won't be sleeping at ten.
+c You will be working tomorrow. | ? | Will you be working tomorrow?
+c They will be coming by bus. | ? | Will they be coming by bus?
+c I will be staying long. | − | I won't be staying long.
+m At nine I will be work. | At nine I will be working.
+m She will sleeping when you arrive. | She will be sleeping when you arrive.
+m This time tomorrow we will fly over Egypt. | This time tomorrow we will be flying over Egypt.
+# Future perfect
+g By Friday, I ___ (finish) the report. | will have finished
+g They ___ (leave) by the time you get there. | will have left
+g By 2030, the city ___ (build) a new port. | will have built
+g She ___ (not read) it all by tomorrow. | won't have read
+g We ___ (eat) before you arrive. | will have eaten
+g Will you have ___ (repair) it by noon? | repaired
+c He will have arrived by six. | ? | Will he have arrived by six?
+c They will have finished by then. | − | They won't have finished by then.
+c You will have saved enough. | ? | Will you have saved enough?
+c She will have left by noon. | − | She won't have left by noon.
+m By June I will finished school. | By June I will have finished school.
+m They will has gone by then. | They will have gone by then.
+m By tonight I will have wrote ten pages. | By tonight I will have written ten pages.
+# Future perfect continuous
+g By May, I ___ (live) here for ten years. | will have been living
+g At noon, they ___ (drive) for six hours. | will have been driving
+g By next year, she ___ (teach) for twenty years. | will have been teaching
+g By tonight, it ___ (snow) for three days. | will have been snowing
+g How long will you have been ___ (wait) by then? | waiting
+g In June, we ___ (study) English for two years. | will have been studying
+c He will have been working for an hour. | ? | Will he have been working for an hour?
+c They will have been sleeping. | − | They won't have been sleeping.
+c You will have been travelling all day. | ? | Will you have been travelling all day? / Will you have been traveling all day?
+c She will have been waiting long. | − | She won't have been waiting long.
+m By May, I will have be living here for a year. | By May, I will have been living here for a year.
+m By then, he will been driving for hours. | By then, he will have been driving for hours.
+m By next week, I will have been work here for a month. | By next week, I will have been working here for a month.
+@cloze
+# A letter from Ayan | Warqad Ayaan ka timid
+% A2
+Dear Sahra, I ___ (be) very happy here in Nairobi. | am
+I ___ (live) with my aunt near the university. | live
+Last week I ___ (start) my English course. | started
+On the first day I ___ (not understand) anything! | didn't understand
+Now I ___ (learn) fast, because my teacher is very good. | am learning
+Yesterday we ___ (visit) the national park. | visited
+We ___ (see) lions and a family of elephants. | saw
+Today it ___ (rain), so I am writing to you. | is raining
+Next month I ___ (come) home for Eid. | am coming / will come / am going to come
+I think you ___ (not recognise) me! | won't recognise / will not recognize / won't recognize
+# The night the lights went out | Habeenkii nalku damay
+% B1
+It was nine o'clock, and we ___ (sit) in the living room. | were sitting
+My father ___ (read) the newspaper, as he always does. | was reading
+Suddenly the lights ___ (go) out. | went
+Nobody ___ (move) for a moment. | moved
+Then my little brother ___ (begin) to laugh. | began
+While my mother ___ (look) for a candle, somebody knocked at the door. | was looking
+It was our neighbor, who ___ (bring) us a lamp. | had brought / was bringing / brought
+He ___ (live) next to us for twenty years, and he has never forgotten us. | has lived / has been living
+Since that night, we ___ (keep) two candles near the door. | have kept / have been keeping
+I hope we ___ (not need) them soon. | won't need / don't need
+# The interview | Wareysiga
+% B2
+By the time Liban reached the office, the interview ___ (already begin). | had already begun
+He ___ (run) for ten minutes, and his shirt was wet. | had been running
+"I'm sorry," he said. "My bus ___ (break) down." | broke / has broken
+The manager ___ (look) at her watch, but she was smiling. | looked / was looking
+"You ___ (be) here now," she said. "Please sit down." | are
+She asked him how long he ___ (look) for a job like this. | had been looking
+"Since I ___ (leave) university," he answered. | left
+"And if we ___ (offer) it to you today, when could you start?" | offered
+"I ___ (can start) tomorrow," he said, "but I would take an earlier bus." | could start / can start
+By next March, he ___ (work) there for five years. | will have been working / will have worked
+# The old well | Ceelkii hore
+% C1
+Long before the road was built, travellers ___ (stop) at this well. | had stopped / had been stopping / would stop / used to stop
+My grandmother, who ___ (be) born beside it, knew its every stone. | had been / was
+She used to say that it ___ (never be) dry, not even in the worst years. | had never been
+Last summer, however, engineers ___ (find) that the water was falling. | found
+Since then, the village ___ (argue) about what to do. | has been arguing
+Had they listened to her, they ___ (plant) trees around it long ago. | would have planted
+Instead, the land ___ (clear) for houses that nobody has bought. | was cleared / has been cleared
+If nothing changes, by 2035 the well ___ (disappear). | will have disappeared
+I ___ (go) back next week, and I am half afraid of what I shall find. | am going / will be going / will go
+Some things ___ (not miss) until they are gone. | are not missed / aren't missed
+@native
+# Short forms | Soo gaabin
+> Dadka afkooda Ingiriisigu yahay marar dhif ah ayay dhahaan "I am" ama "do not" marka ay hadlayaan. Laakiin gonna iyo wanna qoraal rasmi ah ha ku isticmaalin.
+I am going to call him. | I'm gonna call him. | Waan soo wacayaa.
+I want to go home. | I wanna go home. | Guriga ayaan rabaa inaan aado.
+I have got to leave. | I've gotta go. | Waa inaan tago.
+Let me see. | Lemme see. | Aan eego.
+I do not know. | I dunno. | Ma garanayo.
+What are you doing? | Whatcha doing? | Maxaad samaynaysaa?
+Give me a minute. | Gimme a minute. | Daqiiqad i sii.
+# Natural answers | Jawaabo dabiici ah
+> Buugaagtu waxay baraan "I am fine, thank you, and you?". Nolosha dhabta ah waa ka gaaban tahay.
+I am fine, thank you. | Not bad, you? | Waan fiicanahay, adiguna?
+You are welcome. | No worries. | Adaa mudan.
+Yes, I agree. | Totally. | Haa, waan ku raacsanahay.
+I do not understand you. | Sorry, I didn't catch that. | Iga raalli ahow, ma fahmin.
+That is very good! | That's awesome! | Aad ayuu u fiican yahay!
+Please wait. | Hang on a sec. | Wax yar sug.
+I am very tired. | I'm exhausted. | Aad ayaan u daallanahay.
+It is not a problem. | It's all good. | Dhib ma leh.
+# Saying it softly | Si jilicsan u dheh
+> "I want" iyo "Give me" waxay u dhacaan si adag. Ingiriisigu wuxuu jecel yahay codsi jilicsan.
+I want a coffee. | Can I get a coffee, please? | Qaxwo ma heli karaa, fadlan?
+Give me your pen. | Could I borrow your pen? | Qalinkaaga ma amaahan karaa?
+You are wrong. | I'm not sure that's right. | Ma hubo in taasi sax tahay.
+I do not like it. | It's not really my thing. | Run ahaantii ma jecli.
+Speak louder. | Could you speak up a bit? | Cod yara dheer ma ku hadli kartaa?
+No, I cannot come. | I'd love to, but I can't make it. | Waan jeclaan lahaa, laakiin ma iman karo.
+Tell me. | Do you mind telling me? | Ma ii sheegi kartaa?
+# Words that win time | Erayo waqti kuu hela
+> Marka aad fikirayso ha aamusin. Erayadan yaryar ayaa hadalka sii wada.
+(silence) | Well, let me think... | Hagaag, aan ka fikiro...
+(silence) | You know what I mean? | Ma garanaysaa waxa aan ula jeedo?
+(silence) | That's a good question. | Waa su'aal fiican.
+(silence) | How can I put this? | Sidee baan u dhigaa?
+(silence) | To be honest, I'm not sure. | Run ahaantii, ma hubo.
+(silence) | Actually, come to think of it... | Runtii, markaan ka fikiray...
+# What Somali speakers often say | Qaladaadka Soomaalidu badanaa samayso
+> Kuwani waxay ka yimaadaan turjumaad toos ah oo Soomaaliga laga sameeyay.
+I am agree. | I agree. | Waan raacsanahay.
+Open the light. | Turn on the light. | Nalka shid.
+I have 30 years. | I'm thirty. | Soddon jir ayaan ahay.
+How is called this? | What's this called? | Kan maxaa la yiraahdaa?
+My head is paining me. | I've got a headache. | Madax ayaa i xanuunaya.
+He is knowing me. | He knows me. | Wuu i yaqaan.
+Explain me this. | Can you explain this to me? | Tan ma ii sharxi kartaa?
+I will make a party. | I'm having a party. | Xaflad ayaan samaynayaa.
+I am boring. | I'm bored. | Waan caajisay.
+Close the phone. | Turn off your phone. | Taleefanka dami.
+# Little sayings of every day | Odhaahyo maalin walba ah
+> Dadku kuwan maalin walba way isticmaalaan. Macnahooda dhan ahaan u baro, ee ha turjumin eray eray.
+It is very easy. | It's a piece of cake. | Waa wax aad u fudud.
+I am listening to you. | I'm all ears. | Waan ku dhegeysanayaa.
+That happens very rarely. | Once in a blue moon. | Marar aad u dhif ah.
+I am feeling a little ill. | I'm under the weather. | Wax yar ayaan xanuunsanayaa.
+Tell me the truth directly. | Give it to me straight. | Toos iigu sheeg.
+Let us stop for today. | Let's call it a day. | Maanta intaas aan ku joojinno.
+It depends on you. | It's your call. | Adiga ayay kugu xiran tahay.
+Wait and see. | Let's play it by ear. | Aan markaas ka eegno.
 @tenses
 # Present simple | Caado iyo xaqiiqo
 % A1
