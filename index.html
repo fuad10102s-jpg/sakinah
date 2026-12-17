@@ -113,7 +113,7 @@
         }
         // a newer version is on the phone, ready for the next start
         sw.addEventListener('message', function (e) {
-          if (!e.data || !e.data.ready || e.data.ready === '20261217142305' || document.getElementById('new')) return;
+          if (!e.data || !e.data.ready || e.data.ready === '20261217160803' || document.getElementById('new')) return;
           var b = document.createElement('button');
           b.id = 'new';
           b.className = 'float';
@@ -278,6 +278,109 @@
         heard: function () { if (ear) ear.stop(); }
       };
     })();
+    // the voices that can be downloaded (lib/qibla_web.dart): a list of the texts, and their sounds in a few large parts
+    window.voices = (function () {
+      var here = {}, player, over; // what is loaded; who waits for the end
+      function store(id) { return caches.open('voice-' + id); }
+      function at(id, i) { return new URL('voices/' + id + (i === undefined ? '.json' : '-' + i + '.bin'), document.baseURI).href; }
+      function end(ok) {
+        var told = over;
+        over = null;
+        if (told) told(ok);
+      }
+      function play(src, slow, done) {
+        end(true);
+        player = player || new Audio(); // always the same one: an iPhone lets only that go on without a tap
+        if (player.src.indexOf('blob:') === 0) URL.revokeObjectURL(player.src);
+        over = done;
+        player.onended = function () { end(true); };
+        player.onerror = function () { end(false); };
+        player.src = src;
+        player.playbackRate = slow ? 0.7 : 1;
+        player.play().catch(function (e) { if (over === done) end(e.name === 'AbortError'); });
+      }
+      return {
+        // into memory, so that a tap is answered at once
+        ready: function (id, done) {
+          if (here[id]) return done(true);
+          if (!window.caches) return done(false);
+          store(id).then(function (s) {
+            return s.match(at(id)).then(function (list) {
+              if (!list) return done(false);
+              return list.json().then(function (j) {
+                return Promise.all(j.parts.map(function (_, i) {
+                  return s.match(at(id, i)).then(function (part) { return part.blob(); });
+                })).then(function (parts) {
+                  here[id] = { clips: j.clips, parts: parts };
+                  done(true);
+                });
+              });
+            });
+          }).catch(function () { done(false); });
+        },
+        // the list comes last: with it the voice is whole
+        get: function (id, progress, done) {
+          if (!window.caches) return done(false);
+          if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+          store(id).then(function (s) {
+            return fetch(at(id), { cache: 'no-cache' }).then(function (r) {
+              if (!r.ok) throw 0;
+              return r.clone().json().then(function (j) {
+                var all = j.parts.reduce(function (a, b) { return a + b; }, 0), got = 0;
+                function part(i) {
+                  if (i === j.parts.length) return s.put(at(id), r);
+                  return s.match(at(id, i)).then(function (old) {
+                    if (old) { got += j.parts[i]; return; }
+                    return fetch(at(id, i)).then(function (p) {
+                      if (!p.ok) throw 0;
+                      var reader = p.body.getReader(), pieces = [], size = 0;
+                      return (function more() {
+                        return reader.read().then(function (x) {
+                          if (!x.done) {
+                            pieces.push(x.value);
+                            size += x.value.length;
+                            progress((got + size) / all);
+                            return more();
+                          }
+                          if (size !== j.parts[i]) throw 0;
+                          got += size;
+                          return s.put(at(id, i), new Response(new Blob(pieces)));
+                        });
+                      })();
+                    });
+                  }).then(function () { return part(i + 1); });
+                }
+                return part(0);
+              });
+            });
+          }).then(function () { done(true); }, function () { done(false); });
+        },
+        drop: function (id, done) {
+          delete here[id];
+          caches.delete('voice-' + id).then(function () { done(); }, function () { done(); });
+        },
+        has: function (id, text) { return !!(here[id] && here[id].clips[text]); },
+        say: function (id, text, slow, done) {
+          var c = here[id].clips[text];
+          play(URL.createObjectURL(here[id].parts[c[0]].slice(c[1], c[1] + c[2], 'audio/mpeg')), slow, done);
+        },
+        sample: function (id, done) { play(new URL('voices/' + id + '.mp3', document.baseURI).href, false, done); },
+        stop: function () {
+          if (player) player.pause();
+          end(true);
+        }
+      };
+    })();
+    // is there a newer page? (lib/qibla_web.dart)
+    window.fresh = {
+      ask: function (done) {
+        fetch('sakinah_sw.js?now=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (t) {
+          var newer = t.indexOf('20261217160803') < 0;
+          if (newer && navigator.serviceWorker) navigator.serviceWorker.getRegistration().then(function (r) { if (r) r.update(); });
+          done(newer);
+        }, function () { done(false); });
+      }
+    };
     // the backup file (lib/qibla_web.dart)
     window.files = (function () {
       return {
@@ -422,7 +525,7 @@ addEventListener("message", eventListener);
     if (!window._flutter) {
   window._flutter = {};
 }
-_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.80302ae5.js"},{}],"assetManifest":"AssetManifest.bin.4e4115ff.json","fontManifest":"FontManifest.d2dd3b45.json","extraAssets":{"NOTICES":"NOTICES.8154901c","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.a1b334e5.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.d2dd3b45.json","AssetManifest.bin":"AssetManifest.3508c259.bin"}};
+_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.54838679.js"},{}],"assetManifest":"AssetManifest.bin.4e4115ff.json","fontManifest":"FontManifest.d90ca9a8.json","extraAssets":{"NOTICES":"NOTICES.8154901c","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.60eb9c5c.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.d90ca9a8.json","AssetManifest.bin":"AssetManifest.3508c259.bin"}};
 
     // No serviceWorkerSettings: Flutter's own worker would fight with sakinah_sw.js and delay the start by up to 4 s.
     _flutter.loader.load();
