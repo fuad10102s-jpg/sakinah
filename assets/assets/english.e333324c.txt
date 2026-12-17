@@ -3712,3 +3712,232 @@ Interaction | Wada hadal ama dood kasta si dadaal la'aan ah ayaan uga qaybgeli k
 Interaction | Dad is khilaafsan waan dhexdhexaadin karaa.
 Writing | Qoraal qurux badan oo cad waan qori karaa: khudbad, qiimayn, maqaal.
 Writing | Ilo kala duwan waan soo koobi karaa oo dood isku xiran ka dhigi karaa.
+@tenses
+# Present simple | Caado iyo xaqiiqo
+% A1
+t dots -0.8 0.8
+= I work
+> Wax soo noqnoqda, caado, ama xaqiiqo mar walba run ah. Marka laga hadlayo he, she ama it, falka -s ayaa lagu daraa.
+f + | I, you, we, they work. He, she, it works.
+f − | I don't work. He doesn't work.
+f ? | Do you work? Does he work?
+w every day, always, usually, often, never, on Fridays
+I work in a shop. | Dukaan ayaan ka shaqeeyaa.
+She doesn't eat meat. | Hilib ma cunto.
+Do you live here? | Halkan ma ku nooshahay?
+Water boils at a hundred degrees. | Biyuhu boqol digrii ayay ku karkaraan.
+x He go to school every day. | He goes to school every day.
+? My father ___ coffee every morning. | drinks | drink | is drinking
+? They ___ on Fridays. | don't work | doesn't work | not work
+? ___ your sister speak English? | Does | Do | Is
+? The sun ___ in the east. | rises | rise | is rising
+? I usually ___ at six. | get up | am getting up | got up
+# Present continuous | Hadda socda
+% A1
+t wave -0.15 0.15
+= I am working
+> Wax hadda socda, ama wax ku meel gaar ah toddobaadyadan. Sidoo kale qorshe dhow: I'm leaving tomorrow.
+f + | I am working. He is working. They are working.
+f − | I'm not working. He isn't working.
+f ? | Are you working? Is he working?
+w now, at the moment, today, this week, Look!
+I am cooking dinner now. | Hadda casho ayaan karinayaa.
+The baby isn't sleeping. | Ilmuhu ma hurdo.
+What are you doing? | Maxaad samaynaysaa?
+We are leaving tomorrow. | Berri ayaan baxaynaa.
+x She working now. | She is working now.
+? Be quiet! The baby ___. | is sleeping | sleeps | slept
+? What ___ you reading at the moment? | are | do | is
+? I ___ TV now. You can turn it off. | am not watching | don't watch | not watching
+? Look! It ___. | is raining | rains | rain
+? My brother ___ with us this week. | is staying | stays | stay
+# Present perfect | Dhacay, natiijadiisu hadda taal
+% B1
+t dot -0.45 0 link
+= I have worked
+> Wax dhacay oo waqtigiisa aan la sheegin, laakiin hadda muhiim ah. Waaya-aragnimo: weligaa ma ...? Lama isticmaalo yesterday ama last year.
+f + | I have worked. He has worked.
+f − | I haven't worked. He hasn't worked.
+f ? | Have you worked? Has he worked?
+w already, just, yet, ever, never, since, for
+I have lost my key. | Furahaygii waa iga lumay.
+She has already eaten. | Hore ayay u cuntay.
+Have you ever been to Egypt? | Weligaa Masar ma tagtay?
+We haven't finished yet. | Weli ma dhammayn.
+x I have seen him yesterday. | I saw him yesterday.
+? She ___ just arrived. | has | have | is
+? I have never ___ snow. | seen | saw | see
+? ___ you finished your homework yet? | Have | Did | Has
+? They ___ here since 2019. | have lived | live | lived
+? Ali isn't here. He ___ to the market. | has gone | went yesterday | goes
+# Present perfect continuous | Hore u bilaabmay, weli socda
+% B1
+t wave -0.75 0
+= I have been working
+> Wax hore u bilaabmay oo weli socda, ama hadda uun joogsaday oo raadkiisu muuqdo. Muddada ayaa la xoojinayaa.
+f + | I have been working. He has been working.
+f − | I haven't been working. He hasn't been working.
+f ? | Have you been working? Has he been working?
+w for two hours, since morning, all day, How long?
+I have been waiting for an hour. | Saacad ayaan sugayay, welina waan sugayaa.
+She has been studying since morning. | Subaxdii ilaa hadda wax ayay akhrinaysaa.
+How long have you been learning English? | Intee ayaad Ingiriisi baranaysay?
+Your eyes are red. Have you been crying? | Indhahaagu waa cas yihiin. Ma ooyaysay?
+x I am waiting since two hours. | I have been waiting for two hours.
+? He ___ for three hours. He is tired. | has been driving | is driving | drives
+? How long have you ___ here? | been working | working | be working
+? It has been ___ since yesterday. | raining | rain | rained
+? We ___ been looking for you all day! | have | are | had to
+? She has been learning Arabic ___ 2022. | since | for | from
+# Past simple | Dhammaaday
+% A2
+t dot -0.6 -0.6
+= I worked
+> Wax dhacay oo dhammaaday, waqtigiisana la yaqaan. Falka waxaa lagu daraa -ed, ama wuu isbeddelaa: go, went.
+f + | I worked. He worked. I went.
+f − | I didn't work. He didn't go.
+f ? | Did you work? Did he go?
+w yesterday, last week, in 2015, two days ago
+I met him two days ago. | Laba maalmood ka hor ayaan la kulmay.
+We didn't go out last night. | Xalay ma aannaan bixin.
+Did you call your mother? | Hooyadaa ma wacday?
+She was born in Beledweyne. | Beledweyne ayay ku dhalatay.
+x Did you went there? | Did you go there?
+? They ___ a new house last year. | bought | buy | have bought
+? I ___ see you at the party. | didn't | don't | wasn't
+? ___ she come by bus? | Did | Was | Does
+? He ___ home an hour ago. | went | goes | has gone
+? We ___ very tired yesterday. | were | was | are
+# Past continuous | Socday waqti hore
+% B1
+t wave -0.75 -0.45
+= I was working
+> Wax socday waqti hore oo cayiman, ama socday markii wax kale dhacay. Waxa kala gooya waa past simple.
+f + | I was working. They were working.
+f − | I wasn't working. They weren't working.
+f ? | Were you working? Was he working?
+w at eight o'clock yesterday, when, while
+I was sleeping when you called. | Waan hurday markii aad i soo wacday.
+They were playing while we were working. | Way ciyaarayeen intii aan shaqaynaynay.
+What were you doing at nine last night? | Xalay sagaalkii maxaad samaynaysay?
+It wasn't raining when we left. | Roob ma da'ayn markii aan baxnay.
+x I was cook when he came. | I was cooking when he came.
+? I ___ when the lights went out. | was reading | read | am reading
+? While we ___ dinner, somebody knocked. | were having | had | have
+? What ___ you doing at ten yesterday? | were | was | did
+? She was walking home when it ___ to rain. | started | was starting | starts
+? He ___ listening when the teacher explained it. | wasn't | didn't | weren't
+# Past perfect | Ka horreeyay wax kale oo tegay
+% B2
+t dot2 -0.8 -0.4
+= I had worked
+> Laba wax oo labaduba tegay: kii hore u dhacay ayaa had qaata, kii dambena waa past simple.
+f + | I had worked. He had worked.
+f − | I hadn't worked. He hadn't worked.
+f ? | Had you worked? Had he worked?
+w before, after, by the time, already, when
+The train had left when I arrived. | Tareenku wuu sii baxay markii aan imid.
+She had never flown before. | Ka hor weligeed ma duulin.
+Had you met him before the wedding? | Arooska ka hor ma la kulantay?
+I was hungry because I hadn't eaten. | Waan gaajaysnaa sababtoo ah waxba ma cunin.
+x When I came, he has left. | When I came, he had left.
+? He couldn't pay because he ___ his wallet. | had lost | has lost | loses
+? By the time the police came, the thief ___. | had escaped | has escaped | escapes
+? I knew the film because I had ___ it before. | seen | saw | see
+? They ___ finished eating when we arrived. | had already | have already | already
+? ___ she studied English before she moved there? | Had | Has | Did
+# Past perfect continuous | Socday ilaa wax kale dhacay
+% B2
+t wave2 -0.85 -0.4
+= I had been working
+> Wax muddo socday ka hor intaan wax kale oo tegay dhicin. Muddada ama sababta ayaa la muujinayaa.
+f + | I had been working. He had been working.
+f − | I hadn't been working. He hadn't been working.
+f ? | Had you been working? Had he been working?
+w for hours, since, before, when, How long?
+I had been waiting for two hours when the bus came. | Laba saacadood ayaan sugayay markii basku yimid.
+She was tired because she had been working all night. | Way daallanayd sababtoo ah habeenkii oo dhan ayay shaqaynaysay.
+How long had they been living there before the war? | Dagaalka ka hor intee ayay halkaas ku noolaayeen?
+The ground was wet; it had been raining. | Dhulku wuu qoyanaa; roob ayaa da'ayay.
+x She had been work all day. | She had been working all day.
+? His clothes were dirty because he ___ the car. | had been repairing | has been repairing | repairs
+? We ___ been driving for an hour when the car stopped. | had | have | were
+? How long ___ you been waiting before I called? | had | have | did
+? They had been ___ about money, so nobody smiled. | arguing | argue | argued
+? She had been teaching ___ twenty years when she retired. | for | since | during
+# Future simple | Wax dhici doona
+% A2
+t dot 0.6 0.6
+= I will work
+> Saadaal, ballan ama go'aan hadda la gaaray. Qorshe hore loo go'aansaday: going to.
+f + | I will work. He will work.
+f − | I won't work. He won't work.
+f ? | Will you work? Will he work?
+w tomorrow, next week, soon, I think, probably
+I will call you tomorrow. | Berri ayaan ku soo wici doonaa.
+It won't be easy. | Ma fududaan doonto.
+Will you help me? | Ma i caawin doontaa?
+I think she will pass the exam. | Waxaan filayaa inay imtixaanka ku gudbi doonto.
+x I will to help you. | I will help you.
+? Don't worry, I ___ tell anyone. | won't | don't | am not
+? They will ___ here at noon. | be | are | being
+? ___ you come to my house on Friday? | Will | Are | Do
+? It's cold. I ___ close the window. | will | am | did
+? He will probably ___ late. | arrive | arrives | arriving
+# Future continuous | Socon doona waqti cayiman
+% B2
+t wave 0.45 0.75
+= I will be working
+> Wax dhexda ku jiri doona waqti mustaqbalka ah oo cayiman. Sidoo kale su'aal edeb leh oo qorshaha qof lagu weydiiyo.
+f + | I will be working. He will be working.
+f − | I won't be working. He won't be working.
+f ? | Will you be working? Will he be working?
+w this time tomorrow, at eight tonight, all morning
+This time tomorrow, I will be flying to Jeddah. | Berri waqtigan oo kale, Jiddah ayaan u duulayaa.
+Don't call at two; I will be sleeping. | Labada ha soo wicin; waan hurdi doonaa.
+Will you be using the computer tonight? | Caawa kombiyuutarka ma isticmaali doontaa?
+We won't be working on Eid. | Ciidda ma shaqayn doonno.
+x At nine I will working. | At nine I will be working.
+? At ten tomorrow, she ___ an exam. | will be taking | will taking | takes
+? Will you ___ coming with us? | be | are | been
+? This time next week, we will be ___ on the beach. | lying | lie | lain
+? I won't be ___ when you arrive. | sleeping | sleep | slept
+? They ___ be waiting for us at the airport. | will | are | have
+# Future perfect | Dhammaan doona waqti ka hor
+% B2
+t dot2 0.4 0.75
+= I will have worked
+> Wax dhammaan doona ka hor waqti mustaqbalka ah. Inta badan by ayaa la socda: by Friday, by then.
+f + | I will have worked. He will have worked.
+f − | I won't have worked. He won't have worked.
+f ? | Will you have worked? Will he have worked?
+w by Friday, by then, by the time, before
+By Friday, I will have finished the book. | Jimcaha ka hor, buugga waan dhammayn doonaa.
+They will have left by the time we get there. | Way tagi doonaan ka hor intaannan gaarin.
+Will you have eaten before seven? | Toddobada ka hor wax ma cuni doontaa?
+We won't have saved enough by then. | Ilaa markaas wax nagu filan ma kaydin doonno.
+x By June, I will finish my studies already. | By June, I will have finished my studies.
+? By next month, she ___ two hundred words. | will have learned | will learning | has learned
+? They will have ___ the road by 2030. | built | build | building
+? By the time you wake up, I ___. | will have left | leave | have left
+? Will he have ___ the letter by tomorrow? | received | receive | receiving
+? ___ Friday, we will have painted the whole house. | By | Since | During
+# Future perfect continuous | Muddo socon doonta ilaa waqti cayiman
+% C1
+t wave2 -0.3 0.7
+= I will have been working
+> Muddada ay wax socdeen marka la gaaro waqti mustaqbalka ah. Wuu yar yahay isticmaalkiisu, laakiin muddo xisaabintiisa wuu ku fiican yahay.
+f + | I will have been working. He will have been working.
+f − | I won't have been working. He won't have been working.
+f ? | Will you have been working? Will he have been working?
+w by next year, for ten years, by then, How long?
+By June, I will have been living here for ten years. | Juun marka la gaaro, toban sano ayaan halkan ku noolaan doonaa.
+At six, she will have been driving for eight hours. | Lixda, siddeed saacadood ayay baabuur wadi doontaa.
+How long will you have been studying by then? | Markaas intee ayaad wax baranaysay?
+He will be tired because he will have been travelling all day. | Wuu daallanaan doonaa sababtoo ah maalintii oo dhan ayuu safrayay.
+x By May, I will been working here for a year. | By May, I will have been working here for a year.
+? By next year, they ___ for twenty years. | will have been trading | will trade | have traded
+? At noon, we will have ___ walking for five hours. | been | be | being
+? By 2030, he will have been ___ for forty years. | teaching | teach | taught
+? How long will she have been ___ when the doctor comes? | waiting | wait | waited
+? By tonight, it ___ have been raining for three days. | will | has | is
