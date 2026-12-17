@@ -1095,6 +1095,106 @@ They say that he is difficult, which is unfair to difficult people. | Waxay yira
 He arrived late, as a man of his reputation must. | Wuu daahay, sida nin sumcaddiisa leh laga filayo.
 Advice is what we ask for when we already know the answer. | Talo waa waxa aan weydiisanno markaan jawaabta horeba u naqaan.
 @words
+# Up and down, yes and no | Kor iyo hoos, haa iyo maya
+% A1
+yes | haa | Yes, I am ready. | Haa, diyaar ayaan ahay.
+no | maya | No, thank you. | Maya, mahadsanid.
+please | fadlan | Please help me. | Fadlan i caawi.
+sorry | raalli ahow | I am sorry, I am late. | Raalli ahow, waan soo daahay.
+up | kor | Look up at the sky. | Cirka kor u eeg.
+down | hoos | Sit down, please. | Fadlan hoos u fadhiiso.
+in | gudaha | The milk is in the cup. | Caanuhu koobka ayay ku jiraan.
+on | dusha | The book is on the table. | Buuggu miiska ayuu saaran yahay.
+off | dansan, ka | The light is off. | Nalku waa dansan yahay.
+hello | salaan | Say hello to your mother. | Hooyadaa salaan iga gaarsii.
+goodbye | nabad gelyo | She said goodbye and left. | Nabad gelyo ayay tiri oo way tagtay.
+welcome | soo dhowow | Welcome to our home. | Gurigeenna ku soo dhowow.
+# The family and people | Qoyska iyo dadka
+% A1
+brother | walaal (wiil) | My brother is a driver. | Walaalkay waa darawal.
+sister | walaal (gabar) | Her sister lives in London. | Walaasheed London ayay ku nooshahay.
+baby | ilmo yar | The baby is asleep. | Ilmuhu wuu hurdaa.
+parents | waalidka | My parents are old. | Waalidkay waa waayeel.
+cousin | ina-adeer, ina-abti | My cousin is getting married. | Ina-adeerkay wuu guursanayaa.
+family | qoys | I have a big family. | Qoys weyn ayaan leeyahay.
+person | qof | She is a kind person. | Waa qof naxariis leh.
+people | dad | Many people live here. | Dad badan ayaa halkan ku nool.
+name | magac | What is your name? | Magacaa?
+age | da' | We are the same age. | Isku da' ayaan nahay.
+# The first verbs | Falalka ugu horreeya
+% A1
+go | tag | I go to school by bus. | Bas ayaan dugsiga ku tagaa.
+come | kaalay | Please come here. | Fadlan halkan kaalay.
+eat | cun | We eat at one. | Kowda ayaan cunnaa.
+drink | cab | I drink a lot of water. | Biyo badan ayaan cabbaa.
+sleep | seexo | The children sleep early. | Carruurtu goor hore ayay seexdaan.
+read | akhri | I read before bed. | Hurdada ka hor waan akhriyaa.
+write | qor | Write your name here. | Magacaaga halkan ku qor.
+speak | ku hadal | Do you speak English? | Ingiriisi ma ku hadashaa?
+see | arag | I can see the sea. | Badda waan arki karaa.
+hear | maqal | Can you hear me? | Ma i maqli kartaa?
+sit | fariiso | Please sit there. | Fadlan halkaas fariiso.
+stand | istaag | Don't stand in the road. | Waddada ha istaagin.
+give | sii | Can you give me a pen? | Qalin ma i siin kartaa?
+take | qaado | Take your bag. | Boorsadaada qaado.
+make | samee | I make tea every morning. | Subax walba shaah ayaan sameeyaa.
+buy | iibso | I want to buy bread. | Rooti ayaan rabaa inaan iibsado.
+sell | iibi | They sell fresh fish. | Kalluun cusub ayay iibiyaan.
+play | ciyaar | The boys play football. | Wiilashu kubbad ayay ciyaaraan.
+learn | baro | I learn new words every day. | Maalin walba erayo cusub ayaan bartaa.
+know | garo, ogow | I know that man. | Ninkaas waan garanayaa.
+think | u malee | I think he is right. | Waxaan u malaynayaa inuu saxsan yahay.
+say | dheh | Say it again, please. | Fadlan mar kale dheh.
+walk | soco | We walk to school. | Dugsiga lug ayaan ku tagnaa.
+cry | ooy | Babies cry at night. | Ilmaha yaryar habeenkii way ooyaan.
+laugh | qosol | His jokes make me laugh. | Kaftankiisu wuu iga qosliyaa.
+wash | dhaq | Wash your hands before you eat. | Gacmaha dhaq intaadan cunin.
+sing | hees | The birds sing in the morning. | Shimbiruhu subaxdii way heesaan.
+send | dir | Send me a message. | Fariin ii soo dir.
+bring | keen | Bring me some water, please. | Fadlan biyo ii keen.
+show | tus | Show me your photos. | Sawirradaada i tus.
+love | jeclow | I love my family. | Qoyskayga waan jeclahay.
+pay | bixi | Where do I pay? | Xaggee lacagta ka bixiyaa?
+# Numbers | Tirooyinka
+% A1
+one | hal | I have one brother. | Hal walaal oo wiil ah ayaan leeyahay.
+two | laba | She has two cats. | Laba bisadood ayay haysataa.
+three | saddex | We need three chairs. | Saddex kursi ayaan u baahannahay.
+four | afar | The table has four legs. | Miisku afar lugood ayuu leeyahay.
+five | shan | It costs five dollars. | Waa shan doollar.
+six | lix | I get up at six. | Lixda ayaan kacaa.
+seven | toddoba | There are seven days in a week. | Toddobaadku waa toddoba maalmood.
+eight | siddeed | The shop opens at eight. | Dukaanku siddeedda ayuu furmaa.
+nine | sagaal | My son is nine years old. | Wiilkaygu waa sagaal jir.
+ten | toban | Wait ten minutes. | Toban daqiiqo sug.
+eleven | kow iyo toban | There are eleven players in a team. | Kooxdu waa kow iyo toban ciyaaryahan.
+twelve | laba iyo toban | A year has twelve months. | Sannadku waa laba iyo toban bilood.
+twenty | labaatan | The class has twenty students. | Fasalku labaatan arday ayuu leeyahay.
+thirty | soddon | Ramadan has thirty days this year. | Ramadaan sannadkan waa soddon maalmood.
+fifty | konton | My father is fifty. | Aabbahay waa konton jir.
+hundred | boqol | It is a hundred kilometers from here. | Halkan waxay u jirtaa boqol kilomitir.
+thousand | kun | A thousand people came. | Kun qof ayaa timid.
+# Question words | Erayada su'aasha
+% A1
+who | kuma, ayo | Do you know who he is? | Ma garanaysaa cidda uu yahay?
+what | maxay | Tell me what you want. | Ii sheeg waxa aad rabto.
+where | xaggee | This is where I live. | Halkani waa meesha aan ku noolahay.
+when | goorma | Ask him when he starts. | Weydii goorma uu bilaabayo.
+why | waayo, maxaa yeelay | I don't know why she left. | Ma garanayo sababta ay u tagtay.
+how | sidee | Show me how it works. | I tus sida uu u shaqeeyo.
+which | kee | Tell me which one you like. | Ii sheeg kee aad jeceshahay.
+# Small words | Erayo yaryar
+% A1
+very | aad | It is very hot today. | Maanta aad ayay u kulushahay.
+all | dhammaan | All my friends are here. | Saaxiibbaday dhammaantood way joogaan.
+some | xoogaa, qaar | I want some tea. | Xoogaa shaah ah ayaan rabaa.
+many | badan (la tirin karo) | There are many cars. | Baabuurro badan ayaa jira.
+every | kasta | I pray every day. | Maalin kasta waan tukadaa.
+other | kale | Where is the other shoe? | Kabta kale xaggee ku taal?
+first | koowaad | This is my first job. | Tani waa shaqadaydii koowaad.
+last | ugu dambeeya | This is the last bus. | Kani waa baska ugu dambeeya.
+next | xiga | Who is next? | Yaa xiga?
+more | ka badan, kale | Would you like more rice? | Bariis kale ma rabtaa?
 # Verbs you need every day | Falalka maalin walba
 % A1
 want | rab | I want to learn more. | Waxaan rabaa inaan wax badan barto.
@@ -2133,6 +2233,1111 @@ renounce | ka tanaasulid | He chose to renounce all violence. | Wuxuu doortay in
 deplore | aad u dhaleecayn | We deplore this attack. | Weerarkan aad ayaan u dhaleecaynaynaa.
 vindicate | caddayn in qof saxsanaa | Time will vindicate her. | Waqtiga ayaa caddayn doona inay saxsanayd.
 relent | u jilcid | At last the guard began to relent. | Ugu dambayn waardiyihii wuu bilaabay inuu jilco.
+# Days | Maalmaha
+% A1
+Monday | Isniin | School starts on Monday. | Dugsigu Isniinta ayuu bilaabmaa.
+Tuesday | Talaado | I work on Tuesday. | Talaadada waan shaqeeyaa.
+Wednesday | Arbaco | We meet every Wednesday. | Arbaco kasta waan kulannaa.
+Thursday | Khamiis | Many people fast on Thursday. | Dad badan ayaa Khamiista sooma.
+Friday | Jimce | We go to the mosque on Friday. | Jimcaha masjidka ayaan aadnaa.
+Saturday | Sabti | Saturday is a free day. | Sabtidu waa maalin fasax ah.
+Sunday | Axad | See you on Sunday. | Axadda ayaan is arki doonnaa.
+birthday | maalinta dhalashada | Today is my birthday. | Maanta waa maalintii dhalashadayda.
+holiday | fasax | The holiday is two weeks long. | Fasaxu waa laba toddobaad.
+weekend | dhammaadka toddobaadka | What do you do at the weekend? | Dhammaadka toddobaadka maxaad samaysaa?
+# Months | Bilaha
+% A1
+January | Janaayo | January is the first month. | Janaayo waa bisha koowaad.
+February | Febraayo | February is a short month. | Febraayo waa bil gaaban.
+March | Maarso | My sister was born in March. | Walaashay Maarso ayay dhalatay.
+April | Abriil | It rains in April. | Abriil roob ayaa da'a.
+May | Maajo | The exams are in May. | Imtixaannadu waa Maajo.
+June | Juun | June is very hot in the north. | Juun woqooyiga aad ayay u kulushahay.
+July | Luulyo | We celebrate on the first of July. | Kowda Luulyo ayaan u dabbaaldegnaa.
+August | Agoosto | The schools are closed in August. | Dugsiyadu Agoosto way xiran yihiin.
+September | Sebtembar | The new year starts in September. | Sannad dugsiyeedka cusub Sebtembar ayuu bilaabmaa.
+October | Oktoobar | The short rains come in October. | Dayrtu Oktoobar ayay timaaddaa.
+November | Nofembar | He comes back in November. | Nofembar ayuu soo noqonayaa.
+December | Diseembar | December is the last month. | Diseembar waa bisha ugu dambaysa.
+# In the classroom | Fasalka dhexdiisa
+% A1
+classroom | fasal | The classroom is clean. | Fasalku waa nadiif.
+class | xiisad, fasal | Our class starts at eight. | Xiisaddeennu siddeedda ayay bilaabmataa.
+desk | miiska dugsiga | My book is on the desk. | Buuggaygu miiska ayuu saaran yahay.
+board | sabuurad | Look at the board. | Sabuuradda fiiri.
+pencil | qalin rasaas | I write with a pencil. | Qalin rasaas ayaan wax ku qoraa.
+ruler | mastarad | Use a ruler for the line. | Xariiqda mastarad u isticmaal.
+notebook | buug qoraal | Open your notebook. | Buuggaaga qoraalka fur.
+dictionary | qaamuus | Look it up in the dictionary. | Qaamuuska ka fiiri.
+page | bog | Read page ten. | Bogga tobnaad akhri.
+letter | xaraf, warqad | "A" is the first letter. | "A" waa xarafka koowaad.
+number | lambar, tiro | What is your phone number? | Lambarka taleefankaagu waa immisa?
+bell | gambaleel | The bell rings at noon. | Gambaleelku duhurkii ayuu dhacaa.
+# More food | Cunto kale
+% A1
+orange | liin macaan | I eat an orange every day. | Maalin walba liin macaan ayaan cunaa.
+mango | cambe | This mango is sweet. | Cambahani waa macaan yahay.
+apple | tufaax | Would you like an apple? | Tufaax ma rabtaa?
+lemon | liin dhanaan | Put some lemon in the tea. | Shaaha liin dhanaan ku dar.
+watermelon | qare | Watermelon is good in summer. | Qaruhu xagaaga waa fiican yahay.
+tomato | yaanyo | Cut the tomato. | Yaanyada jar.
+carrot | karooto | Rabbits like a carrot. | Bakaylayaashu karootada way jecel yihiin.
+salad | salad, ansalaato | I would like a salad. | Ansalaato ayaan jeclaan lahaa.
+soup | maraq | The soup is hot. | Maraqu waa kulul yahay.
+cake | keeg | My mother made a cake. | Hooyaday keeg ayay samaysay.
+juice | cabitaan miro | A glass of juice, please. | Koob cabitaan ah, fadlan.
+coffee | qaxwo | He drinks coffee without sugar. | Qaxwo sonkor la'aan ah ayuu cabbaa.
+butter | subag | Bread and butter for breakfast. | Quraac rooti iyo subag ah.
+honey | malab | Honey is good for a cough. | Malabku qufaca waa u fiican yahay.
+pepper | basbaas | There is too much pepper in it. | Basbaas badan ayaa ku jira.
+cheese | farmaajo | I like cheese with bread. | Farmaajada rooti la socota ayaan jeclahay.
+pasta | baasto | We have pasta for lunch. | Qadada baasto ayaan haysannaa.
+date | timir | Eat a date when you break your fast. | Markaad afurto timir cun.
+# Things at home | Alaabta guriga
+% A1
+sofa | fadhi, kursi dheer | The cat is on the sofa. | Bisaddu kursiga dheer ayay saaran tahay.
+clock | saacadda derbiga | The clock is slow. | Saacaddu way gaabisaa.
+fridge | qaboojiye | Put the milk in the fridge. | Caanaha qaboojiyaha geli.
+cooker | shoolad | The cooker is hot. | Shooladdu waa kulushahay.
+sink | saxanka maydhashada | The plates are in the sink. | Saxannadu saxanka maydhashada ayay ku jiraan.
+shower | qubays | I take a shower in the morning. | Subaxdii waan qubaystaa.
+towel | tuwaal | I need a clean towel. | Tuwaal nadiif ah ayaan u baahanahay.
+soap | saabuun | Wash with soap. | Saabuun ku maydho.
+toothbrush | burushka ilkaha | This is my toothbrush. | Kani waa burushkayga ilkaha.
+pillow | barkin | The pillow is soft. | Barkintu waa jilicsan tahay.
+blanket | buste | Take a blanket, it is cold. | Buste qaado, waa qabow.
+curtain | daah | Open the curtain. | Daaha fur.
+stairs | jaranjaro | Be careful on the stairs. | Jaranjarada ka taxaddar.
+gate | irridda weyn | The gate is closed at night. | Irriddu habeenkii way xiran tahay.
+fan | marawaxad | Turn on the fan. | Marawaxadda shid.
+television | telefishin | We watch television in the evening. | Fiidkii telefishin ayaan daawannaa.
+# What is it like? | Waa sidee?
+% A1
+tall | dheer (qof) | My son is tall. | Wiilkaygu waa dheer yahay.
+thin | dhuuban | The dog is very thin. | Eygu aad ayuu u dhuuban yahay.
+fat | buuran | The fat cat sleeps all day. | Bisadda buuran maalintii oo dhan way huruddaa.
+young | da' yar | She is too young to drive. | Gaari wadid way ka da' yar tahay.
+nice | fiican, wanaagsan | What a nice house! | Guri fiican!
+fun | madadaalo leh | The game is fun. | Ciyaartu waa madadaalo.
+quiet | aamusan | Please be quiet. | Fadlan aamus.
+loud | cod dheer | The music is too loud. | Muusiggu aad ayuu u cod dheer yahay.
+soft | jilicsan | The bread is soft. | Rootigu waa jilicsan yahay.
+round | goobaaban | The earth is round. | Dhulku waa goobaaban yahay.
+same | isku mid | We have the same teacher. | Isla macalin ayaan leenahay.
+sweet | macaan | The tea is very sweet. | Shaahu aad ayuu u macaan yahay.
+dry | qalalan | My clothes are dry. | Dharkaygu waa qalalan yahay.
+wet | qoyan | The floor is wet. | Sagxaddu way qoyan tahay.
+safe | ammaan ah | You are safe here. | Halkan ammaan ayaad ku tahay.
+# Places | Meelo
+% A1
+home | guri (hoyga) | I go home at five. | Shanta ayaan guriga aadaa.
+park | beer nasasho | The children are in the park. | Carruurtu beerta ayay ku jiraan.
+beach | xeeb | We swim at the beach. | Xeebta ayaan ku dabaalannaa.
+farm | beer | My uncle has a farm. | Adeerkay beer ayuu leeyahay.
+station | saldhig, istaan | The bus is at the station. | Basku saldhigga ayuu joogaa.
+library | maktabad | The library is free. | Maktabaddu waa bilaash.
+post office | boostada | The post office is closed today. | Boostadu maanta way xiran tahay.
+hotel | hoteel | Our hotel is near the sea. | Hoteelkeennu badda ayuu u dhow yahay.
+garage | garaash | The car is in the garage. | Baabuurku garaashka ayuu ku jiraa.
+field | garoon, beer furan | The cows are in the field. | Lo'du beerta furan ayay joogtaa.
+# Things you use | Waxyaabo aad isticmaasho
+% A1
+phone | taleefan | My phone is new. | Taleefankaygu waa cusub yahay.
+computer | kombiyuutar | I work on a computer. | Kombiyuutar ayaan ku shaqeeyaa.
+watch | saacadda gacanta | That is a nice watch. | Taasi waa saacad fiican.
+wallet | boorsada lacagta | I lost my wallet. | Boorsadii lacagta ayaan lumiyay.
+umbrella | dallaayad | Take an umbrella with you. | Dallaayad qaado.
+camera | kamarad | The camera is broken. | Kamaraddu way jaban tahay.
+card | kaar | Can I pay with a card? | Kaar ma ku bixin karaa?
+photo | sawir | Let's take a photo. | Aan sawir qaadanno.
+picture | sawir | Draw a picture of a house. | Sawir guri sawir.
+newspaper | wargeys | My father reads the newspaper. | Aabbahay wargeyska ayuu akhriyaa.
+radio | raadiyo | She listens to the radio. | Raadiyaha ayay dhegeysataa.
+toy | alaab ciyaareed | The baby has a new toy. | Ilmuhu alaab ciyaareed cusub ayuu haystaa.
+ball | kubbad | Throw me the ball. | Kubbadda ii soo tuur.
+box | sanduuq | What is in the box? | Sanduuqa maxaa ku jira?
+bottle | dhalo | A bottle of water, please. | Dhalo biyo ah, fadlan.
+# The body again | Jirka mar kale
+% A1
+neck | qoor | My neck hurts. | Qoorta ayaa i xanuunaysa.
+shoulder | garab | He carries the bag on his shoulder. | Boorsada garabka ayuu ku sitaa.
+stomach | calool | My stomach is empty. | Calooshaydu way madhan tahay.
+knee | jilib | She fell on her knee. | Jilibka ayay ku dhacday.
+toe | far lugeed | I hurt my toe. | Farta lugta ayaan dhaawacay.
+skin | maqaar | The sun is bad for your skin. | Qorraxdu maqaarka way u daran tahay.
+tongue | carrab | Show me your tongue. | Carrabkaaga i tus.
+beard | gar | My grandfather has a white beard. | Awoowgay gar cad ayuu leeyahay.
+# What people do | Waxa dadku sameeyaan
+% A2
+arrive | gaar, imow | The guests arrive at noon. | Martidu duhurkii ayay imanaysaa.
+leave | ka bax, tag | We leave at seven. | Toddobada ayaan baxaynaa.
+stay | joog | Stay here until I come back. | Halkan joog ilaa aan soo noqdo.
+enter | gal | Please knock before you enter. | Fadlan garaac intaadan gelin.
+turn | leexo, rog | Turn left at the bank. | Bangiga bidix uga leexo.
+carry | sid | Can you carry this box? | Sanduuqan ma qaadi kartaa?
+push | riix | Push the door, don't pull it. | Albaabka riix, ha soo jiidin.
+pull | soo jiid | Pull the rope hard. | Xariga si xoog leh u soo jiid.
+throw | tuur | Don't throw stones. | Dhagxaan ha tuurin.
+catch | qabo | Can you catch the ball? | Kubbadda ma qaban kartaa?
+drop | ka rid | Don't drop the glass. | Koobka ha ridin.
+break | jebi | Be careful, don't break it. | Taxaddar, ha jebin.
+build | dhis | They want to build a school. | Dugsi ayay rabaan inay dhisaan.
+draw | sawir | My daughter can draw well. | Gabadhaydu si fiican ayay wax u sawiri kartaa.
+climb | fuul, kor | The boys climb the tree. | Wiilashu geedka ayay fuulaan.
+fall | dhac | Don't fall into the water. | Biyaha ha ku dhicin.
+jump | bood | How high can you jump? | Intee in le'eg ayaad u boodi kartaa?
+ride | fuul (faras, bushkuleeti) | I ride my bicycle to work. | Bushkuleetigayga ayaan shaqada ku tagaa.
+fly | duul | Birds fly south in winter. | Shimbiruhu jiilaalkii koonfurta ayay u duulaan.
+grow | kor, beer | Bananas grow near the river. | Muusku webiga agtiisa ayuu ka baxaa.
+hold | hay | Hold my hand. | Gacantayda hay.
+hide | qari | Where did you hide the keys? | Xaggee furayaasha ku qarisay?
+hurry | degdeg | Hurry, we are late! | Degdeg, waan daahnay!
+plan | qorshee | We plan to travel in June. | Waxaan qorshaynaynaa inaan Juun safarno.
+guess | qiyaas | Guess how old I am. | Qiyaas immisa jir ayaan ahay.
+choose | dooro | Choose a color. | Midab dooro.
+spend | kharash garee | How much do you spend on food? | Cuntada immisa ayaad ku kharash garaysaa?
+cost | ku kac | How much does it cost? | Waa immisa?
+order | dalbo | Are you ready to order? | Diyaar ma u tahay inaad dalbato?
+smell | urso | I can smell coffee. | Qaxwo ayaan ursanayaa.
+touch | taabo | Don't touch the pot, it's hot. | Dheriga ha taaban, waa kulul yahay.
+smile | dhoollacaddee | Smile for the photo! | Sawirka u dhoollacaddee!
+shout | qayli | You don't have to shout. | Uma baahnid inaad qayliso.
+dream | riyo | I had a strange dream. | Riyo yaab leh ayaan ku riyooday.
+marry | guurso | He wants to marry her. | Wuxuu rabaa inuu guursado.
+die | dhimo | Plants die without water. | Dhirtu biyo la'aan way dhimataa.
+rest | naso | You should rest for a while. | Waa inaad in yar nasataa.
+repeat | ku celi | Please repeat the question. | Fadlan su'aasha ku celi.
+spell | higgaadi | How do you spell your name? | Magacaaga sidee loo higgaadiyaa?
+practise | ku celceli | Practise every day. | Maalin walba ku celceli.
+pronounce | ku dhawaaq | How do you pronounce this word? | Eraygan sidee loogu dhawaaqaa?
+translate | turjun | Can you translate this letter? | Warqaddan ma turjumi kartaa?
+forget | illow | Don't forget your passport. | Baasaboorkaaga ha illoobin.
+forgive | cafi | Please forgive me. | Fadlan i cafi.
+thank | u mahadceli | I want to thank you for your help. | Waxaan rabaa inaan caawimaadaada kaaga mahadceliyo.
+miss | u xiis | I miss my mother. | Hooyaday ayaan u xiisay.
+worry | walwal | Don't worry, it will be fine. | Ha walwalin, way fiicnaan doontaa.
+fight | dagaallan | Brothers often fight. | Walaaluhu badanaa way dagaallamaan.
+steal | xad | Somebody tried to steal my bag. | Qof ayaa isku dayay inuu boorsadayda xado.
+lie | been sheeg | Please don't lie to me. | Fadlan been ha ii sheegin.
+pass | ka gudub | I hope you pass the exam. | Waxaan rajaynayaa inaad imtixaanka ka gudubto.
+fail | ku dhac | If you fail, try again. | Haddaad ku dhacdo, mar kale isku day.
+pray | tuko | We pray five times a day. | Maalintii shan jeer ayaan tukannaa.
+# More describing words | Tilmaamo kale
+% A2
+strange | yaab leh | I heard a strange noise. | Sanqar yaab leh ayaan maqlay.
+famous | caan ah | She is a famous singer. | Waa fannaanad caan ah.
+rich | taajir | He is rich but not happy. | Waa taajir, laakiin ma faraxsana.
+poor | sabool | They help poor families. | Qoysaska saboolka ah ayay caawiyaan.
+dangerous | khatar ah | This road is dangerous at night. | Waddadani habeenkii waa khatar.
+careful | taxaddar leh | Be careful with the knife. | Mindida ka taxaddar.
+friendly | saaxiibtinimo leh | The people here are friendly. | Dadka halkan waa saaxiibtinimo.
+kind | naxariis leh | Thank you, you are very kind. | Mahadsanid, aad ayaad u naxariis badan tahay.
+serious | dhab ah | Are you serious? | Ma dhab baa?
+clever | fariid, xariif | She is a clever girl. | Waa gabar fariid ah.
+ugly | foolxun | It is an ugly building. | Waa dhisme foolxun.
+handsome | qurxoon (nin) | Her husband is handsome. | Ninkeedu waa qurxoon yahay.
+pretty | qurxoon | What a pretty dress! | Dhar qurxoon!
+noisy | buuq badan | The street is noisy. | Waddadu waa buuq badan tahay.
+comfortable | raaxo leh | This chair is comfortable. | Kursigani waa raaxo leeyahay.
+modern | casri ah | They live in a modern house. | Guri casri ah ayay ku nool yihiin.
+ancient | qadiimi ah | Zeila is an ancient city. | Saylac waa magaalo qadiimi ah.
+wide | ballaaran | The river is wide here. | Webigu halkan waa ballaaran yahay.
+narrow | cidhiidhi ah | The street is too narrow for a bus. | Waddadu bas way u cidhiidhi tahay.
+deep | qoto dheer | How deep is the well? | Ceelku intee buu qoto dheer yahay?
+high | sare | The mountain is very high. | Buurtu aad ayay u sarraysaa.
+low | hoose | The price is low today. | Qiimuhu maanta waa hooseeyaa.
+light | fudud, iftiin | My bag is light. | Boorsadaydu way fudud tahay.
+thick | dhumuc weyn | It is a thick book. | Waa buug dhumuc weyn.
+flat | siman | The land is flat. | Dhulku waa siman yahay.
+straight | toosan | Draw a straight line. | Xariiq toosan sawir.
+common | caadi ah | It is a common mistake. | Waa qalad caadi ah.
+special | gaar ah | Today is a special day. | Maanta waa maalin gaar ah.
+main | ugu weyn | This is the main road. | Tani waa waddada weyn.
+real | dhab ah | Is this real gold? | Kani ma dahab dhab ah baa?
+true | run ah | It is a true story. | Waa sheeko run ah.
+false | been ah | Is it true or false? | Ma run baa mise been?
+wrong | qaldan | You have the wrong number. | Lambar qaldan ayaad haysataa.
+possible | suurtagal ah | Is it possible to change it? | Ma suurtagal baa in la beddelo?
+impossible | aan suurtagal ahayn | Nothing is impossible. | Wax aan suurtagal ahayn ma jiraan.
+necessary | lagama maarmaan ah | Is it necessary to book? | Ma lagama maarmaan baa in la qabsado?
+favorite | aad ugu jeceshahay | Blue is my favorite color. | Buluuggu waa midabka aan ugu jeclahay.
+busy | mashquul | I am busy this morning. | Saaka waan mashquulsanahay.
+alone | keli ah | She lives alone. | Keligeed ayay ku nooshahay.
+awake | soo jeeda | The baby is awake. | Ilmuhu wuu soo jeedaa.
+asleep | hurda | He is asleep on the sofa. | Kursiga dheer ayuu ku hurdaa.
+married | xaas leh | Are you married? | Xaas ma leedahay?
+single | aan guursan | My brother is still single. | Walaalkay weli ma guursan.
+foreign | shisheeye | He speaks two foreign languages. | Laba luqadood oo shisheeye ayuu ku hadlaa.
+local | deegaanka | We buy from the local farmers. | Beeralayda deegaanka ayaan ka iibsannaa.
+private | gaar loo leeyahay | It is a private school. | Waa dugsi gaar loo leeyahay.
+perfect | dhammaystiran | The weather is perfect. | Cimiladu waa dhammaystiran tahay.
+terrible | aad u xun | The food was terrible. | Cuntadu aad ayay u xumayd.
+wonderful | cajiib ah | We had a wonderful time. | Waqti cajiib ah ayaan qaadannay.
+excellent | heer sare | Your work is excellent. | Shaqadaadu waa heer sare.
+# Jobs in town | Shaqooyinka magaalada
+% A2
+baker | rooti dube | The baker starts at four. | Rooti-dubuhu afarta ayuu bilaabaa.
+butcher | hilible | Buy the meat from the butcher. | Hilibka hililaha ka iibso.
+tailor | dawaarle | The tailor made my suit. | Dawaarlaha ayaa suudkayga toley.
+barber | timo jare | I go to the barber every month. | Bil kasta timo-jaraha ayaan aadaa.
+cleaner | nadiifiye | She works as a cleaner. | Nadiifiye ayay ka shaqaysaa.
+guard | ilaaliye | There is a guard at the door. | Ilaaliye ayaa albaabka jooga.
+soldier | askari | His father was a soldier. | Aabbihiis askari ayuu ahaa.
+pilot | duuliye | The pilot spoke to us. | Duuliyihii ayaa nala hadlay.
+fisherman | kalluumayste | The fisherman sells his fish in the morning. | Kalluumaystuhu kalluunkiisa subaxdii ayuu iibiyaa.
+shopkeeper | dukaanle | Ask the shopkeeper for the price. | Dukaanlaha qiimaha weydii.
+secretary | xoghaye | The secretary answers the phone. | Xoghayuhu taleefanka ayay ka jawaabtaa.
+mechanic | makaanig | The mechanic repaired my car. | Makaanigga ayaa baabuurkayga dayactiray.
+electrician | koronto yaqaan | Call an electrician. | Koronto-yaqaan u yeer.
+carpenter | nijaar | The carpenter made this table. | Nijaarka ayaa miiskan sameeyay.
+waiter | kabalyeeri | The waiter brought the menu. | Kabalyeerigu liiska cuntada ayuu keenay.
+artist | farshaxanyahan | She is a young artist. | Waa farshaxanyahanad da' yar.
+singer | fannaan | My favorite singer is on the radio. | Fannaankii aan ugu jeclaa raadiyaha ayuu ku jiraa.
+writer | qoraa | He wants to be a writer. | Wuxuu rabaa inuu qoraa noqdo.
+# On the way | Safarka dhexdiisa
+% A2
+train | tareen | The train leaves from here. | Tareenku halkan ayuu ka baxaa.
+lorry | gaari xamuul | The lorry carries sand. | Gaariga xamuulku ciid ayuu qaadaa.
+motorcycle | mooto | He bought a motorcycle. | Mooto ayuu iibsaday.
+taxi | tagsi | Let's take a taxi. | Aan tagsi raacno.
+boat | doon | The boat is full of fish. | Doonta kalluun ayaa ka buuxa.
+seat | kursi (gaari) | Is this seat free? | Kursigani ma banaan yahay?
+map | khariidad | Look at the map. | Khariidadda fiiri.
+suitcase | shandad | My suitcase is heavy. | Shandaddaydu way culus tahay.
+platform | meesha tareenka laga raaco | Which platform is it? | Waa meeshee?
+arrival | imaansho | We are waiting for his arrival. | Imaanshihiisa ayaan sugaynaa.
+departure | bixitaan | The departure is at nine. | Bixitaanku waa sagaalka.
+flight | duulimaad | The flight takes two hours. | Duulimaadku laba saacadood ayuu qaataa.
+visa | fiiso | Do I need a visa? | Fiiso ma u baahanahay?
+reservation | boos qabsasho | I have a reservation for two. | Boos laba qof ah ayaan qabsaday.
+path | dhabbo | The path goes to the river. | Dhabbadu webiga ayay aaddaa.
+traffic light | nalka taraafikada | Stop at the traffic light. | Nalka taraafikada istaag.
+petrol | baasiin | We need petrol. | Baasiin ayaan u baahannahay.
+wheel | taayir, shaag | One wheel is broken. | Hal taayir ayaa jaban.
+brake | bareeg | Check the brake before you go. | Bareegga hubi intaadan bixin.
+# Shopping | Wax iibsasho
+% A2
+receipt | rasiid | Keep the receipt. | Rasiidka hay.
+discount | qiimo dhimis | Can you give me a discount? | Qiimo dhimis ma ii samayn kartaa?
+queue | saf | The queue is very long. | Safku aad ayuu u dheer yahay.
+basket | dambiil | Put the eggs in the basket. | Ukunta dambiisha ku rid.
+sale | iib, qiimo jabin | The shop has a big sale this week. | Dukaanku toddobaadkan qiimo jabin weyn ayuu hayaa.
+coin | lacag bir ah | I found a coin on the floor. | Lacag bir ah ayaan sagxadda ka helay.
+total | wadar | The total is twelve dollars. | Wadartu waa laba iyo toban doollar.
+bill | biil | Can we have the bill, please? | Biilka ma na siin kartaa, fadlan?
+pair | laba isku ah | I need a new pair of shoes. | Kabo cusub ayaan u baahanahay.
+kilo | kiilo | A kilo of onions, please. | Kiilo basal ah, fadlan.
+liter | litir | One liter of milk is enough. | Hal litir oo caano ah ayaa ku filan.
+meter | mitir | The cloth is three dollars a meter. | Marada mitirku waa saddex doollar.
+dozen | darsin | A dozen eggs, please. | Darsin ukun ah, fadlan.
+piece | gabal | Would you like a piece of cake? | Gabal keeg ah ma rabtaa?
+present | hadiyad | I bought a present for my wife. | Xaaskayga hadiyad ayaan u iibiyay.
+# Weather and land | Cimilo iyo dhul
+% A2
+weather | cimilo | What is the weather like? | Cimiladu waa sidee?
+sunny | qorrax leh | It is a sunny day. | Waa maalin qorrax leh.
+cloudy | daruuro leh | It is cloudy but warm. | Waa daruuro, laakiin waa diirran.
+windy | dabayl badan | It is too windy for the boat. | Doonta dabayshu way ku badan tahay.
+snow | baraf | I have never seen snow. | Weligay baraf ma arag.
+ice | baraf adag | Put some ice in the water. | Biyaha baraf ku rid.
+heat | kulayl | I can't sleep in this heat. | Kulaylkan ma ku seexan karo.
+dust | boodh | There is dust on the table. | Miiska boodh ayaa saaran.
+spring | gu' | Flowers open in spring. | Ubaxu gu'ga ayuu furmaa.
+summer | xagaa | We go to the coast in summer. | Xagaaga xeebta ayaan aadnaa.
+autumn | dayr | The leaves fall in autumn. | Caleemuhu dayrta ayay dhacaan.
+winter | jiilaal | Winter is cold in Europe. | Jiilaalku Yurub waa ku qabow yahay.
+north | woqooyi | Hargeisa is in the north. | Hargeysa waxay ku taal woqooyiga.
+south | koonfur | The birds fly to the south. | Shimbiruhu koonfurta ayay u duulaan.
+east | bari | The sun rises in the east. | Qorraxdu bari ayay ka soo baxdaa.
+west | galbeed | The sun sets in the west. | Qorraxdu galbeed ayay u dhacdaa.
+island | jasiirad | Nobody lives on the island. | Jasiiradda cidna kuma noola.
+lake | haro | The lake is dry in summer. | Haradu xagaaga way engegan tahay.
+forest | kayn | There are lions in the forest. | Kaynta libaaxyo ayaa ku jira.
+hill | taag | The house is on a hill. | Gurigu taag ayuu ku yaal.
+valley | dooxo | The valley is green after the rain. | Dooxadu roobka kadib way cagaaran tahay.
+sand | ciid | The children play in the sand. | Carruurtu ciidda ayay ku ciyaaraan.
+wave | hir, mawjad | A big wave hit the boat. | Hir weyn ayaa doonta ku dhacay.
+sunrise | qorrax soo bax | We start work at sunrise. | Qorrax soo baxa ayaan shaqada bilownaa.
+sunset | qorrax dhac | The sunset was beautiful. | Qorrax dhacu wuu qurxoonaa.
+# At the table | Miiska cuntada
+% A2
+meal | cunto (mar) | Dinner is our main meal. | Cashadu waa cuntadeenna ugu weyn.
+snack | cunto fudud | The children want a snack. | Carruurtu cunto fudud ayay rabaan.
+recipe | sida loo kariyo | Can you give me the recipe? | Sida loo kariyo ma i siin kartaa?
+beef | hilib lo'aad | Do you like beef? | Hilibka lo'da ma jeceshahay?
+lamb | hilib neylaad | The lamb is very soft. | Hilibka neyshu aad ayuu u jilicsan yahay.
+flour | bur | Mix the flour with water. | Burka biyo ku qas.
+garlic | toon | Add some garlic to the meat. | Hilibka toon ku dar.
+ginger | sanjabiil | Ginger tea is good for a cold. | Shaaha sanjabiisha hargabka waa u fiican yahay.
+spice | xawaash | Which spice did you use? | Xawaashkee ayaad isticmaashay?
+cabbage | kaabash | Cut the cabbage small. | Kaabashka yar yar u jar.
+beans | digir | We often eat rice and beans. | Badanaa bariis iyo digir ayaan cunnaa.
+corn | galley | The corn is ready. | Galleydu way diyaar tahay.
+nut | lows | I can't eat a nut. | Lows ma cuni karo.
+grape | canab | This grape has no seeds. | Canabkan iniino ma leh.
+pineapple | cananaas | Pineapple grows in warm countries. | Cananaasku dalalka diirran ayuu ka baxaa.
+papaya | babaay | Papaya is good for the stomach. | Babaaygu caloosha waa u fiican yahay.
+jam | jaam | I like jam on my bread. | Jaam rootigayga saaran ayaan jeclahay.
+sauce | suugo | The sauce is too hot. | Suugadu aad ayay u basbaas badan tahay.
+fork | fargeeto | Can I have a clean fork? | Fargeeto nadiif ah ma i siin kartaa?
+bowl | baaquli | She ate a bowl of soup. | Baaquli maraq ah ayay cuntay.
+oven | foorno | The bread is in the oven. | Rootigu foornada ayuu ku jiraa.
+menu | liiska cuntada | Could we see the menu? | Liiska cuntada ma arki karnaa?
+tray | sinniyad | She brought the tea on a tray. | Shaaha sinniyad ayay ku keentay.
+dessert | macmacaan | What would you like for dessert? | Macmacaan maxaad jeclaan lahayd?
+# Free time | Waqtiga firaaqada
+% A2
+party | xaflad | The party was fun. | Xafladdu madadaalo ayay ahayd.
+story | sheeko | Tell us a story. | Sheeko noo sheeg.
+song | hees | I know this song. | Heestan waan garanayaa.
+dance | qoob ka ciyaar | They dance at every wedding. | Aroos kasta way ku ciyaaraan.
+chess | shax | My uncle plays chess well. | Adeerkay shaxda si fiican ayuu u ciyaaraa.
+score | dhibcaha | What is the score? | Dhibcuhu waa immisa?
+winner | guulayste | The winner gets a cup. | Guulaystuhu koob ayuu helaa.
+gym | jiimka | I go to the gym twice a week. | Toddobaadkii laba jeer jiimka ayaan aadaa.
+exercise | jimicsi | Exercise is good for you. | Jimicsigu waa kuu fiican yahay.
+fishing | kalluumaysi | We go fishing on Fridays. | Jimcayaasha kalluumaysi ayaan aadnaa.
+museum | matxaf | The museum is free on Sundays. | Matxafku Axadaha waa bilaash.
+magazine | majallad | She reads a fashion magazine. | Majallad dharka ku saabsan ayay akhridaa.
+novel | buug sheeko | It is a long novel. | Waa buug sheeko oo dheer.
+joke | kaftan | He told us a joke. | Kaftan ayuu noo sheegay.
+puzzle | halxiraale | This puzzle is difficult. | Halxiraalahani waa adag yahay.
+cartoon | kartoon | The children watch a cartoon. | Carruurtu kartoon ayay daawadaan.
+# More animals | Xayawaan kale
+% A2
+duck | bolo-bolo | There is a duck on the lake. | Bolo-bolo ayaa harada ku jirta.
+rabbit | bakayle | The rabbit ran away. | Bakaylihii wuu cararay.
+mouse | jiir | The cat caught a mouse. | Bisaddu jiir ayay qabatay.
+monkey | daanyeer | The monkey took my banana. | Daanyeerkii muuskayga ayuu qaatay.
+elephant | maroodi | The elephant is the largest animal on land. | Maroodigu waa xayawaanka ugu weyn dhulka.
+giraffe | geri | A giraffe has a long neck. | Gerigu qoor dheer ayuu leeyahay.
+crocodile | yaxaas | Don't swim here, I saw a crocodile. | Halkan ha ku dabaalan, yaxaas ayaan arkay.
+turtle | diin | The turtle is slow. | Diinku waa gaabis.
+bee | shinni | A bee makes honey. | Shinnidu malab ayay samaysaa.
+ant | qudhaanjo | An ant can carry ten times its weight. | Qudhaanjadu toban jeer miisaankeeda ayay qaadi kartaa.
+mosquito | kaneeco | A mosquito bit me last night. | Xalay kaneeco ayaa i qaniintay.
+spider | caaro | She is afraid of the spider. | Caarada ayay ka baqdaa.
+butterfly | balanbaalis | What a beautiful butterfly! | Balanbaalis qurxoon!
+hyena | dhurwaa | We heard a hyena at night. | Habeenkii dhurwaa ayaan maqalnay.
+donkey | dameer | The donkey carries water. | Dameerku biyo ayuu sidaa.
+ostrich | gorayo | An ostrich cannot fly. | Gorayadu ma duuli karto.
+tail | dabo | The dog has a short tail. | Eygu dabo gaaban ayuu leeyahay.
+wing | baal | The bird broke its wing. | Shimbirtu baalka ayay jebisay.
+# More clothes | Dhar kale
+% A2
+coat | jubbad, koodh | Wear a coat, it's cold. | Koodh xiro, waa qabow.
+skirt | goonno | She bought a long skirt. | Goonno dheer ayay iibsatay.
+suit | suudh | He wears a suit to work. | Suudh ayuu shaqada u xirtaa.
+uniform | direeys | The pupils wear a uniform. | Ardaydu direeys ayay xirtaan.
+sandals | sandal, dacas | I wear sandals in summer. | Xagaaga sandal ayaan xirtaa.
+boots | buudh | My boots are dirty. | Buudhadhkaygu way wasakhaysan yihiin.
+gloves | galoofis | The doctor wears gloves. | Dhakhtarku galoofis ayuu xirtaa.
+tie | taay | I can't find my blue tie. | Taaygaygii buluugga ahaa ma helo.
+button | badhan, galluus | I lost a button. | Galluus ayaan lumiyay.
+cotton | cudbi | This shirt is cotton. | Shaatigani waa cudbi.
+leather | maqaar, haarar | The bag is made of leather. | Boorsadu maqaar ayay ka samaysan tahay.
+gold | dahab | She wears a gold ring. | Faraanti dahab ah ayay xirataa.
+silver | qalin (macdan) | The spoon is silver. | Qaaddadu waa qalin.
+necklace | silsilad | He gave her a necklace. | Silsilad ayuu siiyay.
+perfume | cadar, barafuun | I like your perfume. | Cadarkaaga waan jeclahay.
+needle | irbad | I need a needle to fix it. | Irbad aan ku saxo ayaan u baahanahay.
+thread | dun | The thread is too short. | Duntu aad ayay u gaaban tahay.
+# Staying in touch | Isgaarsiin
+% A2
+message | fariin | I sent you a message. | Fariin ayaan kuu diray.
+email | iimayl | Check your email. | Iimaylkaaga hubi.
+internet | internet | The internet is slow today. | Internetku maanta waa gaabis.
+website | bog internet | Our website is new. | Boggeenna internetku waa cusub yahay.
+voice | cod | She has a beautiful voice. | Cod qurxoon ayay leedahay.
+news | war | Did you hear the news? | Warka ma maqashay?
+address | cinwaan | Write your address here. | Cinwaankaaga halkan ku qor.
+envelope | bushqad | Put the letter in the envelope. | Warqadda bushqadda geli.
+sign | calaamad | The sign says "stop". | Calaamaddu waxay leedahay "istaag".
+battery | batari | My battery is empty. | Batarigaygu wuu dhammaaday.
+charger | jaarjar | Can I use your charger? | Jaarjarkaaga ma isticmaali karaa?
+video | fiidyow | I watched a funny video. | Fiidyow qosol leh ayaan daawaday.
+link | xiriiriye, link | Click on the link. | Linkiga guji.
+app | app | This app is free. | App-kani waa bilaash.
+# A working life | Nolosha shaqada
+% B1
+career | xirfad, shaqo nololeed | She began her career as a nurse. | Shaqadeeda waxay ku bilowday kalkaaliso.
+colleague | saaxiib shaqo | A colleague helped me with the report. | Saaxiib shaqo ayaa warbixinta iga caawiyay.
+boss | madax | My boss is on holiday. | Madaxdaydu fasax ayuu ku maqan yahay.
+interview | wareysi | I have an interview tomorrow. | Berri wareysi ayaan leeyahay.
+training | tababar | The training lasts two weeks. | Tababarku laba toddobaad ayuu socdaa.
+application | codsi | Send your application by email. | Codsigaaga iimayl ku soo dir.
+pension | hawlgab | He lives on a small pension. | Lacag hawlgab oo yar ayuu ku nool yahay.
+wage | mushahar maalinle ah | The daily wage is ten dollars. | Mushaharka maalintu waa toban doollar.
+task | hawl | Each person has a task. | Qof kastaa hawl ayuu leeyahay.
+report | warbixin | Finish the report by Thursday. | Warbixinta Khamiista ka hor dhammee.
+project | mashruuc | The project took a year. | Mashruucu sannad ayuu qaatay.
+success | guul | The party was a success. | Xafladdu guul ayay ahayd.
+failure | guuldarro | Failure teaches us a lot. | Guuldarradu wax badan ayay na bartaa.
+effort | dadaal | Thank you for your effort. | Dadaalkaaga waad ku mahadsan tahay.
+progress | horumar | You are making good progress. | Horumar fiican ayaad samaynaysaa.
+target | bartilmaameed | We reached our target. | Bartilmaameedkeennii waan gaarnay.
+budget | miisaaniyad | The budget is too small. | Miisaaniyaddu aad ayay u yar tahay.
+staff | shaqaale | The staff are very helpful. | Shaqaaluhu aad ayay u caawiyaan.
+client | macmiil | She is meeting a client. | Macmiil ayay la kulmaysaa.
+shift | saacadaha shaqada | I work the night shift. | Habeenkii ayaan shaqeeyaa.
+department | waax | Which department do you work in? | Waaxdee ayaad ka shaqaysaa?
+factory | warshad | The factory makes soap. | Warshaddu saabuun ayay samaysaa.
+trade | ganacsi | Trade with the coast is growing. | Ganacsiga xeebtu wuu kordhayaa.
+industry | warshadaha | Fishing is an important industry. | Kalluumaysigu waa warshad muhiim ah.
+product | badeeco | Our best product is honey. | Badeecadayada ugu fiican waa malab.
+service | adeeg | The service here is slow. | Adeegga halkan waa gaabis.
+# Your health | Caafimaadkaaga
+% B1
+illness | xanuun | It was a long illness. | Waxay ahayd xanuun dheer.
+headache | madax xanuun | I have a bad headache. | Madax xanuun daran ayaan qabaa.
+toothache | ilko xanuun | Toothache is the worst pain. | Ilko xanuunku waa xanuunka ugu daran.
+flu | hargab | Half the class has the flu. | Fasalka kala bar hargab ayaa haya.
+allergy | xasaasiyad | She has an allergy to milk. | Caanaha xasaasiyad ayay ka qabtaa.
+bandage | faashad | Put a bandage on the cut. | Meesha go'an faashad saar.
+prescription | warqad dawo | Take this prescription to the pharmacy. | Warqaddan dawada farmashiga gee.
+appointment | ballan | I have an appointment at ten. | Tobanka ballan ayaan leeyahay.
+emergency | xaalad degdeg ah | Call this number in an emergency. | Xaaladda degdegga ah lambarkan wac.
+ambulance | ambalaas | The ambulance came quickly. | Ambalaasku dhaqso ayuu u yimid.
+blood pressure | dhiigkar | My blood pressure is high. | Dhiigkarkaygu wuu sarreeyaa.
+diet | cunto qorshaysan | A good diet keeps you healthy. | Cunto wanaagsani caafimaad ayay ku siisaa.
+vitamin | fiitamiin | Oranges are full of vitamin C. | Liinta fiitamiin C ayaa ka buuxa.
+weight | miisaan | He has lost weight. | Miisaankiisu wuu dhacay.
+habit | caado | Smoking is a bad habit. | Sigaarku waa caado xun.
+heal | bogsood | The wound will heal in a week. | Dhaawacu toddobaad ayuu ku bogsan doonaa.
+breathe | neefso | Breathe slowly. | Si tartiib ah u neefso.
+sweat | dhididka | Sweat ran down his face. | Dhidid ayaa wejigiisa ka daatay.
+bleed | dhiig bax | Your nose is starting to bleed. | Sankaagu wuu bilaabay inuu dhiig baxo.
+pregnant | uur leh | She is six months pregnant. | Waa uur lix bilood ah.
+disabled | naafo | There is a lift for disabled people. | Dadka naafada ah wiish ayaa u jira.
+blind | indho la' | The blind man knows every street. | Ninka indhaha la' waddo kasta wuu yaqaan.
+deaf | dhego la' | My grandfather is almost deaf. | Awoowgay ku dhawaad dhego la'aan waa yahay.
+stress | culays maskaxeed | Too much stress makes you ill. | Culayska badan wuu ku bukaysiiyaa.
+operation | qalliin | The operation went well. | Qalliinku si fiican ayuu u dhacay.
+# How we live together | Sida aan u wada noolnahay
+% B1
+society | bulsho | Every society has its rules. | Bulsho kastaa xeerar ayay leedahay.
+religion | diin | People of every religion live here. | Dad diin kasta leh ayaa halkan ku nool.
+charity | hay'ad samafal | She gives money to charity. | Lacag ayay samafalka siisaa.
+leader | hoggaamiye | A good leader listens. | Hoggaamiye fiicani wuu dhegeystaa.
+president | madaxweyne | The president spoke on the radio. | Madaxweynuhu raadiyaha ayuu ka hadlay.
+minister | wasiir | The minister opened the new school. | Wasiirka ayaa dugsiga cusub furay.
+parliament | baarlamaan | Parliament meets on Monday. | Baarlamaanku Isniinta ayuu fadhiyaa.
+vote | codee | Did you vote last year? | Sannadkii hore ma codaysay?
+army | ciidan | He joined the army at eighteen. | Siddeed iyo toban jir ayuu ciidanka ku biiray.
+police | booliis | Somebody called the police. | Qof ayaa booliiska u yeeray.
+prison | xabsi | He spent two years in prison. | Laba sano ayuu xabsiga ku jiray.
+thief | tuug | The thief ran into the market. | Tuuggu suuqa ayuu u cararay.
+accident | shil | Nobody was hurt in the accident. | Shilka cidna kuma dhaawacmin.
+victim | dhibbane | The victim is in hospital. | Dhibbanuhu isbitaalka ayuu ku jiraa.
+permission | oggolaansho | You need permission to park here. | Halkan inaad baabuur dhigato oggolaansho ayaad u baahan tahay.
+freedom | xorriyad | They fought for their freedom. | Xorriyaddooda ayay u dagaallameen.
+equal | siman | All children are equal. | Carruurta oo dhan waa siman yihiin.
+justice | caddaalad | The family wants justice. | Qoysku caddaalad ayuu rabaa.
+rule | xeer | It is a simple rule. | Waa xeer fudud.
+responsibility | mas'uuliyad | It is our responsibility. | Waa mas'uuliyaddeenna.
+member | xubin | He is a member of the club. | Waa xubin ka mid ah naadiga.
+organization | urur, hay'ad | She works for an aid organization. | Hay'ad gargaar ayay u shaqaysaa.
+funeral | aas | Hundreds came to the funeral. | Boqolaal ayaa aaska yimid.
+ceremony | munaasabad | The ceremony starts at four. | Munaasabaddu afarta ayay bilaabmataa.
+custom | caado | It is our custom to share food. | Caadadeennu waa inaan cuntada wadaagno.
+orphan | agoon | He was an orphan at five. | Shan jir ayuu agoon ku ahaa.
+nation | ummad | The whole nation was watching. | Ummadda oo dhan ayaa daawanaysay.
+capital | caasimad | Mogadishu is the capital of Somalia. | Muqdisho waa caasimadda Soomaaliya.
+region | gobol | This region is very dry. | Gobolkani aad ayuu u engegan yahay.
+district | degmo | There is one clinic in the district. | Degmada hal rug caafimaad ayaa ku taal.
+# What we feel | Waxa aan dareenno
+% B1
+anger | caro | His anger did not last long. | Caradiisu ma raagin.
+fear | cabsi | She has a fear of flying. | Duulista cabsi ayay ka qabtaa.
+joy | farxad | The baby brought them great joy. | Ilmuhu farxad weyn ayuu u keenay.
+sadness | murugo | There was sadness in her eyes. | Indhaheeda murugo ayaa ku jirtay.
+pride | sharaf, kibir | He spoke of his son with pride. | Wiilkiisa si sharaf leh ayuu uga hadlay.
+shame | ceeb | There is no shame in asking. | Weydiinta ceeb kuma jirto.
+surprise | lama filaan | Your visit is a lovely surprise. | Booqashadaadu waa lama filaan fiican.
+hate | necbayn | I hate getting up early. | Waan necebahay inaan goor hore kaco.
+kindness | naxariis | I will never forget your kindness. | Naxariistaada weligay ma illoobi doono.
+courage | geesinimo | It takes courage to say sorry. | Raalli gelintu geesinimo ayay u baahan tahay.
+excited | faraxsan oo sugaya | The children are excited about the trip. | Carruurtu safarka aad ayay ugu faraxsan yihiin.
+nervous | walwalsan | I was nervous before the interview. | Wareysiga ka hor waan walwalsanaa.
+upset | murugaysan | Why is she upset? | Maxay u murugaysan tahay?
+pleased | ku qanacsan | We are pleased with the result. | Natiijada waan ku qanacsannahay.
+annoyed | cadhaysan (yar) | He was annoyed by the noise. | Buuqa ayuu ka cadhooday.
+relaxed | nafisay | You look relaxed after your holiday. | Fasaxa kadib waad nafistay.
+ashamed | ceebaysan | I am ashamed of what I said. | Waxaan iri waan ka ceeboobayaa.
+confused | jahawareersan | I am confused, please explain again. | Waan jahawareersanahay, fadlan mar kale sharax.
+shocked | aad u naxsan | We were shocked by the news. | Warka aad ayaan uga naxnay.
+cheerful | farxaan ah | She is always cheerful. | Mar walba way faraxsan tahay.
+# The mind | Maskaxda
+% B1
+idea | fikrad | That is a good idea. | Taasi waa fikrad fiican.
+thought | fikir | The thought of it makes me laugh. | Fikirkiisa ayaa iga qosliya.
+memory | xusuus | She has a good memory. | Xusuus fiican ayay leedahay.
+mind | maskax | What is on your mind? | Maxaa maskaxdaada ku jira?
+sense | macno, dareen | It doesn't make sense. | Macno ma samaynayso.
+attention | feejignaan | Pay attention to the road. | Waddada feejignaan u yeelo.
+decision | go'aan | It was a difficult decision. | Waxay ahayd go'aan adag.
+truth | run | Tell me the truth. | Runta ii sheeg.
+secret | sir | Can you keep a secret? | Sir ma hayn kartaa?
+imagination | male-awaal | Children have a wonderful imagination. | Carruurtu male-awaal cajiib ah ayay leeyihiin.
+intelligence | caqli | The test measures intelligence. | Imtixaanku caqliga ayuu cabbiraa.
+wisdom | xigmad | Wisdom comes with age. | Xigmaddu da'da ayay la timaaddaa.
+belief | aaminaad | It is a common belief. | Waa aaminaad badan.
+meaning | macne | What is the meaning of this word? | Eraygan macnihiisu waa maxay?
+example | tusaale | Can you give me an example? | Tusaale ma i siin kartaa?
+detail | faahfaahin | Tell me every detail. | Faahfaahin kasta ii sheeg.
+fact | xaqiiqo | It is a fact, not an opinion. | Waa xaqiiqo, ma aha ra'yi.
+difference | farqi | What is the difference? | Farqigu waa maxay?
+situation | xaalad | It is a difficult situation. | Waa xaalad adag.
+condition | xaalad, shuruud | The car is in good condition. | Baabuurku xaalad fiican ayuu ku jiraa.
+result | natiijo | The result was a surprise. | Natiijadu lama filaan ayay ahayd.
+cause | sabab | Nobody knows the cause of the fire. | Cidina ma garanayso sababta dabka.
+effect | saameyn | The medicine had no effect. | Dawadu saameyn ma yeelan.
+difficulty | dhib | He walks with difficulty. | Dhib ayuu ku socdaa.
+challenge | loolan, caqabad | Learning a language is a challenge. | Barashada luqad waa loolan.
+# Important verbs | Falal muhiim ah
+% B1
+accept | aqbal | Please accept my apology. | Fadlan raalli gelintayda aqbal.
+refuse | diid | I can't refuse such an offer. | Dalab noocaas ah ma diidi karo.
+allow | oggolow | They don't allow dogs here. | Halkan eeyaha ma oggola.
+forbid | mamnuuc | The rules forbid smoking. | Xeerarku sigaarka way mamnuucaan.
+admire | la dhac | I admire your patience. | Dulqaadkaaga waan la dhacsanahay.
+hurt | dhaawac, xanuuji | I didn't want to hurt you. | Ma doonayn inaan ku dhibo.
+protect | ilaali | Trees protect the soil. | Geeduhu ciidda ayay ilaaliyaan.
+rescue | badbaadi | They tried to rescue the sailors. | Waxay isku dayeen inay badmaaxiinta badbaadiyaan.
+attack | weerar | The dog may attack strangers. | Eygu dadka aanu aqoon wuu weerari karaa.
+defend | difaac | He had to defend himself. | Waa inuu isdifaacaa noqotay.
+arrest | xir | The police came to arrest him. | Booliisku waxay u yimaadeen inay xiraan.
+escape | baxso | Nobody can escape from here. | Halkan cidina kama baxsan karto.
+succeed | guulayso | If you work hard, you will succeed. | Haddaad dadaasho, waad guulaysan doontaa.
+continue | sii wad | Let's continue after lunch. | Qadada kadib aan sii wadno.
+prepare | diyaari | I need an hour to prepare. | Saacad aan ku diyaargaroobo ayaan u baahanahay.
+organize | abaabul | Who will organize the party? | Yaa xafladda abaabuli doona?
+produce | soo saar | These farms produce a lot of fruit. | Beerahani miro badan ayay soo saaraan.
+provide | sii, bixi | We provide food and water. | Cunto iyo biyo ayaan bixinnaa.
+receive | hel | Did you receive my letter? | Warqaddaydii ma heshay?
+return | soo celi, soo noqo | Please return the book on time. | Fadlan buugga waqtigiisa ku soo celi.
+replace | beddel | We must replace the old pipe. | Tuubbada duugga ah waa inaan beddelnaa.
+remove | ka saar | Remove your shoes at the door. | Kabaha albaabka iska saar.
+reduce | yaree | We have to reduce our costs. | Waa inaan kharashka yareynaa.
+develop | horumari | The town wants to develop its port. | Magaaladu waxay rabtaa inay dekeddeeda horumariso.
+create | abuur | They hope to create new jobs. | Waxay rajaynayaan inay shaqooyin cusub abuuraan.
+design | naqshadee | She can design houses. | Guryo ayay naqshadayn kartaa.
+invent | hindis | People invent new machines every year. | Dadku sannad kasta mashiinno cusub ayay hindisaan.
+discover | ogow, hel | You will discover many new things. | Waxyaabo badan oo cusub ayaad ogaan doontaa.
+measure | cabbir | Measure the window first. | Daaqadda marka hore cabbir.
+count | tiri | Count the money again. | Lacagta mar kale tiri.
+calculate | xisaabi | Can you calculate the total? | Wadarta ma xisaabin kartaa?
+check | hubi | Check your answers. | Jawaabahaaga hubi.
+correct | sax | Please correct my mistakes. | Fadlan qaladaadkayga sax.
+recognize | garo | I didn't recognize you. | Kuma garan.
+realize | ogow, dareen | I didn't realize it was so late. | Ma dareemin inay sidaas u goor dambaysay.
+imagine | malee | Imagine a world without war. | Male dunida oo aan dagaal lahayn.
+remind | xusuusi | Remind me to call her. | I xusuusi inaan waco.
+recommend | ku tali | Can you recommend a good hotel? | Hoteel fiican ma igu talin kartaa?
+convince | ku qanci | You can't convince him. | Ma qancin kartid.
+depend | ku xirnow | It may depend on the weather. | Cimilada ayay ku xirnaan kartaa.
+belong | lahow, ka mid ahow | Does this pen belong to you? | Qalinkan adigu ma leedahay?
+contain | ka koobnow, ku jir | These bottles contain oil. | Dhalooyinkan saliid ayaa ku jirta.
+include | ku dar | Does the price include breakfast? | Qiimuhu quraacda ma ku jirtaa?
+exist | jir | Dinosaurs no longer exist. | Daynasoorradu hadda ma jiraan.
+happen | dhac | How did it happen? | Sidee ayay u dhacday?
+appear | soo muuqo | Stars appear at night. | Xiddiguhu habeenkii ayay soo muuqdaan.
+disappear | qarsoon, la waa | The pain will disappear soon. | Xanuunku dhowaan wuu tegi doonaa.
+seem | u muuqo | You seem tired. | Waxaad u muuqataa inaad daallan tahay.
+become | noqo | She wants to become a pilot. | Waxay rabtaa inay duuliye noqoto.
+# Verbs of house and field | Falalka guriga iyo beerta
+% B1
+pour | shub | Pour the tea into the cups. | Shaaha koobabka ku shub.
+stir | walaaq | Stir the rice slowly. | Bariiska si tartiib ah u walaaq.
+peel | diir | Peel the potatoes first. | Baradhada marka hore diir.
+chop | jarjar | Chop the onions small. | Basasha yar yar u jarjar.
+bake | dub (foorno) | We bake our own bread. | Rootigeenna annagaa dubanna.
+melt | dhalaali | Melt the butter in a pan. | Subagga daawaha ku dhalaali.
+freeze | barafoob | Water will freeze at zero degrees. | Biyuhu eber digrii ayay ku barafoobaan.
+burn | gub | Don't burn the rice. | Bariiska ha gubin.
+spill | daadi | Try not to spill the milk. | Isku day inaadan caanaha daadin.
+sweep | xaaq | I sweep the yard every morning. | Subax walba daaradda waan xaaqaa.
+iron | kaawiyadee | Can you iron my shirt? | Shaatigayga ma kaawiyadayn kartaa?
+sew | tol | My aunt can sew dresses. | Eeddaday dharka way toli kartaa.
+fold | laab | Fold the paper in half. | Warqadda kala bar u laab.
+hang | laalaadi | Hang your coat here. | Koodhkaaga halkan laalaadi.
+lock | quful | Did you lock the door? | Albaabka ma qufushay?
+knock | garaac | Knock before you come in. | Garaac intaadan soo gelin.
+press | riix | Press the green button. | Badhanka cagaaran riix.
+lift | kor u qaad | Can you lift this stone? | Dhagaxan kor ma u qaadi kartaa?
+bend | qallooci, foorarso | Bend your knees. | Jilbahaaga laab.
+stretch | kala bixi | Stretch before you run. | Ordista ka hor isku kala bixi.
+sneeze | hindhiso | Pepper makes me sneeze. | Basbaasku wuu iga hindhisiyaa.
+snore | khuuri | Do I snore at night? | Habeenkii ma khuuriyaa?
+stare | ku dhaygag | Don't stare at people. | Dadka ha ku dhaygagin.
+nod | madaxa lulo | Nod if you understand. | Haddaad fahantay madaxa lul.
+hug | hab sii | Give your grandmother a hug. | Ayeeyadaa hab sii.
+clap | sacabbee | Everybody started to clap. | Qof walba sacab ayuu bilaabay.
+bury | aas | Dogs bury their bones. | Eeyuhu lafahooda way aasaan.
+plant | beer | We plant trees every spring. | Gu' kasta geedo ayaan beernaa.
+dig | qod | They had to dig a deep well. | Waa inay ceel qoto dheer qodaan noqotay.
+feed | quudi | Feed the goats at sunset. | Riyaha qorrax dhaca quudi.
+hunt | ugaarso | Lions hunt at night. | Libaaxyadu habeenkii ayay ugaarsadaan.
+chase | eryo | Dogs like to chase cats. | Eeyuhu waxay jecel yihiin inay bisadaha eryoodaan.
+# Parts of a home | Qaybaha guriga
+% B1
+apartment | guri dabaq ah | They rent an apartment in town. | Guri dabaq ah ayay magaalada ka kireysteen.
+balcony | balakoon | We drink tea on the balcony. | Balakoonka ayaan shaah ku cabnaa.
+ceiling | saqafka hoose | There is a fan on the ceiling. | Saqafka marawaxad ayaa ku taal.
+tap | tuubbo, qasabad | Turn off the tap. | Qasabadda xir.
+pipe | dhuun, beeb | The pipe under the sink is broken. | Dhuunta saxanka hoostiisa way jaban tahay.
+drain | biyo-mareen | Hair is blocking the drain. | Timo ayaa biyo-mareenka xiray.
+socket | meesha korontada | Is there a socket near the bed? | Sariirta agteeda meel koronto ma ku taal?
+wire | silig | Don't touch that wire. | Siliggaas ha taaban.
+bulb | nal, guluub | The bulb in the hall is gone. | Guluubka hoolku wuu gubtay.
+candle | shamac | We lit a candle. | Shamac ayaan shidnay.
+rubbish | qashin | Take out the rubbish, please. | Fadlan qashinka dibadda u saar.
+broom | xaaqin | The broom is behind the door. | Xaaqintu albaabka gadaashiisa ayay ku jirtaa.
+mat | derin, salli | Wipe your feet on the mat. | Cagaha derinta ku masax.
+wardrobe | armaajada dharka | Her wardrobe is full. | Armaajadeeda dharku way buuxdaa.
+drawer | khaanad | The scissors are in the drawer. | Maqasku khaanadda ayuu ku jiraa.
+sheet | go' sariireed | Change the sheet every week. | Go'a toddobaad kasta beddel.
+stove | burjiko, shoolad | The stove is still hot. | Burjikadu weli way kulushahay.
+kettle | kildhi | Put the kettle on. | Kildhiga dabka saar.
+fence | xayndaab | The goats broke the fence. | Riyihii xayndaabka ayay jebiyeen.
+yard | daarad | The children play in the yard. | Carruurtu daaradda ayay ku ciyaaraan.
+# Subjects and studies | Maaddooyin iyo waxbarasho
+% B1
+pupil | arday | Every pupil has a book. | Arday kastaa buug ayuu leeyahay.
+grade | fasal, dhibco | She got a good grade. | Dhibco fiican ayay heshay.
+subject | maaddo | What is your favorite subject? | Maaddada aad ugu jeceshahay waa maxay?
+degree | shahaado jaamacadeed | He has a degree in law. | Shahaado sharci ah ayuu haystaa.
+certificate | shahaado | You get a certificate at the end. | Dhammaadka shahaado ayaad helaysaa.
+timetable | jadwal | The new timetable is on the wall. | Jadwalka cusub derbiga ayuu ku yaal.
+term | muddo waxbarasho | The term ends in June. | Muddadu Juun ayay dhammaataa.
+laboratory | shaybaar | We did the test in the laboratory. | Tijaabada shaybaarka ayaan ku samaynay.
+diagram | jaantus | The diagram shows the heart. | Jaantusku wadnaha ayuu muujinayaa.
+paragraph | baaragaraaf | Read the first paragraph. | Baaragaraafka koowaad akhri.
+sentence | jumlad | Write one sentence. | Hal jumlad qor.
+grammar | naxwe | English grammar is not so hard. | Naxwaha Ingiriisigu sidaas uma adka.
+vocabulary | erayo | Reading improves your vocabulary. | Akhrisku erayadaada wuu kordhiyaa.
+accent | lahjad | He has a strong accent. | Lahjad xooggan ayuu leeyahay.
+pronunciation | ku dhawaaqid | Your pronunciation is good. | Ku dhawaaqiddaadu way fiican tahay.
+essay | maqaal, curis | I wrote an essay about water. | Curis biyaha ku saabsan ayaan qoray.
+topic | mowduuc | Choose a topic you like. | Mowduuc aad jeceshahay dooro.
+title | cinwaan (buug) | What is the title of the book? | Cinwaanka buuggu waa maxay?
+chapter | cutub | Read chapter three for Monday. | Isniinta cutubka saddexaad u akhri.
+author | qoraaga buugga | Who is the author? | Waa kuma qoraagu?
+poem | gabay | She knows the poem by heart. | Gabayga korka ayay ka taqaan.
+poet | gabyaa | Hadrawi was a great poet. | Hadraawi gabyaa weyn ayuu ahaa.
+science | saynis | Science explains how things work. | Saynisku wuxuu sharxaa sida wax u shaqeeyaan.
+history | taariikh | I love reading about history. | Taariikhda inaan akhriyo waan jeclahay.
+geography | juqraafi | In geography we learn about rivers. | Juqraafiga webiyada ayaan ku barannaa.
+mathematics | xisaab | Mathematics is my best subject. | Xisaabtu waa maaddada aan ugu fiicanahay.
+chemistry | kimistari | Chemistry is taught in the afternoon. | Kimistariga galabtii ayaa la dhigaa.
+physics | fiisigis | He teaches physics. | Fiisigis ayuu dhigaa.
+biology | bayooloji | In biology we studied plants. | Bayoolojiga dhirta ayaan ku barannay.
+# The earth and its materials | Dhulka iyo walxihiisa
+% B1
+earth | dhulka | The earth goes round the sun. | Dhulku qorraxda ayuu ku wareegaa.
+planet | meere | Mars is a red planet. | Maars waa meere cas.
+space | hawada sare | They sent a dog into space. | Ey ayay hawada sare u direen.
+ocean | badweyn | The ocean is very deep. | Badweyntu aad ayay u qoto dheer tahay.
+coast | xeeb | Somalia has a long coast. | Soomaaliya xeeb dheer ayay leedahay.
+waterfall | biyo dhac | We walked to the waterfall. | Biyo dhaca ayaan u lugaynay.
+stream | tog yar | The stream is dry now. | Toggu hadda waa engegan yahay.
+volcano | foolkaano | The volcano is quiet. | Foolkaanuhu wuu aamusan yahay.
+earthquake | dhulgariir | The earthquake destroyed the town. | Dhulgariirku magaalada ayuu burburiyay.
+wildlife | duurjoog | The park protects wildlife. | Beertu duurjoogta ayay ilaalisaa.
+insect | cayayaan | An insect has six legs. | Cayayaanku lix lugood ayuu leeyahay.
+root | xidid | The root goes deep into the soil. | Xididku ciidda hoos ayuu u galaa.
+branch | laan | A bird sat on the branch. | Shimbir ayaa laanta ku fadhiisatay.
+leaf | caleen | A leaf fell on my book. | Caleen ayaa buuggayga ku dhacday.
+grass | caws | The sheep eat the grass. | Iduhu cawska ayay cunaan.
+bush | duur, geed yar | Something moved behind the bush. | Wax ayaa geedka yar gadaashiisa ka dhaqaaqay.
+thorn | qodax | I have a thorn in my foot. | Cagta qodax ayaa iga muddan.
+mud | dhoobo | The car is stuck in the mud. | Baabuurku dhoobada ayuu ku xayiran yahay.
+smoke | qiiq | We saw smoke over the village. | Qiiq ayaan tuulada dusheeda ku aragnay.
+ash | dambas | Only ash was left. | Dambas keliya ayaa haray.
+metal | bir | The door is made of metal. | Albaabku bir ayuu ka samaysan yahay.
+plastic | caag | Plastic is bad for the sea. | Caaggu badda wuu u daran yahay.
+glass | dhalo, muraayad | The table is made of glass. | Miisku dhalo ayuu ka samaysan yahay.
+wood | qori, alwaax | The fire needs more wood. | Dabku qoryo kale ayuu u baahan yahay.
+rubber | caag, rabadh | The shoes are made of rubber. | Kabuhu rabadh ayay ka samaysan yihiin.
+waste | qashin, khasaare | It is a waste of time. | Waa waqti lumin.
+recycle | dib u warshadee | We recycle glass and paper. | Dhalada iyo warqadda dib ayaan u warshadaynaa.
+# Words that connect | Erayada wax isku xira
+% B1
+although | inkastoo | Although it was late, we walked. | Inkastoo ay goor dambe ahayd, waan lugaynay.
+however | si kastaba | It is small; however, it is comfortable. | Waa yar yahay; si kastaba, waa raaxo leeyahay.
+therefore | sidaas darteed | It rained, and therefore we stayed at home. | Roob ayaa da'ay, sidaas darteed guriga ayaan joognay.
+instead | beddelkeeda | There was no tea, so I drank water instead. | Shaah ma jirin, markaa biyo ayaan beddelkiisa cabbay.
+unless | haddaan … ahayn | Don't call unless it is important. | Ha soo wicin haddaanay muhiim ahayn.
+until | ilaa | Wait until the rain stops. | Sug ilaa roobku ka joogsado.
+while | inta | I read while I wait. | Inta aan sugayo waan akhriyaa.
+since | tan iyo | I have lived here since 2015. | Tan iyo 2015 halkan ayaan ku noolahay.
+during | inta lagu jiro | Don't talk during the film. | Filimka dhexdiisa ha hadlin.
+against | ka soo horjeeda | Are you for it or against it? | Ma taageersan tahay mise waad ka soo horjeeddaa?
+among | dhexdooda | He grew up among farmers. | Beeralay dhexdooda ayuu ku koray.
+through | dhex mar | We drove through the forest. | Kaynta ayaan dhex marnay.
+across | dhinac ilaa dhinac | She swam across the river. | Webiga ayay dabaal kaga gudubtay.
+towards | xaggiisa | The dog ran towards us. | Eygii xaggeenna ayuu u soo orday.
+except | marka laga reebo | Everybody came except Ali. | Qof walba wuu yimid Cali mooyee.
+already | horeba | I have already eaten. | Horeba waan u cunay.
+yet | weli (diidmo) | He isn't here yet. | Weli ma joogo.
+still | weli | Are you still working? | Weli ma shaqaynaysaa?
+even | xitaa | Even my grandmother uses a phone. | Xitaa ayeeyaday taleefan way isticmaashaa.
+especially | gaar ahaan | I love fruit, especially mangoes. | Miraha waan jeclahay, gaar ahaan cambaha.
+probably | u badan tahay | It will probably rain. | Waxay u badan tahay inuu roob da'o.
+suddenly | mar qura | Suddenly the lights went out. | Mar qura ayay nalalku dameen.
+recently | dhowaan | Have you seen her recently? | Dhowaan ma aragtay?
+finally | ugu dambayn | We finally found the house. | Ugu dambayn guriga waan helnay.
+immediately | isla markiiba | Come here immediately. | Isla markiiba halkan kaalay.
+perhaps | malaha | Perhaps he forgot. | Malaha wuu illoobay.
+# Useful describing words | Tilmaamo waxtar leh
+% B1
+available | la heli karo | Is the doctor available today? | Dhakhtarka maanta ma la heli karaa?
+convenient | ku habboon | Is Tuesday convenient for you? | Talaadadu ma kuu habboon tahay?
+suitable | ku munaasab ah | This film is not suitable for children. | Filimkani carruurta kuma munaasab aha.
+useful | waxtar leh | It is a useful tool. | Waa qalab waxtar leh.
+useless | aan waxtar lahayn | Without a battery it is useless. | Batari la'aan waxtar ma leh.
+valuable | qaali, qiimo leh | The ring is very valuable. | Faraantigu qiimo weyn ayuu leeyahay.
+similar | isu eg | Our houses are similar. | Guryahayagu way isu eg yihiin.
+typical | caadi u ah | It was a typical day. | Waxay ahayd maalin caadi ah.
+usual | sidii caadiga ahayd | He sat in his usual place. | Meeshiisii caadiga ahayd ayuu fadhiistay.
+unusual | aan caadi ahayn | She has an unusual name. | Magac aan caadi ahayn ayay leedahay.
+normal | caadi | It is normal to feel tired. | Waa caadi inaad daal dareento.
+ordinary | caadi ah | They are ordinary people. | Waa dad caadi ah.
+current | hadda jira | What is your current address? | Cinwaankaaga hadda waa maxay?
+previous | hore | My previous job was harder. | Shaqadaydii hore way ka adkayd.
+recent | dhowaan ah | This is a recent photo. | Kani waa sawir dhowaan la qaaday.
+official | rasmi ah | It is an official letter. | Waa warqad rasmi ah.
+legal | sharci ah | Is it legal to fish here? | Halkan in laga kalluumaysto ma sharci baa?
+illegal | sharci darro ah | It is illegal to drive without a license. | Laysan la'aan inaad wadid waa sharci darro.
+social | bulsho | Ants are social animals. | Qudhaanjadu waa xayawaan bulsho ah.
+national | qaran | Today is a national holiday. | Maanta waa fasax qaran.
+international | caalami ah | It is an international airport. | Waa garoon caalami ah.
+political | siyaasadeed | He never talks about political matters. | Arrimaha siyaasadda weligiis kama hadlo.
+religious | diini ah | She comes from a religious family. | Qoys diini ah ayay ka soo jeeddaa.
+traditional | dhaqameed | They wore traditional clothes. | Dhar dhaqameed ayay xirteen.
+urgent | degdeg ah | I have an urgent message. | Fariin degdeg ah ayaan hayaa.
+sudden | lama filaan ah | There was a sudden noise. | Sanqar lama filaan ah ayaa dhacday.
+silent | aamusan | The whole room was silent. | Qolka oo dhan wuu aamusnaa.
+gentle | debacsan | She has a gentle voice. | Cod debacsan ayay leedahay.
+rough | qallafsan | The sea is rough today. | Baddu maanta way kacsan tahay.
+smooth | siman oo jilicsan | The stone is smooth. | Dhagaxu waa siman yahay.
+tight | ku dhagan | These shoes are too tight. | Kabahani aad ayay u dhagan yihiin.
+loose | dabacsan | The button is loose. | Galluusku waa dabacsan yahay.
+fair | caddaalad ah | That is not fair! | Taasi caddaalad ma aha!
+# The economy | Dhaqaalaha
+% B2
+economy | dhaqaale | The economy depends on livestock. | Dhaqaaluhu xoolaha ayuu ku tiirsan yahay.
+inflation | sicir barar | Inflation makes everything more expensive. | Sicir bararku wax walba wuu qaaliyeeyaa.
+currency | lacagta dal | The dollar is a strong currency. | Doollarku waa lacag xooggan.
+export | dhoofi | They export goats to Arabia. | Riyo ayay Carabta u dhoofiyaan.
+import | soo dejin | We import most of our rice. | Bariiskeenna badankiis waan soo dejinnaa.
+loan | amaah | The bank refused him a loan. | Bangigu amaah wuu u diiday.
+shareholder | saami-le | Every shareholder received a letter. | Saami-le kastaa warqad ayuu helay.
+bankrupt | kacay (ganacsi) | The company went bankrupt. | Shirkaddu way kacday.
+wealth | hanti | Health is better than wealth. | Caafimaadku hantida ayuu ka fiican yahay.
+unemployment | shaqo la'aan | Unemployment is high among the young. | Shaqo la'aantu dhallinyarada way ku badan tahay.
+consumer | macmiil, isticmaale | The law protects the consumer. | Sharcigu macmiilka ayuu ilaaliyaa.
+wholesale | jumlo | We buy wholesale and sell in small amounts. | Jumlo ayaan ku iibsannaa, tafaariiqna waan ku iibinnaa.
+monopoly | kali-talis suuqa | One company has a monopoly on electricity. | Hal shirkad ayaa korontada kali u haysata.
+subsidy | kabid dowladeed | The subsidy keeps bread cheap. | Kabiddu rootiga ayay jabinaysaa.
+investor | maalgeliye | A foreign investor bought the land. | Maalgeliye shisheeye ayaa dhulka iibsaday.
+savings | kayd lacageed | She spent all her savings on the house. | Kaydkeedii oo dhan guriga ayay ku bixisay.
+expense | kharash | Travel is our biggest expense. | Safarku waa kharashkeenna ugu weyn.
+# Saving the planet | Badbaadinta dhulka
+% B2
+global warming | kulaylka caalamka | Global warming affects every country. | Kulaylka caalamku dal kasta ayuu saameeyaa.
+carbon | kaarboon | Trees store carbon. | Geeduhu kaarboon ayay kaydiyaan.
+emission | qiiq soo bax | Each emission is measured. | Qiiq kasta oo soo baxa waa la cabbiraa.
+renewable | dib u cusboonaada | Wind is a renewable source of energy. | Dabayshu waa tamar cusboonaata.
+solar | qorraxda ku shaqeeya | We put solar panels on the roof. | Saqafka waxaan saarnay qalabka tamarta qorraxda.
+conservation | ilaalin deegaan | Water conservation starts at home. | Ilaalinta biyuhu guriga ayay ka bilaabmataa.
+deforestation | dhir jarid | Deforestation leads to drought. | Dhir jariddu abaar ayay keentaa.
+erosion | nabaad guur | Grass stops the erosion of the soil. | Cawsku nabaad guurka ciidda wuu joojiyaa.
+endangered | dabar go' u dhow | The cheetah is an endangered animal. | Harimacadku waa xayawaan dabar go' u dhow.
+fertilizer | bacrimiye | Too much fertilizer damages the river. | Bacrimiyaha badani webiga ayuu dhaawacaa.
+irrigation | waraabin | Irrigation turned the desert green. | Waraabintu saxaraha ayay cagaarisay.
+famine | macluul | The famine lasted two years. | Macluushu laba sano ayay socotay.
+toxic | sun ah | The smoke is toxic. | Qiiqu waa sun.
+ecosystem | hab-nololeedka deegaanka | The lake has its own ecosystem. | Haradu hab-nololeedkeeda gaarka ah ayay leedahay.
+# Crime and justice | Dambi iyo caddaalad
+% B2
+suspect | tuhunsane | The suspect was released. | Tuhunsanihii waa la sii daayay.
+trial | dacwad maxkamadeed | The trial begins on Monday. | Dacwaddu Isniinta ayay bilaabmaysaa.
+judge | garsoore | The judge asked one question. | Garsooruhu hal su'aal ayuu weydiiyay.
+innocent | aan dambi lahayn | He said that he was innocent. | Wuxuu sheegay inuusan dambi lahayn.
+offence | dambi | Driving without lights is an offence. | Nal la'aan wadiddu waa dambi.
+fine | ganaax | She had to pay a fine. | Waa inay ganaax bixisaa noqotay.
+smuggling | kontarabaan | The ship was used for smuggling. | Markabka kontarabaan ayaa loo isticmaali jiray.
+fraud | khiyaano lacageed | The manager was accused of fraud. | Maamulaha khiyaano ayaa lagu eedeeyay.
+hostage | la-haystay | The last hostage came home. | La-haystihii ugu dambeeyay guriga ayuu yimid.
+weapon | hub | The police found the weapon. | Booliisku hubka ayay heleen.
+violence | rabshad | Violence solves nothing. | Rabshaddu waxba ma xalliso.
+murder | dil | It is a book about a murder. | Waa buug dil ku saabsan.
+investigate | baadh | The police will investigate the case. | Booliisku kiiska way baadhi doonaan.
+confess | qiro | In the end he decided to confess. | Ugu dambayn wuxuu go'aansaday inuu qirto.
+commit | gal (dambi), ballan qaad | Why do people commit crimes? | Maxay dadku dambiyada u galaan?
+punish | ciqaab | Don't punish him for a small mistake. | Qalad yar ha ku ciqaabin.
+appeal | rafcaan | His lawyer will appeal. | Qareenkiisu rafcaan ayuu qaadan doonaa.
+# Strong verbs, A to C | Falal xooggan, A ilaa C
+% B2
+adapt | la qabso | Camels adapt well to the desert. | Geelu saxaraha si fiican ayuu ula qabsadaa.
+adjust | hagaaji | Adjust the mirror before you drive. | Muraayadda hagaaji intaadan wadin.
+adopt | korso, qaado | They want to adopt a child. | Waxay rabaan inay ilmo korsadaan.
+analyse | falanqee | We need to analyse the results. | Natiijooyinka waa inaan falanqaynaa.
+announce | ku dhawaaq | They will announce the winner tonight. | Caawa ayay guulaystaha ku dhawaaqi doonaan.
+approve | ansixi | Did the bank approve the loan? | Bangigu amaahda ma ansixiyay?
+arise | soo bax | Problems arise when nobody listens. | Dhibaatooyin ayaa soo baxa marka aan cidna dhegeysan.
+assure | u xaqiiji | I assure you that it is safe. | Waxaan kuu xaqiijinayaa inay ammaan tahay.
+attach | ku lifaaq | Please attach your photo. | Fadlan sawirkaaga ku lifaaq.
+blame | eedee | Don't blame me for the weather. | Cimilada ha igu eedayn.
+boost | kor u qaad | A good breakfast will boost your energy. | Quraac fiicani tamartaada kor ayuu u qaadayaa.
+clarify | caddee | Could you clarify this point? | Qodobkan ma caddayn kartaa?
+collapse | dun | The old wall may collapse. | Derbiga hore wuu dumi karaa.
+combine | isku dar | Combine the flour and the sugar. | Burka iyo sonkorta isku dar.
+compensate | magdhow sii | The airline will compensate us. | Shirkadda duulimaadku magdhow ayay na siin doontaa.
+compete | la tartan | Small shops cannot compete with them. | Dukaamada yaryar lama tartami karaan.
+concentrate | feejignow | I can't concentrate with this noise. | Buuqan kuma feejignaan karo.
+conduct | samee, hoggaami | They conduct a survey every year. | Sannad kasta xog ururin ayay sameeyaan.
+confirm | xaqiiji | Please confirm the date. | Fadlan taariikhda xaqiiji.
+consist | ka koobnow | Most meals consist of rice and meat. | Cuntada badankeedu bariis iyo hilib ayay ka kooban tahay.
+consult | la tasho | You should consult a lawyer. | Waa inaad qareen la tashataa.
+consume | isticmaal, cun | Old fridges consume a lot of power. | Qaboojiyayaasha duugga ahi koronto badan ayay isticmaalaan.
+contribute | ku biiri | Everybody can contribute something. | Qof walba wax ayuu ku biirin karaa.
+cooperate | iskaashi | The two schools cooperate closely. | Labada dugsi si dhow ayay u iskaashadaan.
+cope | la qabsasho dhib | I don't know how they cope. | Ma garanayo sida ay ula qabsadaan.
+# Strong verbs, D to I | Falal xooggan, D ilaa I
+% B2
+declare | ku dhawaaq | Do you have anything to declare? | Wax aad sheegato ma haysaa?
+defeat | ka adkow | We can defeat this disease. | Cudurkan waan ka adkaan karnaa.
+define | qeex | How do you define success? | Guusha sidee u qeexdaa?
+demonstrate | tus, muuji | Let me demonstrate how it works. | Aan ku tuso sida ay u shaqayso.
+detect | ogow, hel | Dogs can detect drugs. | Eeyuhu daroogada way ogaan karaan.
+determine | go'aami | Tests will determine the cause. | Baaritaannadu sababta ayay go'aamin doonaan.
+differ | ka duwanow | Customs differ from place to place. | Caadooyinku meelba meel way ka duwan yihiin.
+distribute | qaybi | They distribute food on Fridays. | Jimcayaasha cunto ayay qaybiyaan.
+disturb | dhib, qas | Please do not disturb the patients. | Fadlan bukaannada ha dhibin.
+dominate | ka taliya | Two teams dominate the league. | Laba kooxood ayaa horyaalka ka taliya.
+eliminate | ka takhalus | We cannot eliminate every risk. | Khatar kasta kama takhalusi karno.
+emerge | soo if bax | The truth will emerge in the end. | Ugu dambayn runtu way soo bixi doontaa.
+enable | u suurageli | A loan would enable us to expand. | Amaahdu waxay noo suuragelin lahayd inaan ballaaranno.
+ensure | hubi | Please ensure that the door is locked. | Fadlan hubi in albaabku qufulan yahay.
+establish | aasaas | They plan to establish a clinic. | Waxay qorsheeyeen inay rug caafimaad aasaasaan.
+evaluate | qiimee | We evaluate every pupil twice a year. | Arday kasta sannadkii laba jeer ayaan qiimaynaa.
+exceed | dhaaf | Do not exceed the speed limit. | Xawaaraha xaddidan ha dhaafin.
+expose | soo bandhig | Don't expose the film to light. | Filimka iftiinka ha u bandhigin.
+extend | kordhi | Can you extend my visa? | Fiisahayga ma kordhin kartaa?
+fulfil | oofi | He did not fulfil his promise. | Ballantiisii ma oofin.
+generate | dhali | Solar panels generate electricity. | Qalabka qorraxdu koronto ayuu dhaliyaa.
+guarantee | dammaanad | I can't guarantee that it will work. | Dammaanad kama qaadi karo inay shaqayn doonto.
+identify | aqoonso | Can you identify the man? | Ninka ma aqoonsan kartaa?
+illustrate | tusaale ku sharax | Let me illustrate the problem. | Aan dhibaatada tusaale ku sharxo.
+impose | ku soo rog | They want to impose a new tax. | Waxay rabaan inay canshuur cusub soo rogaan.
+indicate | tilmaan | The figures indicate a small rise. | Tirooyinku koror yar ayay tilmaamayaan.
+inherit | dhaxal | She will inherit the farm. | Beerta way dhaxli doontaa.
+inspire | dhiirri geli | Good teachers inspire their pupils. | Macallimiinta fiican ardaydooda way dhiirri geliyaan.
+intend | ugu talo gal | I intend to finish today. | Waxaan ugu talo galay inaan maanta dhammeeyo.
+interpret | fasir | How do you interpret his silence? | Aamusnaantiisa sidee u fasirtaa?
+interrupt | kala goy hadal | Please don't interrupt me. | Fadlan hadalka ha iga kala goyn.
+involve | ku lug yeelo | The job will involve a lot of travel. | Shaqadu safar badan ayay ku lug yeelan doontaa.
+# Strong verbs, L to R | Falal xooggan, L ilaa R
+% B2
+launch | bilow, daah fur | They will launch the product in May. | Badeecada Maajo ayay daah furi doonaan.
+monitor | la soco | Nurses monitor the patient day and night. | Kalkaaliyayaashu bukaanka habeen iyo maalin ayay la socdaan.
+motivate | dhiirri geli | Money does not motivate everyone. | Lacagtu qof walba ma dhiirri geliso.
+neglect | dayac | Don't neglect your health. | Caafimaadkaaga ha dayicin.
+object | ka biyo diid | Would you object if I smoked? | Ma ka biyo diidi lahayd haddaan sigaar cabbo?
+observe | u fiirso | We observe the birds from here. | Shimbiraha halkan ayaan ka daawannaa.
+obtain | hel | You must obtain a permit first. | Marka hore waa inaad oggolaansho heshaa.
+occupy | qabso, deggan | Two families occupy the house. | Laba qoys ayaa guriga deggan.
+oppose | ka soo horjeedso | Many people oppose the plan. | Dad badan ayaa qorshaha ka soo horjeeda.
+overcome | ka gudub | She managed to overcome her fear. | Cabsideeda way ka gudubtay.
+participate | ka qaybgal | All pupils participate in sport. | Ardayda oo dhan ciyaaraha way ka qaybgalaan.
+possess | lahow | They possess a lot of land. | Dhul badan ayay leeyihiin.
+predict | saadaali | Nobody can predict the future. | Cidina mustaqbalka ma saadaalin karto.
+preserve | ilaali, kaydi | Salt helps to preserve meat. | Milixdu waxay caawisaa kaydinta hilibka.
+promote | dallacsii | They want to promote her next year. | Sannadka dambe ayay rabaan inay dallacsiiyaan.
+propose | soo jeedi | I propose that we stop here. | Waxaan soo jeedinayaa inaan halkan joojinno.
+pursue | daba gal | He left to pursue his studies. | Wuxuu u tegay inuu waxbarashadiisa sii wato.
+react | ka falceli | How did your father react? | Aabbahaa sidee ayuu uga falceliyay?
+reflect | ka tarjum, ka fikir | These songs reflect our history. | Heesahani taariikhdeenna ayay ka tarjumayaan.
+reject | diid | The editor may reject your article. | Tifaftiruhu maqaalkaaga wuu diidi karaa.
+release | sii daa | They promised to release the prisoners. | Waxay ballan qaadeen inay maxaabiista sii daayaan.
+represent | matal | Who will represent our village? | Yaa tuuladeenna matali doona?
+require | u baahnow | These plants require little water. | Dhirtani biyo yar ayay u baahan tahay.
+restore | dib u soo celi | They hope to restore the old mosque. | Waxay rajaynayaan inay masjidkii hore dib u soo celiyaan.
+restrict | xaddid | The new rules restrict parking. | Xeerarka cusub baabuur dhigashada ayay xaddidaan.
+reverse | dib u celi | It is too late to reverse the decision. | Go'aanka in dib loo celiyo waa goor dambe.
+# Strong verbs, S to W | Falal xooggan, S ilaa W
+% B2
+select | dooro | Select three of these books. | Buugaagtan saddex ka dooro.
+settle | degid, xallin | They want to settle near the coast. | Waxay rabaan inay xeebta u dhow degaan.
+strengthen | xooji | Exercise will strengthen your back. | Jimicsigu dhabarkaaga wuu xoojin doonaa.
+struggle | la halgan | Many families struggle to pay the rent. | Qoysas badan ayaa kirada la halgama.
+submit | gudbi | Submit your form by Monday. | Foomkaaga Isniinta ka hor gudbi.
+suffer | la xanuunso | They suffer from a lack of water. | Biyo la'aan ayay la dhibaatoodaan.
+suspend | hakin | The school may suspend him. | Dugsigu wuu hakin karaa.
+threaten | u hanjab | Please do not threaten me. | Fadlan ha ii hanjabin.
+transform | gebi ahaan beddel | A road can transform a village. | Waddo tuulo gebi ahaan way beddeli kartaa.
+undergo | mar (qalliin) | She has to undergo an operation. | Waa inay qalliin martaa.
+vary | kala duwanow | Prices vary with the season. | Qiimayaashu xilliga ayay la kala duwan yihiin.
+withdraw | ka noqo, kala bax | I'd like to withdraw some money. | Waxaan rabaa inaan lacag kala baxo.
+# Precise describing words, A to E | Tilmaamo sax ah, A ilaa E
+% B2
+accurate | sax ah | The map is not accurate. | Khariidaddu sax ma aha.
+adequate | ku filan | The food was simple but adequate. | Cuntadu way fududayd laakiin way ku fillayd.
+aggressive | dagaal badan | The dog became aggressive. | Eygu dagaal badan ayuu noqday.
+annual | sannadle ah | The annual meeting is in March. | Shirka sannadlaha ahi waa Maarso.
+appropriate | ku habboon | Wear something appropriate. | Wax ku habboon xiro.
+artificial | macmal ah | It contains no artificial colors. | Midabyo macmal ah kuma jiraan.
+aware | ka warqaba | Are you aware of the risk? | Khatarta ma ka warqabtaa?
+capable | karti leh | She is capable of anything. | Wax walba way awooddaa.
+complex | adag, isku dhafan | It is a complex problem. | Waa dhibaato isku dhafan.
+consistent | isku mid ah | Be consistent with your children. | Carruurtaada si isku mid ah ula dhaqan.
+crucial | aad muhiim u ah | The first year is crucial. | Sannadka koowaad aad ayuu muhiim u yahay.
+decent | wanaagsan oo ku filan | Everyone deserves a decent home. | Qof walba guri wanaagsan ayuu mudan yahay.
+desperate | quus ah | They were desperate for water. | Biyo ayay quus ka ahaayeen.
+domestic | gudaha ah | It is a domestic flight. | Waa duulimaad gudaha ah.
+dramatic | la yaab leh, weyn | There was a dramatic change. | Isbeddel weyn ayaa dhacay.
+effective | waxtar leh | The medicine is cheap and effective. | Dawadu waa jaban tahay, waxtarna way leedahay.
+elderly | waayeel ah | She looks after her elderly parents. | Waalidkeeda waayeelka ah ayay daryeeshaa.
+enormous | aad u weyn | They live in an enormous house. | Guri aad u weyn ayay ku nool yihiin.
+essential | lagama maarmaan ah | Water is essential for life. | Biyuhu nolosha waa u lagama maarmaan.
+exact | sax ah | What is the exact time? | Waqtiga saxda ahi waa immisa?
+extreme | aad u daran | Plants cannot live in extreme heat. | Dhirtu kulayl aad u daran kuma noolaan karto.
+# Precise describing words, F to P | Tilmaamo sax ah, F ilaa P
+% B2
+fierce | qadhaadh, daran | There was a fierce storm. | Duufaan daran ayaa dhacday.
+flexible | dabacsan, la beddeli karo | My working hours are flexible. | Saacadaha shaqadaydu way dabacsan yihiin.
+frequent | soo noqnoqda | He is a frequent visitor. | Waa booqde soo noqnoqda.
+genuine | dhab ah | Is the leather genuine? | Maqaarku ma dhab baa?
+harsh | qallafsan | The winter was harsh. | Jiilaalku wuu adkaa.
+hostile | cadowtinimo leh | The crowd was hostile. | Dadku cadowtinimo ayay muujiyeen.
+ideal | ku habboon, heer sare | It is an ideal place for a picnic. | Waa meel nasasho ugu habboon.
+identical | isku mid sax ah | The twins are identical. | Mataanuhu waa isku mid.
+initial | bilowga ah | My initial reaction was anger. | Falcelintaydii hore waxay ahayd caro.
+intense | aad u xooggan | The heat was intense. | Kulaylku aad ayuu u xooggnaa.
+logical | macquul ah | That is the logical answer. | Taasi waa jawaabta macquulka ah.
+mature | bisil, qaan gaar ah | He is mature for his age. | Da'diisa marka loo eego waa bisil yahay.
+minor | yar | It was only a minor accident. | Waxay ahayd shil yar oo keliya.
+mutual | labada dhinac ah | Our respect is mutual. | Ixtiraamkeennu waa labada dhinac.
+obvious | cad | The answer is obvious. | Jawaabtu way cad dahay.
+odd | yaab leh | There is something odd about him. | Wax yaab leh ayaa ku jira isaga.
+optimistic | rajo wanaagsan leh | I am optimistic about the future. | Mustaqbalka rajo wanaagsan ayaan ka qabaa.
+pessimistic | rajo xun | Don't be so pessimistic. | Sidaas ha u rajo xumaan.
+permanent | joogto ah | She found a permanent job. | Shaqo joogto ah ayay heshay.
+temporary | ku meel gaar ah | It is only a temporary solution. | Waa xal ku meel gaar ah oo keliya.
+practical | waxqabad leh | We need a practical plan. | Qorshe waxqabad leh ayaan u baahannahay.
+precise | sax ah oo faahfaahsan | Please be more precise. | Fadlan si ka sii faahfaahsan u sheeg.
+profitable | faa'iido leh | The business is finally profitable. | Ganacsigu ugu dambayn faa'iido ayuu leeyahay.
+# Precise describing words, R to V | Tilmaamo sax ah, R ilaa V
+% B2
+rapid | degdeg ah | The city has seen rapid growth. | Magaaladu koboc degdeg ah ayay aragtay.
+rare | naadir ah | It is a rare bird. | Waa shimbir naadir ah.
+relevant | la xiriira | That is not relevant to the question. | Taasi su'aasha lama xiriirto.
+remarkable | la yaab leh | She is a remarkable woman. | Waa haweeney la yaab leh.
+remote | fog | They teach in a remote village. | Tuulo fog ayay wax ka dhigaan.
+rural | miyi ah | Life is slower in rural areas. | Noloshu miyiga way ka gaabis badan tahay.
+urban | magaalo ah | Urban life is expensive. | Nolosha magaaladu waa qaali.
+severe | daran | He has a severe headache. | Madax xanuun daran ayuu qabaa.
+sincere | daacad ah | Please accept my sincere thanks. | Fadlan mahadnaqayga daacadda ah aqbal.
+stable | deggan | Is the ladder stable? | Jaranjaradu ma deggan tahay?
+strict | adag (xeer) | Our teacher is strict but fair. | Macallinkayagu wuu adag yahay, laakiin waa caddaalad badan yahay.
+subtle | aan si fudud loo arag | There is a subtle difference. | Farqi aan si fudud loo arag ayaa jira.
+sufficient | ku filan | We have sufficient time. | Waqti nagu filan ayaan haysannaa.
+superior | ka sarreeya | This cloth is of superior quality. | Maradani tayo sare ayay leedahay.
+tense | kacsan | Everyone was tense before the match. | Ciyaarta ka hor qof walba wuu kacsanaa.
+thorough | dhammaystiran | They made a thorough search. | Baadhis dhammaystiran ayay sameeyeen.
+tough | adag | It was a tough year for farmers. | Beeralayda sannad adag ayay u ahayd.
+valid | shaqaynaya, ansax ah | Is your passport still valid? | Baasaboorkaagu weli ma shaqaynayaa?
+vast | baaxad weyn | The desert is vast. | Saxaruhu waa baaxad weyn yahay.
+visible | la arki karo | The mountain is visible from here. | Buurta halkan waa laga arki karaa.
+vital | nolosha muhiim u ah | Sleep is vital for children. | Hurdadu carruurta aad ayay muhiim ugu tahay.
+voluntary | iskaa wax u qabso | She does voluntary work. | Shaqo iskaa wax u qabso ah ayay qabataa.
+# Somebody, nobody | Qof, cidna
+% A2
+somebody | qof | Somebody is at the door. | Qof ayaa albaabka jooga.
+nobody | cidna | Nobody knows his name. | Cidina magaciisa ma garanayso.
+everybody | qof walba | Everybody likes her. | Qof walba wuu jecel yahay.
+anybody | cid | Is anybody home? | Guriga cid ma joogtaa?
+something | wax | I want to tell you something. | Wax ayaan rabaa inaan kuu sheego.
+nothing | waxba | There is nothing in the box. | Sanduuqa waxba kuma jiraan.
+everything | wax walba | Everything is ready. | Wax walba waa diyaar.
+anything | wax | Do you need anything? | Wax ma u baahan tahay?
+somewhere | meel | I left it somewhere in the house. | Guriga meel ka mid ah ayaan kaga tegay.
+nowhere | meelna | There is nowhere to sit. | Meel la fadhiisto ma jirto.
+another | mid kale | Can I have another cup? | Koob kale ma heli karaa?
+each | mid kasta | Each child gets a book. | Ilmo kastaa buug ayuu helayaa.
+half | kala bar | Half of the bread is gone. | Rootiga kala bar wuu dhammaaday.
+quarter | rubac | It is a quarter past two. | Waa labada iyo rubac.
+once | hal mar | I have been there once. | Hal mar ayaan halkaas tagay.
+twice | laba jeer | Take the medicine twice a day. | Dawada maalintii laba jeer qaado.
+ago | ka hor | We met two years ago. | Laba sano ka hor ayaan kulannay.
+later | hadhow | I will call you later. | Hadhow waan ku soo wici doonaa.
+quickly | dhaqso | Come quickly! | Dhaqso u kaalay!
+slowly | si tartiib ah | Please speak slowly. | Fadlan si tartiib ah u hadal.
+well | si fiican | She cooks very well. | Si aad u fiican ayay wax u karisaa.
+away | fog, ka maqan | Go away and let me sleep. | Iga tag oo i daa aan seexdo.
+opposite | ka soo horjeeda | The bank is opposite the school. | Bangigu dugsiga ayuu ka soo horjeedaa.
+next to | ku xiga | Sit next to me. | Igu ag fadhiiso.
+along | dhinaceeda | We walked along the beach. | Xeebta dhinaceeda ayaan ku soconnay.
+around | ku wareegsan | There are trees around the house. | Geedo ayaa guriga ku wareegsan.
+# Taking care of yourself | Is-daryeelka
+% A2
+brush | caday, burush | Brush your teeth twice a day. | Ilkaha maalintii laba jeer cadayo.
+comb | shanlo | I can't find my comb. | Shanladaydii ma helo.
+shave | gar xiir | He has to shave every day. | Maalin walba waa inuu garka xiiraa.
+shampoo | shaambo | We need a new shampoo. | Shaambo cusub ayaan u baahannahay.
+toothpaste | daawada ilkaha | The toothpaste is empty. | Daawadii ilkuhu way dhammaatay.
+scissors | maqas | Be careful with the scissors. | Maqaska ka taxaddar.
+tissue | masarka warqadda ah | Do you have a tissue? | Masar warqad ah ma haysaa?
+get dressed | dhar xiro | Get dressed, we are leaving. | Dharka xiro, waan baxaynaa.
+lie down | jiifso | Lie down for ten minutes. | Toban daqiiqo jiifso.
+# Countries and languages | Dalal iyo luqado
+% A2
+country | dal | Which country are you from? | Dalkee ka timid?
+world | dunida | It is the longest river in the world. | Waa webiga ugu dheer dunida.
+Somalia | Soomaaliya | I was born in Somalia. | Soomaaliya ayaan ku dhashay.
+Somali | Soomaali | I speak Somali at home. | Guriga Soomaali ayaan ku hadlaa.
+English | Ingiriisi | English is easier than I thought. | Ingiriisigu wuu ka fudud yahay sidaan moodayay.
+Arabic | Carabi | She reads Arabic very well. | Carabiga si fiican ayay u akhridaa.
+Africa | Afrika | Africa is a large continent. | Afrika waa qaarad weyn.
+Europe | Yurub | My brother studies in Europe. | Walaalkay Yurub ayuu wax ku bartaa.
+flag | calan | Our flag is blue with a white star. | Calankeennu waa buluug xiddig cad leh.
+# Feeling and being | Sida la yahay
+% A2
+full up | dhergay | No more, thank you, I am full up. | Maya, mahadsanid, waan dhergay.
+funny | qosol leh | That was a funny story. | Taasi waxay ahayd sheeko qosol leh.
+lucky | nasiib leh | You are very lucky. | Aad ayaad u nasiib badan tahay.
+glad | faraxsan | I am glad to see you. | Waan ku faraxsanahay inaan ku arko.
+sleepy | hurdaysan | The baby is sleepy. | Ilmuhu wuu hurdaysan yahay.
+interested | xiisaynaya | Are you interested in cooking? | Karinta ma xiisaynaysaa?
+bad-tempered | caro dhow | He is bad-tempered in the morning. | Subaxdii wuu caro dhow yahay.
+lovely | qurxoon, macaan | What a lovely day! | Maalin qurxoon!
+crowded | dad badan | The market is crowded on Fridays. | Suuqu Jimcayaasha waa dad badan yahay.
+# Small jobs at home | Hawlo yaryar oo guriga
+% A2
+tidy | hagaaji, nadiifi | Please tidy your room. | Fadlan qolkaaga hagaaji.
+wash up | maacuunta dhaq | I will wash up after dinner. | Cashada kadib maacuunta waan dhaqi doonaa.
+fix | hagaaji | Can you fix the door? | Albaabka ma hagaajin kartaa?
+fill | buuxi | Fill the bottle with water. | Dhalada biyo ka buuxi.
+empty out | madhi | Empty out the bucket. | Baaldiga madhi.
+switch on | shid | Switch on the light. | Nalka shid.
+switch off | dami | Switch off your phone in class. | Fasalka dhexdiisa taleefanka dami.
+make the bed | sariirta hagaaji | I make the bed every morning. | Subax walba sariirta waan hagaajiyaa.
+lay the table | miiska diyaari | Lay the table for six people. | Miiska lix qof u diyaari.
+water the plants | dhirta waraabi | Don't forget to water the plants. | Ha illoobin inaad dhirta waraabiso.
+# In the toolbox | Sanduuqa qalabka
+% A2
+ladder | jaranjaro (la qaado) | Hold the ladder, please. | Fadlan jaranjarada ii hay.
+rope | xarig | Tie the goat with a rope. | Riga xarig ku xir.
+tape | sharooto | I need some tape for the box. | Sharooto sanduuqa ayaan u baahanahay.
+glue | xabag | The glue is still wet. | Xabagtu weli way qoyan tahay.
+torch | toosh | Take a torch, it is dark. | Toosh qaado, waa mugdi.
+screw | bool | One screw is missing. | Hal bool ayaa maqan.
+spade | majarafad | He is digging with a spade. | Majarafad ayuu wax ku qodayaa.
+string | xadhig yar | Use a piece of string. | Gabal xadhig ah isticmaal.
+ladle | malqacad weyn | Serve the soup with a ladle. | Maraqa malqacad weyn ku shub.
+lighter | shide | Do you have a lighter? | Shide ma haysaa?
 @grammar
 # am, is, are
 % A1
@@ -2971,6 +4176,82 @@ x May he to rest in peace. | May he rest in peace.
 ? Come what ___, I will not sell the land. | may | can | will
 ? Suffice it ___ say that he never returned. | to | for | that
 ? If that is your decision, so ___ it. | be | is | was
+# as tall as, not as big as
+% A2
+> Laba shay oo isku mid ah: as + tilmaan + as. Aan isku mid ahayn: not as … as.
+> As iyo as dhexdooda tilmaantu -er ma qaadato: as tall as, ee ma aha as taller as.
+My brother is as tall as my father. | Walaalkay wuxuu la dherer yahay aabbahay.
+This shop is not as cheap as the market. | Dukaankani suuqa uma jaba.
+Come as soon as you can. | Kaalay sida ugu dhaqsaha badan ee aad awooddo.
+She works as hard as you do. | Way u shaqaysaa sidaada oo kale.
+x He is as taller as me. | He is as tall as me.
+? Tea is not as ___ as coffee. | strong | stronger | strongest
+? She is as old ___ her cousin. | as | than | like
+? Our house isn't ___ big as yours. | as | so much | more
+? Call me as ___ as you arrive. | soon | sooner | early
+# bored or boring
+% A2
+> Qofku wuxuu dareemo: -ed (bored, tired, interested). Waxa dareenka keena: -ing (boring, tiring, interesting).
+I am bored. | Waan caajisay.
+The film was boring. | Filimku caajis ayuu ahaa.
+She is interested in history. | Taariikhda ayay xiisaysaa.
+It was a tiring journey. | Waxay ahayd safar daal badan.
+x I am boring in this class. | I am bored in this class.
+? The news was ___. | surprising | surprised | surprise
+? We were ___ after the long walk. | tired | tiring | tire
+? Are you ___ in football? | interested | interesting | interest
+? What an ___ story! | exciting | excited | excite
+# few, a few, little, a little
+% B1
+> Wax la tirin karo: few, a few. Wax aan la tirin karin: little, a little.
+> "a" leh waa wax ku filan: a few friends = dhowr saaxiib. "a" la'aan waa wax aad u yar: few friends = ku dhawaad midna.
+I have a few friends here. | Halkan dhowr saaxiib ayaan ku leeyahay.
+Few people know the truth. | Dad aad u yar ayaa runta og.
+There is a little milk in the fridge. | Qaboojiyaha xoogaa caano ah ayaa ku jira.
+We have little time, so hurry. | Waqti aad u yar ayaan haysannaa, ee degdeg.
+x I have a little books. | I have a few books.
+? Can I ask you ___ questions? | a few | a little | little
+? There is ___ sugar left, enough for one cup. | a little | a few | few
+? He is lonely, because he has ___ friends. | few | a few | little
+? Hurry! We have ___ time. | little | few | a few
+# both, either, neither
+% B1
+> Laba shay: both = labadaba, either = mid kasta oo ka mid ah, neither = midkoodna.
+> both … and …, either … or …, neither … nor …
+Both my parents are teachers. | Labada waalidkayba waa macallimiin.
+You can have either tea or coffee. | Shaah ama qaxwo mid ayaad qaadan kartaa.
+Neither answer is right. | Labada jawaabood midna sax ma aha.
+He speaks neither French nor German. | Faransiis kuma hadlo, Jarmalna kuma hadlo.
+x Neither of them are not here. | Neither of them is here.
+? ___ Ali and Omar passed the exam. | Both | Either | Neither
+? We can go ___ today or tomorrow. | either | both | neither
+? She likes ___ tea nor coffee. | neither | either | both
+? There are trees on ___ sides of the road. | both | either | neither
+# Do you know where he is?
+% B1
+> Su'aal jumlad kale ku dhex jirta waxay u qoran tahay sida jumlad caadi ah: where he is, ee ma aha where is he.
+> do, does iyo did way baxaan: I don't know where he lives. Haa ama maya: if ama whether.
+Do you know where the station is? | Ma garanaysaa halka saldhiggu ku yaal?
+Can you tell me what time it opens? | Ma ii sheegi kartaa goorta uu furmo?
+I don't know why she left. | Ma garanayo sababta ay u tagtay.
+I wonder if he is at home. | Waxaan is weydiinayaa inuu guriga joogo.
+x Do you know where is the bank? | Do you know where the bank is?
+? Can you tell me where ___? | he lives | does he live | lives he
+? I don't know what ___. | it means | does it mean | means it
+? Do you know ___ the shop is open? | if | that | what
+? Could you tell me how much ___? | this costs | does this cost | costs this
+# When I arrive, I will call
+% B1
+> Mustaqbalka, erayadan kadib will ma yimaado: when, as soon as, before, after, until, if. Present ayaa la isticmaalaa.
+When I arrive, I will call you. | Markaan gaaro waan ku soo wici doonaa.
+I'll tell him as soon as he comes back. | Isla marka uu soo noqdo ayaan u sheegi doonaa.
+Wait here until the bus comes. | Halkan ku sug ilaa basku yimaado.
+Finish your work before you go out. | Shaqadaada dhammee intaadan bixin.
+x When I will arrive, I will call you. | When I arrive, I will call you.
+? I'll phone you when I ___ home. | get | will get | got
+? As soon as the rain ___, we'll leave. | stops | will stop | stopped
+? We ___ wait until you are ready. | will | are | did
+? Before she ___ to bed, she will lock the door. | goes | will go | go
 @verbs
 % A1
 be, was, been | ahow
@@ -3788,6 +5069,185 @@ Forgive us, then, as one forgives the window for not being the view. | Markaa na
 ? What does the translator feel guilty about? | Meaning that is lost | Working too slowly | Stealing books
 ? What does the "milk" stand for? | What a word carries with it | Breakfast | Money
 ? Why are translators still needed? | They open other people's stories. | They are cheap. | They write better books.
+# A day with my grandfather | Maalin awoowgay la joogay
+% A1
+My grandfather lives in a small village near the river. | Awoowgay wuxuu ku nool yahay tuulo yar oo webiga u dhow.
+His name is Nur, and he is eighty years old. | Magaciisu waa Nuur, waana siddeetan jir.
+Today is Friday, and I am at his house. | Maanta waa Jimce, gurigiisa ayaan joogaa.
+We get up early and drink tea with milk. | Goor hore ayaan kacnaa, shaah caano leh ayaanna cabnaa.
+My grandfather has ten goats and one old donkey. | Awoowgay wuxuu leeyahay toban riyood iyo hal dameer oo duq ah.
+The donkey's name is King, because he never works. | Dameerka magaciisu waa Boqor, waayo weligiis ma shaqeeyo.
+We take the goats to the river. | Riyaha webiga ayaan geynaa.
+The water is cold and clean. | Biyuhu waa qabow yihiin oo waa nadiif.
+I sit under a big tree and eat a mango. | Geed weyn hoostiis ayaan fadhiistaa, cambe ayaanna cunaa.
+My grandfather tells me a story about a lion. | Awoowgay wuxuu iiga sheekeeyaa libaax.
+In the story, the lion is afraid of a small bird. | Sheekada, libaaxu wuxuu ka baqaa shimbir yar.
+I laugh, and the goats look at me. | Waan qoslaa, riyuhuna way i fiiriyaan.
+At one o'clock we go to the mosque. | Kowda masjidka ayaan aadnaa.
+After that we have lunch with all the family. | Kadib qoyska oo dhan ayaan la qadaynaa.
+There is rice, fish and watermelon. | Waxaa jira bariis, kalluun iyo qare.
+In the evening my father comes with the car. | Fiidkii aabbahay ayaa baabuurka la yimaada.
+My grandfather gives me a small stick. | Awoowgay ul yar ayuu i siiyaa.
+"Now you are a shepherd," he says. | "Hadda xoolo-jir ayaad tahay," ayuu yiraahdaa.
+I am very happy. | Aad ayaan u faraxsanahay.
+? Where does the grandfather live? | In a village near the river | In the city | On an island
+? Why is the donkey's name King? | Because he never works | Because he is big | Because he is new
+? What does the boy eat under the tree? | A mango | Fish | Bread
+? What is the lion in the story afraid of? | A small bird | A goat | A man
+? What does the grandfather give him? | A stick | A goat | A book
+# The wedding and the cake | Arooska iyo keegga
+% A2
+Last summer my cousin Ifrah got married in Bosaso. | Xagaagii hore ina-adeertay Ifrax ayaa Boosaaso ku guursatay.
+I wanted to give her something special, so I decided to make the cake myself. | Waxaan rabay inaan wax gaar ah siiyo, markaa waxaan go'aansaday inaan keegga anigu sameeyo.
+There was only one problem: I had never made a cake before. | Hal dhibaato ayaa jirtay: weligay keeg ma samayn.
+I watched three videos and wrote down the recipe. | Saddex fiidyow ayaan daawaday, sida loo sameeyana waan qoray.
+The day before the wedding I bought eggs, flour, sugar and a lot of butter. | Arooska maalin ka hor waxaan iibsaday ukun, bur, sonkor iyo subag badan.
+I started in the afternoon, and the kitchen became very hot. | Galabtii ayaan bilaabay, jikaduna aad ayay u kululaatay.
+The first cake was as hard as a stone. | Keeggii koowaad wuxuu u adkaa sida dhagax.
+The second one was black, because I forgot it in the oven. | Kii labaad wuu madoobaa, waayo foornada ayaan ku illoobay.
+At midnight I wanted to cry. | Saqdii dhexe waxaan rabay inaan ooyo.
+My mother came in, looked at the black cake and laughed. | Hooyaday ayaa soo gashay, keeggii madoobaa eegtay oo qososhay.
+"Sit down and drink some water," she said. "We will do it together." | "Fadhiiso oo biyo cab," ayay tiri. "Waan wada samayn doonnaa."
+She did not look at the recipe at all. | Qoraalka gebi ahaanba ma eegin.
+She mixed everything with her hands, slowly and quietly. | Wax walba gacmaheeda ayay ku qastay, si tartiib ah oo aamusnaan ah.
+At three in the morning we had a beautiful white cake with small yellow flowers. | Saddexdii subaxnimo waxaan haysannay keeg cad oo qurxoon, ubaxyo yaryar oo jaalle ahna leh.
+The next day we carried it to the wedding in my uncle's car. | Maalintii xigtay gaariga adeerkay ayaan arooska ku geynay.
+The road was bad, and I held the box all the way. | Waddadu way xumayd, sanduuqana jidka oo dhan waan hayay.
+Ifrah was happier about the cake than about her gold. | Ifrax keegga ayay uga faraxsanayd dahabkeeda.
+"Did you make this?" she asked me. | "Ma adigaa sameeyay?" ayay i weydiisay.
+I looked at my mother, and she smiled at me. | Hooyaday ayaan eegay, wayna ii dhoollacaddaysay.
+"We made it," I said. "And please don't ask about the other two." | "Annagaa samaynay," ayaan iri. "Fadlanna labada kale ha weydiin."
+Now my mother is teaching me to cook, and we meet in the kitchen every Thursday. | Hadda hooyaday karinta ayay i baraysaa, Khamiis kastana jikada ayaan ku kulannaa.
+? Why did the writer make the cake? | To give something special | To save money | The shop was closed
+? What was wrong with the first cake? | It was too hard | It was black | It was too small
+? Why was the second cake black? | It stayed too long in the oven | The oven was dirty | There was too much sugar
+? How did the mother work? | Without the recipe | With a machine | Very quickly
+? When was the cake ready? | At three in the morning | At midnight | In the afternoon
+? What happens every Thursday now? | They cook together | They visit Ifrah | They sell cakes
+# The man who fixed radios | Ninkii raadiyaha hagaajin jiray
+% B1
+When I was a boy, there was a tiny shop at the corner of our street. | Markaan yaraa, dukaan aad u yar ayaa ku yiil geeska waddadeenna.
+The sign above the door said "Radios and other voices", and nobody knew exactly what it meant. | Calaamadda albaabka ka sarraysa waxay lahayd "Raadiyayaal iyo codad kale", cidina si sax ah uma garanayn waxa ay ka dhigan tahay.
+The owner was called Salad, and he had been repairing radios since before my father was born. | Milkiilaha waxaa la oran jiray Salaad, wuxuuna raadiyayaasha hagaajinayay aabbahay ka hor intuusan dhalan.
+His hands shook when he poured his tea, but as soon as he picked up a screwdriver, they became perfectly still. | Gacmihiisu way gariiri jireen markuu shaaha shubto, laakiin isla markuu kashawiitada qaato, gebi ahaan way degi jireen.
+After school I used to sit on an empty box and watch him. | Dugsiga kadib waxaan ku fadhiisan jiray sanduuq madhan oo aan daawan jiray.
+He rarely spoke, but he sometimes let me hold a wire or look for a lost screw. | Dhif ayuu hadli jiray, laakiin mararka qaar wuxuu ii oggolaan jiray inaan silig hayo ama bool lunsan raadiyo.
+One day an old woman brought in a brown radio that had not worked for years. | Maalin maalmaha ka mid ah haweeney waayeel ah ayaa keentay raadiye bunni ah oo sannado aan shaqayn.
+"My son says I should throw it away," she said, "because a new one is cheaper than the repair." | "Wiilkaygu wuxuu leeyahay waa inaan tuuro," ayay tiri, "maxaa yeelay mid cusub ayaa ka jaban dayactirka."
+Salad asked her why she had not done so. | Salaad wuxuu weydiiyay sababta aysan sidaas u yeelin.
+She was silent for a while, and then she told him that her husband had proposed to her while that radio was playing. | In yar ayay aamustay, kadibna waxay u sheegtay in ninkeedu guur weydiistay iyadoo raadiyahaas uu shidnaa.
+He worked on it for nine days, which was far longer than he ever spent on anything else. | Sagaal maalmood ayuu ka shaqeeyay, taasoo aad uga dheerayd wax kasta oo kale oo uu waqti ku bixiyo.
+The parts could no longer be bought, so he made some of them himself. | Qaybaha suuqa lagama heli karin, markaa qaar isagaa sameeyay.
+When the woman came back, he did not say a word; he simply turned the button. | Markay haweeneydii soo noqotay, erayna ma oran; badhanka ayuu uun rogay.
+At first there was only noise, and then, very softly, a song. | Markii hore sanqar keliya ayaa jirtay, kadibna, si aad u debacsan, hees.
+I will never forget her face. | Wejigeeda weligay ma illoobi doono.
+When she asked how much she owed him, he named a price that would not have paid for his tea. | Markay weydiisay inta lagu leeyahay, wuxuu sheegay qiimo aan xitaa shaahiisa bixin karin.
+After she had left, I told him that he would never get rich that way. | Markay tagtay kadib, waxaan ku iri sidaas weligaa taajir kuma noqonaysid.
+"People don't bring me radios," he answered. "They bring me what they heard on them." | "Dadku raadiyayaal iima keenaan," ayuu ku jawaabay. "Waxay ii keenaan wixii ay ka maqleen."
+He died the year I finished school, and the shop was turned into a place that sells phone cards. | Sannadkii aan dugsiga dhammeeyay ayuu dhintay, dukaankiina wuxuu noqday meel kaararka taleefanka lagu iibiyo.
+Today I am an engineer, and I work with machines that he could not have imagined. | Maanta injineer ayaan ahay, waxaanan ka shaqeeyaa mashiinno uusan male-awaali karin.
+But whenever something breaks, I ask the same question he did before I open it. | Laakiin mar kasta oo wax jabo, waxaan weydiiyaa isla su'aashii uu weydiin jiray intaanan furin.
+I do not ask what is wrong with it; I ask who is waiting for it. | Ma weydiiyo waxa ka qaldan; waxaan weydiiyaa cidda sugaysa.
+? What was special about Salad's hands? | They became still when he worked | They were very big | They were always dirty
+? Why did the old woman keep the radio? | It reminded her of her husband's proposal | It was expensive | Her son wanted it
+? How did he get the missing parts? | He made some himself | He ordered them abroad | He took them from a new radio
+? What did he mean by "They bring me what they heard on them"? | Radios carry people's memories | People like music | Radios are too loud
+? What happened to the shop? | It sells phone cards now | The boy took it over | It burned down
+? What does the writer ask before a repair? | Who is waiting for it | How much it costs | How old it is
+# The night bus | Baska habeenkii
+% B2
+By the time the bus finally left Garowe, it was already two hours late, and most of the passengers had given up complaining. | Markii ugu dambayn basku Garoowe ka baxay, horeba laba saacadood ayuu u daahay, rakaabka badankiina cabashada way ka quusteen.
+I had chosen a seat by the window, hoping to sleep, but the man next to me was holding a cage with a rooster in it. | Kursi daaqadda ag yaal ayaan doortay anigoo rajaynaya inaan seexdo, laakiin ninkii i ag fadhiyay wuxuu hayay qafis diig ku jiro.
+"He is for my daughter's wedding," he explained, as though this settled the matter. | "Arooska gabadhayda ayuu u yahay," ayuu ku sharraxay, sidii iyadoo taasi arrinta dhammaysay.
+For the first hour nobody spoke, and the only sounds were the engine and, every now and then, the rooster. | Saacaddii hore cidina ma hadlin, codadka keliyana waxay ahaayeen matoorka iyo, marmar, diigga.
+Then, somewhere in the middle of nowhere, the bus shook, slowed down and stopped. | Kadib, meel cidla ah, basku wuu gariiray, gaabiyay oo istaagay.
+The driver climbed out with a torch, and we heard him say something that cannot be printed here. | Darawalkii tooshka ayuu la degay, waxaana maqalnay isagoo leh wax aan halkan lagu daabici karin.
+A pipe had burst, and the water that should have been cooling the engine was running into the sand. | Dhuun ayaa dillaacday, biyihii matoorka qaboojin lahaana ciidda ayay ku daadanayeen.
+There was no signal, no village and no moon. | Shabakad ma jirin, tuulo ma jirin, dayaxna ma jirin.
+If somebody had told me that this would turn out to be one of the best nights of my life, I would have laughed. | Haddii qof ii sheegi lahaa in tani noqon doonto mid ka mid ah habeennadii noloshayda ugu fiicnaa, waan qosli lahaa.
+At first people did what people always do: they blamed the driver, the company and the government, in that order. | Markii hore dadku waxay sameeyeen waxa ay mar walba sameeyaan: waxay eedeeyeen darawalka, shirkadda iyo dowladda, sidaas u kala horreeya.
+Then an elderly woman, who had not said a word until then, opened a large bag and began to unpack food. | Kadib haweeney waayeel ah, oo ilaa markaas aan eray oran, ayaa boorso weyn furtay oo bilowday inay cunto kala soo baxdo.
+"My son will have to eat less," she said. "Sit down, all of you. Nobody can be angry with a full mouth." | "Wiilkaygu wax yar ayuu cuni doonaa," ayay tiri. "Fadhiista, dhammaantiin. Cidina ma carayn karto iyadoo afkeedu buuxo."
+Within ten minutes somebody had made a fire, and a young man who turned out to be a nurse was looking after a child with a fever. | Toban daqiiqo gudahood qof ayaa dab shiday, nin dhallinyaro ah oo kalkaaliye noqdayna wuxuu daryeelayay ilmo qandho qaba.
+Two students who had been arguing about politics since Garowe were now holding the torch for the driver, still arguing, but more politely. | Laba arday oo Garoowe ilaa markaas siyaasad ka doodayay ayaa hadda darawalka tooshka u hayay, weli way doodayeen, laakiin si ka edeb badan.
+The man with the rooster, it emerged, knew hundreds of old poems by heart. | Ninkii diigga lahaa, waxaa soo baxday inuu boqollaal gabay oo hore korka ka yaqaan.
+He recited one about a traveller who loses his way and finds his brother, and for a while even the rooster was quiet. | Wuxuu tiriyay mid ku saabsan socdaale jidka ka luma oo walaalkiis hela, in mudda ahna xitaa diiggu wuu aamusnaa.
+Towards three in the morning a lorry appeared, and its driver gave us enough water and an old piece of rubber. | Saddexdii subaxnimo ku dhawaad gaari xamuul ah ayaa yimid, darawalkiisuna wuxuu na siiyay biyo nagu filan iyo gabal rabadh ah oo duug ah.
+It was the nurse who tied it round the pipe, with the same care with which he had bandaged the child's hand. | Kalkaaliyihii ayaa dhuunta ku duubay, isagoo adeegsanaya isla taxaddarkii uu gacanta ilmaha ku duubay.
+When the engine started, people cheered as if our team had won the cup. | Markii matoorku shaqeeyay, dadku way sacabbeeyeen sidii iyadoo kooxdeennu koobka ku guulaysatay.
+We reached Bosaso at noon, tired, dusty and strangely unwilling to say goodbye. | Duhurkii ayaan Boosaaso gaarnay, annagoo daallan, boodh leh, si yaab lehna aan doonayn inaan kala tagno.
+The old woman wrote her telephone number on my hand, and the man invited the whole bus to the wedding. | Haweeneydii waayeelka ahayd lambarkeeda taleefanka ayay gacantayda ku qortay, ninkiina baska oo dhan ayuu arooska ku casuumay.
+I went, and so did the two students, the nurse and even the driver. | Waan tagay, sidoo kale labadii arday, kalkaaliyihii iyo xitaa darawalkii.
+We ate very well that evening, though I must confess that I could not bring myself to touch the chicken. | Habeenkaas si fiican ayaan wax u cunnay, inkastoo aan qirayo inaan digaagga taaban kari waayay.
+? Why did the bus stop? | A pipe had burst | There was no petrol | The driver was tired
+? What did the passengers do first? | They blamed others | They made a fire | They slept
+? What changed the mood? | A woman shared her food | The bus started again | Somebody sang
+? What did the man with the rooster turn out to know? | Hundreds of poems | How to repair engines | The nurse
+? Who fixed the pipe in the end? | The nurse | The driver of the lorry | One of the students
+? Why did the writer not eat the chicken? | It was probably the rooster from the bus | It was badly cooked | There was not enough
+# The well-digger's arithmetic | Xisaabta ceel-qodaha
+% C1
+My uncle dug wells for forty-one years, and in all that time he never once promised anybody water. | Adeerkay kow iyo afartan sano ayuu ceelal qodayay, intaas oo dhanna weligiis cidna biyo uma ballan qaadin.
+"I promise you a hole," he would say, shaking the customer's hand. "What is in it is not my business but God's." | "God ayaan kuu ballan qaadayaa," ayuu oran jiray isagoo gacanta ka qaadaya macmiilka. "Waxa ku jira aniga ima khuseeyo ee Ilaahay ayay khuseeyaan."
+It was, as a method of selling, so bad that it worked. | Hab wax iibineed ahaan, sidaas ayay u xumayd ilaa ay ka shaqaysay.
+People had heard enough promises, and a man who offered them nothing but depth struck them as honest. | Dadku ballanqaad ku filan ayay maqleen, nin aan waxba u bandhigin oo aan qoto dheeri ahaynna wuxuu ula muuqday daacad.
+He charged by the metre, and the price rose as he went down, for the last metre, he said, weighs more than the first. | Mitirka ayuu lacag ku qaadan jiray, qiimuhuna wuu kordhi jiray markuu hoos u sii dego, waayo mitirka ugu dambeeya, ayuu oran jiray, kan koowaad ayuu ka culus yahay.
+What he never told his customers, and what I learned only when I was old enough to hold the rope, was that there was a second price. | Waxa uusan weligiis macaamiishiisa u sheegin, anigana aan bartay oo keliya markaan ku filnaaday inaan xarigga hayo, waxay ahayd inuu jiray qiimo labaad.
+If he reached thirty metres and the bucket still came up dry, he would stop charging, say nothing about it, and go on digging. | Haddii uu soddon mitir gaaro, baaldigana weli qalalaan ku soo baxo, lacagta wuu joojin jiray, waxba kama sheegi jirin, qodistana wuu sii wadi jiray.
+My aunt, who kept the accounts, regarded this as a form of illness. | Eeddaday, oo xisaabta hayn jirtay, waxay tan u arkaysay nooc xanuun ah.
+"He works for nothing precisely when the work is hardest," she told anyone who would listen. | "Waxba la'aan ayuu u shaqeeyaa isla marka shaqadu ugu adag tahay," ayay u sheegi jirtay cid kasta oo dhegeysata.
+She was right, of course, and I was a grown man before I understood that being right was not the same as having understood him. | Dabcan way saxnayd, nin weyn ayaanse noqday intaanan fahmin in saxnaantu aysan la mid ahayn in la fahmo isaga.
+One summer he was called to a village that had already buried two well-diggers' reputations. | Xagaa ayaa loogu yeeray tuulo horeba u aastay sumcaddii laba ceel-qode.
+He dug for three weeks, through clay, then gravel, then a grey stone that rang like a bell. | Saddex toddobaad ayuu qoday, isagoo dhex maray dhoobo, kadib quruurux, kadib dhagax cawl ah oo u dhawaaqa sida gambaleel.
+At thirty metres he stopped sending up the paper on which he marked his hours. | Soddonka mitir ayuu joojiyay inuu kor u soo diro warqaddii uu saacadihiisa ku calaamadin jiray.
+At forty the elders came to the edge and begged him to give up, less out of pity, I suspect, than out of embarrassment. | Afartanka, odayaashii ayaa geeska yimid oo ka baryay inuu ka haro, waxaanan ka shakisanahay inay naxariis ka badnayd ceeb.
+He called up that he had not finished his tea, which was what he always said when he did not wish to discuss a thing. | Wuxuu kor u soo yeedhay inuusan shaahiisa dhammayn, taasoo ahayd waxa uu mar walba oran jiray markuusan doonayn inuu arrin ka hadlo.
+At forty-three metres the rope went slack in my hands, and for the length of a breath I was certain that he was dead. | Saddex iyo afartanka mitir xariggii gacmahayga ayuu ku debcay, neef inteeda ahna waan hubay inuu dhintay.
+Then, from very far down, came a sound that I had never heard him make: he was laughing. | Kadib, meel aad u hoosaysa, waxaa ka yeeray cod aanan weligay ka maqlin: wuu qoslayay.
+I have been in finance for twenty years now, and I have read a good many books about risk, all of them by people who had never been below the ground. | Hadda labaatan sano ayaan maaliyadda ka shaqaynayay, buugaag badan oo khatarta ku saabsanna waan akhriyay, dhammaantoodna waxaa qoray dad aan weligood dhulka hoostiisa gelin.
+They would say that he had no strategy, that he mistook stubbornness for courage, and that a sensible man stops at thirty. | Waxay oran lahaayeen inuusan istaraatiijiyad lahayn, inuu madax adayg geesinimo u qaatay, iyo in nin caqli lihi soddonka ku joogsado.
+And sensible men did stop at thirty; there were two such holes in that village, and goats used to fall into them. | Rag caqli lihina soddonka ayay ku joogsadeen; laba god oo noocaas ah ayaa tuuladaas ku yiil, riyuhuna way ku dhici jireen.
+What the books leave out is that he was not calculating the chance of water at all. | Waxa buugaagtu ka tagaan waa inuusan gebi ahaanba xisaabinayn fursadda biyaha.
+He was calculating what a village becomes when it has been disappointed for the third time. | Wuxuu xisaabinayay waxa tuulo noqoto marka saddexaad ee la niyad jabiyo.
+Seen in that light, the thirteen metres he gave away were not a loss but the only part of the work that was really his. | Haddii sidaas loo eego, saddex iyo tobanka mitir ee uu bixiyay khasaare ma ahayn ee waxay ahaayeen qaybta keliya ee shaqada oo dhab ahaan isagu lahaa.
+He is buried not far from there, beneath a stone on which somebody has scratched, without asking the family, a single number. | Meel halkaas ka fogayn ayuu ku aasan yahay, dhagax hoostiis oo qof, isagoo aan qoyska weydiin, hal tiro ku xardhay.
+It is not the year of his birth, nor of his death; it is forty-three. | Ma aha sannadkii uu dhashay, mana aha kii uu dhintay; waa saddex iyo afartan.
+? Why did people trust the uncle? | He did not promise water | He was the cheapest | He had studied
+? What was the "second price"? | Below thirty dry metres he worked for free | He charged double at night | He asked for goats
+? What did the aunt think of this? | That it was foolish | That it was generous | She never knew of it
+? What did it mean when he said that he had not finished his tea? | He did not want to discuss it | He was thirsty | He wanted a break
+? Why does the writer mention the two other holes? | Sensible men had stopped there and left them dry | They gave salty water | They were older than the village
+? What does the number forty-three stand for? | The depth at which he found water | His age | The years he worked
+# The keeper of the unfinished | Ilaaliyaha waxyaabaha aan dhammaan
+% C2
+In the harbour district, behind a chandler's that has long since stopped selling rope, there is a room in which nothing is ever completed. | Xaafadda dekedda, dukaan alaabta doomaha oo in badan joojiyay iibinta xadhkaha gadaashiisa, waxaa ku yaal qol aan waxba weligood ku dhammaan.
+Its keeper, a retired customs officer by the name of Warsame, calls it a museum when he is in good spirits and a habit when he is not. | Ilaaliyihiisa, sarkaal kastam oo hawlgab ah oo la yiraahdo Warsame, matxaf ayuu ugu yeeraa markuu niyad fiican yahay, caadana markuusan ahayn.
+On its shelves stand the things that people of the town began and could not finish: half a boat, a dictionary that ends at the letter D, one very fine shoe. | Khaanadaheeda waxaa saaran waxyaabihii dadka magaaladu bilaabeen ee ay dhammayn kari waayeen: doon barkeed, qaamuus ku dhammaada xarafka D, hal kab oo aad u qurxoon.
+There is no charge for admission, though visitors are asked, on leaving, not to offer advice. | Gelitaanku lacag ma leh, inkastoo booqdayaasha laga codsado, markay baxayaan, inaysan talo bixin.
+I had gone there, I will admit, to be amused. | Halkaas waxaan u tegay, waan qirayaa, inaan ku madadaasho.
+I was at the time engaged on a book that I had every intention of finishing, and there is nothing so agreeable, in that condition, as the spectacle of other people's failures. | Waqtigaas waxaan ku jiray buug aan si buuxda ugu talo galay inaan dhammeeyo, xaaladdaasna wax ka macaan ma jiraan daawashada guuldarrada dadka kale.
+Warsame, who had evidently met my kind before, let me wander about for a quarter of an hour, and then enquired whether I should like to see the catalogue. | Warsame, oo si cad hore ula kulmay dadka noocayga ah, rubac saac ayuu ii daayay inaan iska wareego, kadibna wuxuu weydiiyay inaan jeclaan lahaa inaan arko buugga diiwaanka.
+It proved to be a school exercise book, in which every object was listed together with the reason for which it had been abandoned. | Waxay noqotay buug qoraal dugsi, oo alaab kasta lagu qoray iyo sababta looga tegay.
+I had expected laziness, poverty, perhaps the odd death. | Waxaan filayay caajis, faqri, malaha dhimasho marmar ah.
+What I found, in that small, official hand, was something a good deal harder to laugh at. | Waxa aan ka helay qoraalkaas yar ee rasmiga ah wuxuu ahaa wax aad uga adag in lagu qoslo.
+"Boat: the brother for whom it was meant came home by road." | "Doonta: walaalkii loogu talo galay waddada ayuu guriga ku yimid."
+"Dictionary: the author met the woman he had been looking for words for." | "Qaamuuska: qoraagu wuxuu la kulmay haweeneydii uu erayada u raadinayay."
+"Shoe: the other foot was lost in the same week; the customer danced at his own wedding regardless." | "Kabta: lugta kale isla toddobaadkaas ayaa la waayay; macmiilku si kastaba arooskiisa wuu ka ciyaaray."
+It dawned on me, as I turned the pages, that I had mistaken the nature of the collection entirely. | Markaan bogagga rogayay, waxaa ii soo baxday inaan gebi ahaan qalad ka fahmay nooca ururinta.
+These were not things that had failed; they were things that had been overtaken, and what had overtaken them was, more often than not, life. | Kuwani ma ahayn waxyaabo fashilmay; waxay ahaayeen waxyaabo laga hormaray, waxa ka hormarayna, inta badan, wuxuu ahaa nolosha.
+"You keep only the happy ones," I said, not without reproach. | "Kuwa faraxa leh oo keliya ayaad haysaa," ayaan iri, canaan la'aanna ma ahayn.
+"By no means," said Warsame, and he laid his palm, rather gently, on an empty shelf by the door. "The others I finish myself, in the evenings. It seems the least that one can do." | "Maya, haba yaraatee," ayuu yiri Warsame, calaacashiisana si debacsan ayuu ugu saaray khaanad madhan oo albaabka u dhow. "Kuwa kale anigaa dhammeeya, fiidadkii. Waxay ila tahay waa waxa ugu yar ee qof samayn karo."
+He would not be drawn on what had stood there, and I had the sense, for once, not to press him. | Inuu ka hadlo waxa halkaas ku jiray wuu diiday, aniguna mar uun caqli ayaan u lahaa inaanan ku cadaadin.
+On the way out I saw that the last line in the exercise book was a date, that day's, with nothing after it. | Markaan sii baxayay waxaan arkay in xariiqda ugu dambaysa ee buuggu ahayd taariikh, tii maalintaas, waxna aysan ka dambayn.
+I have since been told that he writes it every morning, and that he has never been known to leave it so by night. | Tan iyo markaas waxaa la ii sheegay inuu subax walba qoro, oo aan weligiis la arag isagoo habeenkii sidaas uga tegay.
+As for my book, I went home and did with it what I ought to have done a year before. | Buuggayga, guriga ayaan tegay oo waxaan ku sameeyay wixii ay ahayd inaan sannad ka hor ku sameeyo.
+I shall not say what that was; but there is a gap now on the shelf between half a boat and a single shoe, and it is exactly the width of a manuscript. | Ma sheegi doono waxa ay taasi ahayd; laakiin hadda waxaa khaanadda u dhexeeya doonta barkeed iyo kabta keliya boos, ballaciisuna waa isla ballaca qoraal buug.
+? What does the museum collect? | Things people began and did not finish | Broken machines | Goods seized by customs
+? Why had the writer gone there? | To be amused by others' failures | To write about the harbour | To meet an old friend
+? What did the catalogue reveal? | Life had overtaken most of the projects | The makers were lazy | The objects were stolen
+? What does Warsame do with "the others"? | He finishes them himself | He sells them | He throws them away
+? What does the line with only a date suggest? | That each day is something to be finished | That the book is full | That he forgets things
+? What has probably happened to the writer's book? | It was given to the museum unfinished | It was published | It was burned
 @listening
 # A phone number | Lambar taleefan
 % A1
