@@ -995,6 +995,7 @@ lion | libaax | The lion is called the king of the animals. | Libaaxa waxaa la y
 snake | mas | Be careful, there is a snake. | Iska jir, mas ayaa jira.
 @grammar
 # am, is, are
+% A1
 > Soomaaligu wuxuu dhihi karaa "waan faraxsanahay". Ingiriisigu mar walba wuxuu u baahan yahay am, is ama are.
 > I am. You, we, they are. He, she, it is.
 I am happy. | Waan faraxsanahay.
@@ -1006,6 +1007,7 @@ x He happy. | He is happy.
 ? My mother ___ at home. | is | are | am
 ? ___ you ready? | Are | Is | Am
 # I and me, he and him
+% A1
 > Qofka wax sameeya: I, he, she, we, they. Qofka wax lagu sameeyo: me, him, her, us, them.
 She called me. | Way i soo wacday.
 I saw them at the mosque. | Masjidka ayaan ku arkay.
@@ -1017,6 +1019,7 @@ x Him is my friend. | He is my friend.
 ? ___ are going to the beach. | We | Us | Our
 ? She sent ___ a message. | them | they | their
 # my and mine
+% A1
 > my, your, his, her, our, their magac ayaa ka dambeeya. mine, yours, his, hers, ours, theirs keligood ayay istaagaan.
 This is my phone. | Kani waa taleefankayga.
 This phone is mine. | Taleefankan aniga ayaa iska leh.
@@ -1028,6 +1031,7 @@ x This book is my. | This book is mine.
 ? My phone is old. ___ is new. | Hers | Her | She
 ? This is not my pen. It's ___. | his | him | he
 # he and his, she and her
+% A1
 > Qofka leh wax ayaa la eegayaa, ma aha waxa uu leeyahay. Nin: he, his. Naag: she, her.
 His sister is a nurse. | Walaashiis waa kalkaaliso.
 Her brother lives abroad. | Walaalkeed dibadda ayuu ku nool yahay.
@@ -1038,6 +1042,7 @@ x Amina lost his bag. | Amina lost her bag.
 ? My sister is a teacher. ___ works in Hargeisa. | She | He | Her
 ? Where is Omar? ___ is outside. | He | She | His
 # a, an, the
+% A1
 > a: wax aan weli la aqoon, ama mid ka mid ah. an: marka eraygu ku bilaabmo cod shaqal ah. the: waxa labadiinnu garanaysaan, sida -ka iyo -ta ee Soomaaliga.
 I bought a car. | Baabuur ayaan iibsaday.
 The car is new. | Baabuurku waa cusub yahay.
@@ -1048,6 +1053,7 @@ x I am teacher. | I am a teacher.
 ? He has ___ new car. | a | an | some
 ? Please close ___ door. | the | a | an
 # this, that, these, those
+% A1
 > Wax kuu dhow: this (hal), these (wax badan). Wax kaa fog: that (hal), those (wax badan).
 This book is mine. | Buuggan aniga ayaa iska leh.
 That house is very old. | Gurigaas aad ayuu u duug yahay.
@@ -1059,6 +1065,7 @@ x This shoes are new. | These shoes are new.
 ? Look at ___ stars up there! | those | this | that
 ? How much is ___ shirt over there? | that | these | those
 # One and many
+% A1
 > Badi waxaa lagu daraa -s. Qaar way is beddelaan: man, men. child, children. person, people. Waxa aan la tirin karin -s ma qaataan: water, money, information.
 I have two brothers. | Laba walaal ayaan leeyahay.
 The children are sleeping. | Carruurtu way hurdaan.
@@ -1069,6 +1076,7 @@ x two childs | two children
 ? She gave me some good ___. | advice | advices | an advice
 ? Two ___ are waiting outside. | men | mans | man
 # there is, there are
+% A1
 > Marka aad sheegayso in wax jiraan. Hal shay: there is. Wax badan: there are. Wixii tegay: there was, there were.
 There is a bank near the market. | Bangi ayaa suuqa u dhow.
 There are many people here. | Dad badan ayaa halkan jooga.
@@ -1080,6 +1088,7 @@ x There is many cars. | There are many cars.
 ? ___ there a pharmacy near here? | Is | Are | Has
 ? Yesterday there ___ many people. | were | was | are
 # red car, not car red
+% A1
 > Soomaaligu wuxuu yiraahdaa "baabuur cas". Ingiriisiga tilmaantu magaca ayay ka hor timaadaa, mana beddelanto marka ay wax badan yihiin.
 a red car | baabuur cas
 two big houses | laba guri oo waaweyn
@@ -1090,6 +1099,7 @@ x a car red | a red car
 ? We live in an ___. | old house | house old | olds house
 ? I need two ___. | small bags | bags small | smalls bags
 # Every day: I work, he works
+% A1
 > Waxa caadada ah ee soo noqnoqda. Marka laga hadlayo he, she ama it, falka waxaa lagu daraa -s.
 I work every day. | Maalin walba waan shaqeeyaa.
 He works in a bank. | Bangi ayuu ka shaqeeyaa.
@@ -1100,6 +1110,7 @@ x He work here. | He works here.
 ? My brother ___ English very well. | speaks | speak | speaking
 ? The shop ___ at eight. | opens | open | opening
 # Questions: do, does, did
+% A1
 > Su'aasha waxaa lagu bilaabaa do, does ama did (wixii tegay). Falka ka dambeeya isma beddelo.
 Do you like tea? | Shaaha ma jeceshahay?
 Does he live here? | Halkan ma deggan yahay?
@@ -1110,6 +1121,7 @@ x Did you saw it? | Did you see it?
 ? ___ you sleep well last night? | Did | Do | Were
 ? Where does he ___? | work | works | worked
 # No: don't, doesn't, didn't
+% A1
 > Diidmadu waa don't, doesn't ama didn't, kadibna falka asalka ah.
 I don't eat meat. | Hilib ma cuno.
 He doesn't know. | Ma oga.
@@ -1119,17 +1131,8 @@ x He don't know. | He doesn't know.
 ? He ___ eat meat. | doesn't | don't | isn't
 ? We ___ go to work yesterday. | didn't | don't | aren't
 ? She doesn't ___ the answer. | know | knows | knew
-# always, usually, never
-> Erayadani falka ayay ka hor yimaadaan, laakiin am, is, are ayay ka dambeeyaan.
-I always pray in the mosque. | Mar walba masjidka ayaan ku tukadaa.
-She usually wakes up early. | Inta badan goor hore ayay toostaa.
-He is never late. | Weligii ma soo daaho.
-x I drink always tea. | I always drink tea.
-? He ___ late. | is always | always is | always
-? I ___ to work by bus. | usually go | go usually | usually am go
-? She ___ meat. | never eats | eats never | is never eat
-? We ___ dinner together. | often have | have often | often are
 # Now: I am working
+% A1
 > Waxa hadda socda: am, is ama are, kadibna falka oo leh -ing.
 I am eating now. | Hadda wax ayaan cunayaa.
 They are playing outside. | Dibadda ayay ku ciyaarayaan.
@@ -1140,6 +1143,7 @@ x I working now. | I am working now.
 ? What are you ___? | doing | do | does
 ? They ___ playing football now. | are | is | do
 # in, on, at
+% A1
 > Waqti: at iyo saacadda, on iyo maalinta, in iyo bisha ama sannadka. Meel: in waa gudaha, on waa korka, at waa barta la joogo.
 at five o'clock | shanta saac
 on Friday | Jimcaha
@@ -1150,7 +1154,19 @@ x in Monday | on Monday
 ? We rest ___ Friday. | on | in | at
 ? She was born ___ 1998. | in | on | at
 ? Your book is ___ the table. | on | at | in
+# always, usually, never
+% A2
+> Erayadani falka ayay ka hor yimaadaan, laakiin am, is, are ayay ka dambeeyaan.
+I always pray in the mosque. | Mar walba masjidka ayaan ku tukadaa.
+She usually wakes up early. | Inta badan goor hore ayay toostaa.
+He is never late. | Weligii ma soo daaho.
+x I drink always tea. | I always drink tea.
+? He ___ late. | is always | always is | always
+? I ___ to work by bus. | usually go | go usually | usually am go
+? She ___ meat. | never eats | eats never | is never eat
+? We ___ dinner together. | often have | have often | often are
 # some, any, much, many
+% A2
 > some: jumlad caadi ah. any: su'aal iyo diidmo. many: wax la tirin karo. much: wax aan la tirin karin, sida biyo iyo waqti.
 I have some money. | Xoogaa lacag ah ayaan haystaa.
 I don't have any money. | Wax lacag ah ma haysto.
@@ -1162,6 +1178,7 @@ x How much people? | How many people?
 ? I'd like ___ water, please. | some | many | a
 ? There isn't ___ sugar left. | much | many | some
 # can, should, must
+% A2
 > can: kari kara. should: waxaa habboon. must: waa qasab. Falka ka dambeeya ma qaato "to".
 I can swim. | Waan dabaalan karaa.
 You should rest. | Waxaa habboon inaad nasato.
@@ -1172,6 +1189,7 @@ x He can to drive. | He can drive.
 ? He ___ swim. He never learned. | can't | must | should
 ? You must ___ your seat belt. | wear | to wear | wearing
 # was, were
+% A2
 > Wixii tegay ee am, is, are. I, he, she, it: was. You, we, they: were.
 I was at home yesterday. | Shalay guriga ayaan joogay.
 They were very tired. | Aad ayay u daallanaayeen.
@@ -1183,6 +1201,7 @@ x We was happy. | We were happy.
 ? The food ___ very good. | was | were | been
 ? They ___ not at home. | were | was | did
 # Yesterday: I worked
+% A2
 > Waxa dhammaaday: falka waxaa lagu daraa -ed. Falal badan way is beddelaan, sida go oo noqda went. Ka eeg liiska Irregular verbs.
 I worked yesterday. | Shalay waan shaqeeyay.
 We went to the market. | Suuqa ayaan tagnay.
@@ -1192,17 +1211,8 @@ x I go yesterday. | I went yesterday.
 ? She ___ me last night. | called | calls | calling
 ? I ___ a new phone last week. | bought | buy | buyed
 ? He ___ in Baidoa for ten years. | lived | lives | living
-# I was working when
-> Wax socday markii wax kale dhacay: was ama were, kadibna -ing. Waxa kala gooyay: falka wixii tegay.
-I was sleeping when you called. | Waan hurday markii aad i soo wacday.
-They were eating when we arrived. | Way cunteynayeen markii aan nimid.
-What were you doing at nine? | Sagaalkii maxaad samaynaysay?
-x I was sleep when you called. | I was sleeping when you called.
-? She was ___ when I came in. | cooking | cook | cooked
-? They ___ sleeping at ten. | were | was | are
-? I was driving when the phone ___. | rang | ring | ringing
-? What ___ you doing last night? | were | was | did
 # Tomorrow: will, going to
+% A2
 > Qorshe aad hore u go'aansatay: going to. Wax aad hadda go'aansatay ama ballan: will.
 I'm going to visit my mother. | Hooyaday ayaan booqan doonaa.
 I will help you. | Waan ku caawin doonaa.
@@ -1213,6 +1223,7 @@ x I will to go. | I will go.
 ? They will ___ soon. | come | comes | coming
 ? It ___ be hot tomorrow. | will | is | was
 # because, so, but, although
+% A2
 > because: sababta. so: natiijada. but: lidka. although: in kasta oo.
 I'm tired because I worked all day. | Waan daallanahay sababtoo ah maalintii oo dhan ayaan shaqaynayay.
 I was tired, so I went to bed. | Waan daallanaa, markaa waan seexday.
@@ -1224,6 +1235,7 @@ x Although it was late, but we stayed. | Although it was late, we stayed.
 ? He is rich ___ not happy. | but | so | because
 ? ___ she was tired, she helped me. | Although | Because | So
 # bigger, the biggest
+% A2
 > Eray gaaban: -er iyo the -est. Eray dheer: more iyo the most.
 This one is cheaper. | Kani waa ka jaban yahay.
 She is taller than me. | Iyadu way iga dheer tahay.
@@ -1234,6 +1246,7 @@ x more cheaper | cheaper
 ? English is ___ than Chinese. | easier | easy | easiest
 ? Health is ___ than money. | more important | importanter | most important
 # Ali's car
+% A2
 > Qofka wax leh: 's. Wax aan qof ahayn inta badan: of.
 This is Ali's car. | Kani waa baabuurka Cali.
 My sister's children live abroad. | Carruurta walaashay dibadda ayay ku nool yihiin.
@@ -1244,6 +1257,7 @@ x The car Ali is new. | Ali's car is new.
 ? ___ brother is a pilot. | Amina's | Amina | Of Amina
 ? I don't know the end ___ the story. | of | 's | from
 # to do or doing
+% A2
 > want, need, hope, decide, plan: to iyo falka. enjoy, finish, stop, mind: falka iyo -ing.
 I want to learn English. | Waxaan rabaa inaan Ingiriisi barto.
 She decided to leave. | Waxay go'aansatay inay baxdo.
@@ -1255,6 +1269,7 @@ x I enjoy to read. | I enjoy reading.
 ? We decided ___ at home. | to stay | staying | stay
 ? Have you finished ___? | eating | to eat | eat
 # too, very, enough
+% A2
 > very: aad. too: in ka badan intii loo baahnaa, waa dhibaato. enough: ku filan, tilmaanta ayay ka dambaysaa.
 The tea is very hot. | Shaahu aad ayuu u kulul yahay.
 The tea is too hot to drink. | Shaahu aad ayuu u kulul yahay, lama cabbi karo.
@@ -1265,6 +1280,7 @@ x He is enough old. | He is old enough.
 ? Thank you ___ much. | very | too | enough
 ? She is not old ___ to vote. | enough | too | very
 # say, tell, make, do
+% A2
 > tell qof ayaa ka dambeeya: tell me. say qof ma raaco. make: wax cusub samee. do: hawl qabo.
 She told me the truth. | Runta ayay ii sheegtay.
 He said that he was busy. | Wuxuu yiri waan mashquulsanahay.
@@ -1275,7 +1291,19 @@ x She said me the truth. | She told me the truth.
 ? He ___ goodbye and left. | said | told | spoke
 ? I have to ___ the dishes. | do | make | work
 ? She ___ a cake for us. | made | did | said
+# I was working when
+% B1
+> Wax socday markii wax kale dhacay: was ama were, kadibna -ing. Waxa kala gooyay: falka wixii tegay.
+I was sleeping when you called. | Waan hurday markii aad i soo wacday.
+They were eating when we arrived. | Way cunteynayeen markii aan nimid.
+What were you doing at nine? | Sagaalkii maxaad samaynaysay?
+x I was sleep when you called. | I was sleeping when you called.
+? She was ___ when I came in. | cooking | cook | cooked
+? They ___ sleeping at ten. | were | was | are
+? I was driving when the phone ___. | rang | ring | ringing
+? What ___ you doing last night? | were | was | did
 # must not, don't have to
+% B1
 > must not: waa mamnuuc. don't have to: qasab ma aha, laakiin waad samayn kartaa.
 You must not smoke here. | Halkan waa mamnuuc in sigaar lagu cabbo.
 You don't have to come. | Qasab ma aha inaad timaaddo.
@@ -1286,6 +1314,7 @@ x You don't must come. | You don't have to come.
 ? She ___ to get up at five yesterday. | had | has | must
 ? Do I ___ to pay now? | have | must | had
 # used to
+% B1
 > Wax aad hore u samayn jirtay, balse hadda aadan samayn.
 I used to live in Nairobi. | Nayroobi ayaan ku noolaan jiray.
 He used to smoke. | Sigaar ayuu cabbi jiray.
@@ -1296,6 +1325,7 @@ x I use to live in Nairobi. | I used to live in Nairobi.
 ? Did you ___ to have long hair? | use | used | using
 ? We ___ use to have electricity. | didn't | don't | weren't
 # I have done
+% B1
 > have ama has, kadibna qaybta saddexaad ee falka. Wax dhacay oo natiijadoodu hadda muuqato, ama weli iyo abid.
 I have lost my key. | Furahaygii waa iga lumay.
 She has gone home. | Guriga ayay aadday.
@@ -1306,6 +1336,7 @@ x I have saw it. | I have seen it.
 ? Have you ___ this film? | seen | saw | see
 ? They have ___ home. | gone | went | go
 # for and since
+% B1
 > Wax hore u bilaabmay oo weli socda: have been iyo -ing. for: muddada. since: goorta ay bilaabatay.
 I have been learning English for two years. | Laba sano ayaan Ingiriisi baranayay.
 She has been waiting since nine. | Sagaalkii ilaa hadda way sugaysaa.
@@ -1316,6 +1347,7 @@ x I am here since two hours. | I have been here for two hours.
 ? We have ___ waiting for an hour. | been | be | being
 ? He ___ worked here since 2020. | has | have | is
 # If it rains, I will stay
+% B1
 > Wax dhici kara: if iyo present, kadibna will. "will" if agtiisa laguma qoro.
 If it rains, I will stay at home. | Haddii roob da'o, guriga ayaan joogi doonaa.
 If you study, you will pass. | Haddii aad wax akhrido, waad gudbi doontaa.
@@ -1326,6 +1358,7 @@ x If it will rain, I will stay. | If it rains, I will stay.
 ? I will tell him if I ___ him. | see | will see | saw
 ? If she calls, I ___ you. | will tell | told | tell you
 # If I had, I would
+% B1
 > Wax aan dhab ahayn ama riyo: if iyo wixii tegay, kadibna would.
 If I had money, I would buy a house. | Haddii aan lacag haysan lahaa, guri ayaan iibsan lahaa.
 If I were you, I would wait. | Haddii aan adiga ahaan lahaa, waan sugi lahaa.
@@ -1336,6 +1369,7 @@ x If I would have money, I would buy it. | If I had money, I would buy it.
 ? What ___ you do if you lost your job? | would | will | do
 ? If he ___ more, he would know the answer. | studied | studies | will study
 # who, which, where
+% B1
 > Laba jumladood ayaa la isku xiraa. who: dad. which ama that: wax. where: meel.
 The man who called is my brother. | Ninka soo wacay waa walaalkay.
 This is the phone that I bought. | Kani waa taleefankii aan iibsaday.
@@ -1346,6 +1380,7 @@ x The man which called is my brother. | The man who called is my brother.
 ? The book ___ you gave me is great. | that | who | where
 ? I know a man ___ speaks six languages. | who | which | what
 # It was built
+% B1
 > Marka waxa la sameeyay ka muhiimsan yahay qofka sameeyay: am, is, are, was ama were, kadibna qaybta saddexaad.
 This house was built in 1960. | Gurigan waxaa la dhisay 1960.
 English is spoken in many countries. | Ingiriisiga waddamo badan ayaa lagaga hadlaa.
@@ -1355,6 +1390,326 @@ x The house built in 1960. | The house was built in 1960.
 ? This bridge was ___ in 1990. | built | build | building
 ? Rice ___ eaten all over the world. | is | are | has
 ? The thieves were ___ by the police. | caught | catch | catching
+# He said that he was tired
+% B1
+> Marka aad qof hadalkiisa sheegayso, falku tallaabo ayuu dib u noqdaa: am wuxuu noqdaa was, do wuxuu noqdaa did, will wuxuu noqdaa would.
+"I am tired." He said that he was tired. | "Waan daallanahay." Wuxuu yiri waan daallanahay.
+She told me that she lived in Garowe. | Waxay ii sheegtay inay Garoowe ku nooshahay.
+They said they would come. | Waxay yiraahdeen way iman doonaan.
+x He said me he was tired. | He told me he was tired.
+? She said that she ___ busy. | was | is | be
+? He told me he ___ call later. | would | will | can
+? Ali ___ that he was hungry. | said | told | spoke
+? They said they ___ the film already. | had seen | have see | seeing
+# isn't it? don't you?
+% B1
+> Su'aal yar oo jumladda dhammaadkeeda ku jirta, sida "miyaanay ahayn?". Jumlad haa ah: su'aal diidmo ah. Jumlad diidmo ah: su'aal haa ah.
+It's hot today, isn't it? | Maanta waa kulushahay, miyaanay ahayn?
+You speak Arabic, don't you? | Carabi ayaad ku hadashaa, miyaanay ahayn?
+She can't drive, can she? | Baabuur ma wadi karto, saw maaha?
+x You are Somali, isn't it? | You are Somali, aren't you?
+? You live here, ___ you? | don't | aren't | isn't
+? She is your sister, ___ she? | isn't | doesn't | is
+? They didn't come, ___ they? | did | didn't | do
+? We can wait, ___ we? | can't | don't | aren't
+# So do I, neither do I
+% B1
+> Aniguna sidaas oo kale: so, kadib falka caawiyaha, kadib qofka. Diidmada: neither.
+"I like tea." "So do I." | "Shaaha waan jeclahay." "Aniguna sidoo kale."
+"I'm tired." "So am I." | "Waan daallanahay." "Aniguna sidoo kale."
+"I don't smoke." "Neither do I." | "Sigaar ma cabbo." "Aniguna ma cabbo."
+x So I do. | So do I.
+? "I am hungry." "So ___ I." | am | do | is
+? "I don't eat pork." "___ do I." | Neither | So | Either
+? "She works hard." "So ___ he." | does | is | do
+? "I went to the wedding." "So ___ I." | did | do | was
+# I had already eaten
+% B2
+> Laba wax oo tegay: kii hore dhacay had iyo qaybta saddexaad ayuu qaataa.
+When I arrived, the bus had left. | Markaan imid, basku wuu sii baxay.
+She was sad because she had lost her ring. | Way murugaysnayd sababtoo ah faraantigeedii ayaa ka lumay.
+I had never seen the sea before that day. | Maalintaas ka hor weligay badda ma arag.
+x When I arrived, the bus has left. | When I arrived, the bus had left.
+? He couldn't get in because he ___ his key. | had lost | has lost | loses
+? By the time we came, they ___ finished. | had | have | were
+? She ___ never flown before that trip. | had | has | was
+? After he had ___ his work, he went home. | done | did | do
+# I will be working, I will have finished
+% B2
+> will be iyo -ing: wax socon doona waqti cayiman. will have iyo qaybta saddexaad: wax dhammaan doona waqti ka hor.
+This time tomorrow, I will be flying to Nairobi. | Berri waqtigan oo kale, Nayroobi ayaan u duulayaa.
+By Friday, I will have finished the report. | Jimcaha ka hor, warbixinta waan dhammayn doonaa.
+Will you be using the car tonight? | Caawa baabuurka ma isticmaali doontaa?
+x By Friday, I will finished it. | By Friday, I will have finished it.
+? At ten tomorrow, I will be ___ an exam. | taking | take | taken
+? By next year, they will have ___ the bridge. | built | build | building
+? Don't call at nine. We will ___ having dinner. | be | have | been
+? By the end of the month, I will ___ saved enough. | have | be | had
+# The passive in every time
+% B2
+> Waqtiga waxaa sheegaya be, falka kalena mar walba waa qaybta saddexaad: is built, is being built, was built, has been built, will be built.
+The road is being repaired. | Jidka waa la hagaajinayaa.
+Three schools have been opened this year. | Sannadkan saddex dugsi ayaa la furay.
+The results will be announced tomorrow. | Natiijada berri ayaa la shaacin doonaa.
+This medicine must be kept in the fridge. | Daawadan waa in qaboojiyaha lagu hayo.
+x The road is repairing. | The road is being repaired.
+? My car is ___ repaired at the moment. | being | been | be
+? The letter has ___ sent. | been | being | be
+? The new hospital will ___ opened in May. | be | been | being
+? These forms must be ___ today. | signed | sign | signing
+# If I had known
+% B2
+> Wax tegay oo aan la beddeli karin: if iyo had, kadibna would have.
+If I had known, I would have helped you. | Haddii aan ogaan lahaa, waan ku caawin lahaa.
+If we had left earlier, we wouldn't have missed the bus. | Haddii aan hore u bixi lahayn, baska kama haraynin.
+What would you have done? | Adigu maxaad samayn lahayd?
+x If I would have known, I would have helped. | If I had known, I would have helped.
+? If she ___ studied, she would have passed. | had | has | would have
+? If you had asked me, I would ___ told you. | have | had | has
+? I would have come if you ___ me. | had invited | have invited | would invite
+? If it hadn't rained, we would have ___ outside. | eaten | ate | eat
+# must have, might have, can't have
+% B2
+> Malaha wixii tegay. must have: waan hubaa. might have: laga yaabaa. can't have: suurtagal ma aha.
+The lights are off. They must have gone out. | Nalalku waa damsan yihiin. Waa inay baxeen.
+She might have missed the train. | Waxaa laga yaabaa inay tareenka ka hartay.
+He can't have stolen it. He was with me. | Ma xadi karin. Aniga ayuu ila joogay.
+You should have told me. | Waa inaad ii sheegi lahayd.
+x He must has forgotten. | He must have forgotten.
+? The ground is wet. It must ___ rained. | have | has | had
+? She isn't here. She might have ___ home. | gone | went | go
+? He ___ have seen me. He was in Kenya! | can't | must | should
+? I'm sorry. I ___ have called you. | should | must | can't
+# He asked me where I lived
+% B2
+> Su'aal la soo sheegay: kala horraynta waa sida jumlad caadi ah, do lama isticmaalo. Haa ama maya: if. Amar: to.
+He asked me where I lived. | Wuxuu i weydiiyay meesha aan ku noolahay.
+She asked if I was married. | Waxay i weydiisay inaan guursaday iyo in kale.
+The doctor told him to rest. | Dhakhtarku wuxuu u sheegay inuu nasto.
+x He asked me where did I live. | He asked me where I lived.
+? She asked me what my name ___. | was | is it | did
+? He asked ___ I could drive. | if | that | do
+? They asked us where we ___ from. | were | did | are we
+? The teacher told us ___ quiet. | to be | be | being
+# I wish I had
+% B2
+> wish waa riyo. Hadda: falka wixii tegay. Wixii tegay: had iyo qaybta saddexaad.
+I wish I had more time. | Waxaan jeclaan lahaa inaan waqti badan haysto.
+I wish I could speak French. | Waxaan jeclaan lahaa inaan Faransiis ku hadli karo.
+I wish I had listened to my father. | Waxaan jeclaan lahaa inaan aabbahay dhegeysan lahaa.
+x I wish I have more time. | I wish I had more time.
+? I wish I ___ taller. | were | am | will be
+? She wishes she ___ drive. | could | can | will
+? I wish I ___ told him yesterday. | hadn't | haven't | didn't
+? He wishes he ___ more money. | had | has | have
+# although, despite, however
+% B2
+> although jumlad ayaa ka dambaysa. despite magac ama -ing ayaa ka dambeeya. however jumlad cusub ayuu bilaabaa.
+Although it was raining, they played. | In kasta oo roob da'ayay, way ciyaareen.
+Despite the rain, they played. | Iyadoo roob da'ayo ayay haddana ciyaareen.
+It was raining. However, they played. | Roob ayaa da'ayay. Hase yeeshee, way ciyaareen.
+x Despite it was raining, they played. | Despite the rain, they played.
+? ___ the traffic, we arrived on time. | Despite | Although | However
+? ___ he is young, he is very wise. | Although | Despite | However
+? The car is old. ___, it runs well. | However | Although | Despite
+? Despite ___ tired, she finished the work. | being | she was | was
+# I had my hair cut
+% B2
+> Adigu ma samayn, qof kale ayaa kuu sameeyay: have, shayga, qaybta saddexaad.
+I had my hair cut yesterday. | Shalay timaha ayaa la ii jaray.
+We are having the house painted. | Guriga ayaa la noo rinjiyeynayaa.
+Where did you have your phone repaired? | Taleefanka xaggee laguugu hagaajiyay?
+x I cut my hair at the barber. | I had my hair cut at the barber's.
+? I need to have my car ___. | washed | wash | washing
+? She ___ her dress made by a tailor. | had | did | was
+? We are having a new kitchen ___. | built | build | building
+? Did you ___ your eyes tested? | have | had | do
+# used to do, used to doing
+% B2
+> used to do: caado hore oo dhammaatay. be used to doing: waan la qabsaday. get used to doing: waan la qabsanayaa.
+I used to work at night. | Habeenkii ayaan shaqayn jiray.
+I am used to working at night. | Shaqada habeenkii waan la qabsaday.
+You will get used to the cold. | Qabowga waad la qabsan doontaa.
+x I am used to wake up early. | I am used to waking up early.
+? He is used to ___ long hours. | working | work | worked
+? She ___ to live in Dubai, but she moved. | used | is used | gets used
+? I can't get used to ___ on the left. | driving | drive | drove
+? They ___ used to the noise. They don't hear it. | are | do | have
+# Never have I seen
+% C1
+> Marka jumladdu ku bilaabato never, rarely, not only, only then, kala horrayntu waxay u noqotaa sidii su'aal. Hadalka xoog iyo sharaf ayay u yeeshaa.
+Never have I seen such a beautiful place. | Weligay meel sidan u qurux badan ma arag.
+Rarely does he make a mistake. | Marar dhif ah ayuu qaldamaa.
+Only then did I understand. | Markaas oo keliya ayaan fahmay.
+Under no circumstances should you sign it. | Xaalad kasta ha ahaatee waa inaadan saxiixin.
+x Never I have seen this. | Never have I seen this.
+? Rarely ___ such kindness. | do we see | we see | we do see
+? Never ___ I felt so proud. | have | did | had been
+? Only later ___ she realise the truth. | did | does she | was
+? Not once ___ he say sorry. | did | was | he did
+# What I need is sleep
+% C1
+> Hal qayb ayaad xoogga saaraysaa. It was ... who ama that. What ... is.
+It was Ali who broke the window. | Cali ayaa daaqadda jabiyay.
+What I need is a long sleep. | Waxa aan u baahanahay waa hurdo dheer.
+It is in Ramadan that families eat together most. | Ramadaan ayay qoysasku ugu badan wada cunaan.
+x Was Ali who broke it. | It was Ali who broke it.
+? It was my mother ___ taught me to read. | who | which | what
+? ___ I like most is the silence. | What | That | Which
+? It was in 2010 ___ they met. | that | which | who
+? What she wants ___ a quiet life. | is | are | be
+# Having finished the work
+% C1
+> Laba jumladood hal jumlad ayaad ka dhigaysaa marka qofku isku mid yahay. Firfircoon: -ing. La sameeyay: qaybta saddexaad. Hore u dhacay: having.
+Having finished her work, she went home. | Markii ay shaqadeedii dhammaysay, guriga ayay aadday.
+Walking to school, he met an old friend. | Isagoo dugsiga u socda, saaxiib hore ayuu la kulmay.
+Built in 1920, the mosque is still in use. | Masjidka oo la dhisay 1920, weli waa la isticmaalaa.
+x Walking to school, a car hit him. | Walking to school, he was hit by a car.
+? ___ the letter, she began to cry. | Having read | Have read | Read having
+? ___ in simple English, the book is easy to follow. | Written | Writing | Wrote
+? Not ___ the answer, he stayed silent. | knowing | known | knew
+? Having ___ all day, we were exhausted. | walked | walk | walking
+# If I had studied, I would be a doctor
+% C1
+> Wixii tegay iyo natiijadooda hadda isku dar: if iyo had, kadibna would iyo falka asalka ah.
+If I had studied medicine, I would be a doctor now. | Haddii aan caafimaad baran lahaa, hadda dhakhtar ayaan ahaan lahaa.
+If she weren't so shy, she would have spoken. | Haddii aanay sidaas u xishood badnayn, way hadli lahayd.
+If we had bought that land, we would be rich today. | Haddii aan dhulkaas iibsan lahayn, maanta taajiriin ayaan ahaan lahayn.
+x If I had studied, I would have been a doctor now. | If I had studied, I would be a doctor now.
+? If he had taken the job, he ___ in London now. | would be | would have been | will be
+? If I ___ afraid of flying, I would have come. | weren't | hadn't | am not
+? If you had slept, you ___ be so tired now. | wouldn't | won't | hadn't
+? If they ___ the money, they wouldn't be poor today. | had saved | saved have | would save
+# Should you need help
+% C1
+> Hadal rasmi ah: if waa la tuuraa, had, should ama were ayaana jumladda hor yimaada.
+Should you need help, please call this number. | Haddii aad caawimo u baahato, fadlan lambarkan wac.
+Had I known, I would have come. | Haddii aan ogaan lahaa, waan iman lahaa.
+Were he to resign, the company would suffer. | Haddii uu is casilo, shirkaddu way dhibtoon lahayd.
+x Should you will need help, call us. | Should you need help, call us.
+? ___ you have any questions, contact us. | Should | Would | If should
+? ___ I seen him, I would have told him. | Had | Have | If
+? ___ they to agree, we could start at once. | Were | Are | Would
+? Had she ___ earlier, she would have got a seat. | arrived | arrive | arriving
+# He is said to be rich
+% C1
+> Marka aadan hubin, ama hadalka jilcinayso: it seems that, is said to, is thought to, tends to, is likely to.
+He is said to be very rich. | Waxaa la yiraahdaa aad ayuu taajir u yahay.
+The attack is thought to have been planned. | Waxaa la rumaysan yahay in weerarka la qorsheeyay.
+Prices are likely to rise. | Waxay u badan tahay in qiimuhu kordho.
+It would seem that we were wrong. | Waxay u muuqataa inaan qaldannayn.
+x It is said him to be rich. | He is said to be rich.
+? She is ___ to speak seven languages. | said | told | saying
+? Food prices ___ to rise before Ramadan. | tend | tending | are tend
+? The city is believed to ___ been founded by traders. | have | has | be
+? It is ___ that the talks will fail. | likely | probable to | likely to
+# would rather, had better
+% C1
+> would rather: waan doorbidaa. had better: waxaa kuu fiican, haddii kale dhib ayaa jira. be supposed to: waa lagaa filayaa.
+I would rather stay at home tonight. | Caawa waxaan doorbidaa inaan guriga joogo.
+I'd rather you didn't tell him. | Waxaan jeclaan lahaa inaadan u sheegin.
+You had better see a doctor. | Waxaa kuu fiican inaad dhakhtar aragto.
+You were supposed to be here at nine. | Sagaalka ayaa lagaa filayay inaad halkan joogto.
+x You had better to go. | You had better go.
+? I would rather ___ than drive. | walk | to walk | walking
+? We had better ___ now or we'll be late. | leave | to leave | left
+? I'd rather you ___ smoke in here. | didn't | don't | not
+? He is ___ to finish it by Monday. | supposed | suppose | supposing
+# whose, whom, of which
+% C1
+> whose: kan uu wax leeyahay. whom: qofka wax lagu sameeyay, inta badan horyaale kadib. Jumlad dheeraad ah hakad ayaa laga gooyaa, that-na lama isticmaalo.
+The woman whose son won is our neighbor. | Haweeneyda wiilkeedu guulaystay waa deriskayaga.
+The man to whom I spoke was polite. | Ninka aan la hadlay edeb ayuu lahaa.
+My brother, who lives in Oslo, is visiting. | Walaalkay, oo Oslo deggan, ayaa noo soo booqanaya.
+He gave me two books, both of which I loved. | Laba buug ayuu i siiyay, labadooduna waan jeclaaday.
+x My brother, that lives in Oslo, is visiting. | My brother, who lives in Oslo, is visiting.
+? That's the girl ___ father is a judge. | whose | who | whom
+? The person with ___ I work is very kind. | whom | who | that
+? I have three sisters, all of ___ are married. | whom | which | who
+? The house, ___ was built in 1950, is for sale. | which | that | whose
+# I suggest that he be told
+% C2
+> suggest, insist, demand, recommend, it is vital that: falka ka dambeeya waa asalka, -s ma qaato. Waa hadal rasmi ah.
+I suggest that he see a lawyer. | Waxaan soo jeedinayaa inuu qareen u tago.
+It is vital that everyone be present. | Waa lama huraan in qof walba goobjoog yahay.
+They demanded that the minister resign. | Waxay dalbadeen inuu wasiirku is casilo.
+If need be, we will wait. | Haddii loo baahdo, waan sugi doonnaa.
+x They demanded that he resigns. | They demanded that he resign.
+? The doctor insisted that she ___ in bed. | stay | stays | stayed
+? It is essential that he ___ informed. | be | is | was
+? They recommended that the law ___ changed. | be | is | being
+? I propose that the meeting ___ postponed. | be | is | will be
+# The arrival of, the decision to
+% C2
+> Qoraalka sare falka iyo tilmaanta magac ayaa laga dhigaa: decide, decision. arrive, arrival. Jumladdu way gaabataa, rasmina way noqotaa.
+The company decided to close, which shocked everyone. | Shirkaddu waxay go'aansatay inay xirto, taas oo qof walba ka naxday.
+The company's decision to close shocked everyone. | Go'aanka shirkadda ee xiritaanka ayaa qof walba ka naxiyay.
+The rapid growth of the city has caused problems. | Koritaanka degdegga ah ee magaaladu dhibaatooyin ayuu keenay.
+There was a sharp increase in prices. | Koror weyn ayaa qiimaha ku yimid.
+x The grow of the city is fast. | The growth of the city is fast.
+? The ___ of the new law took a year. | introduction | introduce | introducing it
+? Her ___ to help surprised us. | refusal | refuse | refused
+? There has been a significant ___ in crime. | reduction | reduce | reduced
+? The ___ of the bridge will begin in May. | construction | construct | constructed
+# I hope so, if not
+% C2
+> Waxa la fahmi karo lama soo celiyo: so, not, do so, one, to. Hadalku wuu fududaadaa, si dabiici ahna wuu u dhacaa.
+"Will it rain?" "I hope not." | "Roob ma da'i doonaa?" "Waxaan rajaynayaa in aanu di'in."
+He asked me to leave, and I did so. | Wuxuu iga codsaday inaan baxo, waana sameeyay.
+She can come if she wants to. | Way iman kartaa haddii ay rabto.
+Some agreed, others did not. | Qaar way ogolaadeen, qaar kalena may ogolaan.
+x I hope that it so. | I hope so.
+? "Is he ill?" "I'm afraid ___." | so | it | that
+? "Are they coming?" "I think ___." | not so | so | it
+? You may leave whenever you wish ___. | to | it | so
+? I need a pen. Do you have ___? | one | it | so
+# notwithstanding, thereby, hence
+% C2
+> Isku xireyaal rasmi ah. notwithstanding: in kasta oo. thereby: sidaas darteed, -ing ayaa ka dambeeya. hence: markaa. albeit: in kasta oo yar. whereas: halka.
+Notwithstanding the risks, they went ahead. | In kasta oo khatar jirtay, way sii wadeen.
+He sold the land, thereby losing his only income. | Dhulkii wuu iibiyay, sidaasna dakhligiisii keliya ku waayay.
+The road was closed; hence the delay. | Jidku wuu xirnaa; markaa dib u dhacu halkaas ayuu ka yimid.
+She made progress, albeit slowly. | Horumar ayay samaysay, in kasta oo uu gaabis ahaa.
+x Notwithstanding it was risky, they went. | Notwithstanding the risk, they went.
+? He resigned, ___ ending the dispute. | thereby | hence | albeit
+? The result was positive, ___ modest. | albeit | hence | thereby
+? The north is dry, ___ the south is green. | whereas | hence | thereby
+? ___ his age, he climbed the mountain. | Notwithstanding | Whereas | Hence
+# No sooner had I sat down
+% C2
+> Laba wax oo isku xigay: no sooner ... than, hardly ... when, scarcely ... when. Not only ... but also: labadaba. Qaybta hore sidii su'aal ayay u kala horraysaa.
+No sooner had I sat down than the phone rang. | Markaan fariistay isla markiiba taleefanku wuu dhacay.
+Hardly had he left when it began to rain. | Isagoo aan weli fogaan ayuu roobku bilaabmay.
+Not only did she win, but she also broke the record. | Guul oo keliya ma keenin, rikoorkana way jebisay.
+x No sooner I had sat down when it rang. | No sooner had I sat down than it rang.
+? No sooner had we arrived ___ the lights went out. | than | when | then
+? Hardly ___ the speech begun when he fainted. | had | has | did
+? Not only ___ he lie, but he also stole. | did | has | was
+? Scarcely had I closed my eyes ___ I heard a scream. | when | than | that
+# So great was the damage
+% C2
+> Xoojin: waxa muhiimka ah jumladda ayaa lagu bilaabaa, falkuna qofka ayuu ka hor maraa.
+So great was the damage that the town was abandoned. | Burburku aad ayuu u weynaa, ilaa magaaladii laga tagay.
+Such was his anger that nobody dared to speak. | Cadhadiisu sidaas ayay u weynayd, cidna kuma dhicin inay hadasho.
+Gone are the days when letters took a month. | Waa laga gudbay waagii warqaduhu bil qaadan jireen.
+Try as he might, he could not move the stone. | Intuu doono ha isku dayee, dhagaxa ma dhaqaajin karin.
+x So great the damage was that they left. | So great was the damage that they left.
+? ___ was the heat that the road melted. | Such | So | What
+? So loud ___ the noise that I woke up. | was | it was | did
+? Gone ___ the days of cheap fuel. | are | is | were they
+? Try as I ___, I can't remember his name. | might | would | do it
+# utterly, highly, deeply
+% C2
+> Ereyada qaar way is raacaan, kuwa kalena qalad ma aha laakiin dabiici ma aha: highly unlikely, deeply concerned, utterly exhausted, bitterly cold.
+It is highly unlikely that he will agree. | Aad ayay u adag tahay inuu ogolaado.
+We are deeply concerned about the drought. | Abaarta si qoto dheer ayaan uga walaacsannahay.
+After the journey, I was utterly exhausted. | Safarka kadib, gabi ahaanba waan daallanaa.
+She made a strong case, not a powerful one. | Dood xooggan ayay keentay: strong case ayaa la yiraahdaa.
+x It is deeply unlikely. | It is highly unlikely.
+? It was ___ cold in the mountains. | bitterly | highly | deeply
+? She is a ___ respected judge. | highly | heavily | strongly
+? I ___ regret what I said. | deeply | highly | heavily
+? The plan was ___ ridiculous. | utterly | highly | bitterly
 @verbs
 be, was, been | ahow
 have, had, had | haysasho
@@ -1583,6 +1938,7 @@ A Your gate is number five. Boarding starts at ten. | Albaabkaagu waa lambar sha
 B Thank you. Where is the gate? | Mahadsanid. Albaabku waa xaggee?
 @stories
 # Hodan's morning | Subaxda Hodan
+% A1
 Hodan wakes up at five o'clock every morning. | Hodan subax walba shanta ayay toostaa.
 She prays and then makes tea for her family. | Way tukataa, kadibna qoyskeeda shaah ayay u karisaa.
 Her two sons go to school at seven. | Labadeeda wiil toddobada ayay dugsiga aadaan.
@@ -1595,6 +1951,7 @@ She is tired, but she is happy. | Way daallan tahay, laakiin way faraxsan tahay.
 ? How does she go to work? | On foot | By bus | By car
 ? When does she go home? | At two | At seven | At five
 # The lost phone | Taleefankii lumay
+% A2
 Last Monday, Ahmed lost his phone on the bus. | Isniintii hore, Axmed baska ayuu taleefankiisa ku lumiyay.
 He looked in his bag and in his pockets. | Boorsadiisa iyo jeebabkiisa ayuu ka raadiyay.
 It was not there. | Kuma jirin.
@@ -1609,6 +1966,7 @@ He wanted to give her money, but she said no. | Wuxuu rabay inuu lacag siiyo, la
 ? Who found it? | An old woman | His friend | The driver
 ? What did the woman want? | That he helps someone else | Money | A new phone
 # The farmer and the rain | Beeralaydii iyo roobka
+% A2
 Yusuf is a farmer near the Shabelle river. | Yuusuf waa beeraley ku dhow webiga Shabeelle.
 He grows maize and bananas. | Galley iyo muus ayuu beeraa.
 Last year it did not rain for five months. | Sannadkii hore shan bilood roob ma di'in.
@@ -1621,45 +1979,8 @@ This year their fields are green again. | Sannadkan beerahoodu mar kale waa caga
 ? What does Yusuf grow? | Maize and bananas | Rice | Tomatoes
 ? What was the problem? | There was no rain. | There was too much water. | He was sick.
 ? What did they do? | They dug a canal. | They moved to the city. | They sold the land.
-# A new city | Magaalo cusub
-Amina moved to London three years ago. | Aamina saddex sano ka hor ayay London u guurtay.
-At first, everything was difficult. | Marka hore wax walba way adkaayeen.
-People spoke too fast, and the weather was cold. | Dadku aad ayay u dhakhso hadli jireen, cimiladuna qabow ayay ahayd.
-She was afraid to speak because of her mistakes. | Way ka baqan jirtay inay hadasho qaladaadkeeda awgood.
-Then she met Sarah, a woman in her building. | Kadib waxay la kulantay Sarah, haweeney dhismaheeda deggan.
-Every Saturday they drank tea and talked for an hour. | Sabti walba shaah ayay cabbi jireen, saacadna way sheekaysan jireen.
-Sarah never laughed at her English. | Sarah weligeed Ingiriisigeeda kuma qoslin.
-After a year, Amina got a job in a hospital. | Sannad kadib, Aamina isbitaal ayay shaqo ka heshay.
-Now she helps other people who are new in the city. | Hadda waxay caawisaa dadka kale ee magaalada ku cusub.
-? Why was Amina afraid to speak? | Because of her mistakes | Because of the cold | Because of Sarah
-? How often did they meet? | Once a week | Every day | Once a year
-? Where does she work now? | In a hospital | In a school | In a shop
-# The honest boy | Wiilkii daacadda ahaa
-Ali was ten years old and sold water at the bus station. | Cali toban jir ayuu ahaa, biyona istaagga baska ayuu ku iibin jiray.
-One day, a man bought a bottle and gave him a note. | Maalin, nin ayaa dhalo iibsaday oo warqad lacag ah siiyay.
-The man left quickly, and Ali looked at the money. | Ninkii dhakhso ayuu u tagay, Calina lacagta ayuu eegay.
-It was one hundred dollars, not one dollar. | Waxay ahayd boqol doollar, ee ma ahayn hal doollar.
-Ali ran after the bus and shouted. | Cali baska ayuu ka daba orday, wuuna qayliyay.
-The driver stopped, and the man got off. | Darawalkii wuu istaagay, ninkiina wuu degay.
-"You gave me too much," said Ali. | "Wax badan ayaad i siisay," ayuu yiri Cali.
-The man could not believe it. | Ninkii wuu rumaysan waayay.
-He paid for Ali's school for the next five years. | Wuxuu bixiyay lacagtii dugsiga Cali shanta sano ee xigay.
-? What did Ali sell? | Water | Newspapers | Fruit
-? How much did the man give him? | One hundred dollars | One dollar | Ten dollars
-? What did the man do for Ali? | He paid for his school. | He gave him a job. | He bought him a bus.
-# Learning a language | Barashada luqad
-Many people say that they are too old to learn. | Dad badan waxay yiraahdaan waan ka weynahay waxbarasho.
-This is not true. | Run ma aha.
-You can learn a language at any age. | Da' kasta luqad ayaad ku baran kartaa.
-The secret is not a good school or an expensive book. | Sirtu ma aha dugsi fiican ama buug qaali ah.
-The secret is to use the language every day. | Sirtu waa inaad luqadda maalin walba isticmaasho.
-Fifteen minutes a day is better than two hours on Friday. | Shan iyo toban daqiiqo maalintii ayaa ka fiican laba saacadood oo Jimcaha ah.
-Listen, repeat, and speak without fear. | Dhegeyso, ku celi, oo cabsi la'aan ku hadal.
-When you make a mistake, smile and try again. | Marka aad qaldanto, dhoollacaddee oo mar kale isku day.
-? What is the secret? | To use the language every day | To go to a good school | To buy books
-? What is better? | A little every day | A lot once a week | Only reading
-? What should you do after a mistake? | Try again | Stop speaking | Ask for money
 # At the clinic | Rugta caafimaadka
+% A2
 Fatima's son had a fever, so she took him to the clinic. | Faadumo wiilkeedu qandho ayuu qabay, markaa rugta caafimaadka ayay geysay.
 They waited for an hour because the clinic was full. | Saacad ayay sugeen, sababtoo ah rugtu way buuxday.
 The doctor asked, "When did it start?" | Dhakhtarku wuxuu weydiiyay, "Goorma ayay bilaabatay?"
@@ -1672,7 +1993,36 @@ After three days, the boy was playing outside again. | Saddex maalmood kadib, wi
 ? Why did they wait? | The clinic was full. | The doctor was late. | It was closed.
 ? What was the problem? | His ear | His stomach | His leg
 ? How long must he take the medicine? | Seven days | Three days | Two days
+# The honest boy | Wiilkii daacadda ahaa
+% B1
+Ali was ten years old and sold water at the bus station. | Cali toban jir ayuu ahaa, biyona istaagga baska ayuu ku iibin jiray.
+One day, a man bought a bottle and gave him a note. | Maalin, nin ayaa dhalo iibsaday oo warqad lacag ah siiyay.
+The man left quickly, and Ali looked at the money. | Ninkii dhakhso ayuu u tagay, Calina lacagta ayuu eegay.
+It was one hundred dollars, not one dollar. | Waxay ahayd boqol doollar, ee ma ahayn hal doollar.
+Ali ran after the bus and shouted. | Cali baska ayuu ka daba orday, wuuna qayliyay.
+The driver stopped, and the man got off. | Darawalkii wuu istaagay, ninkiina wuu degay.
+"You gave me too much," said Ali. | "Wax badan ayaad i siisay," ayuu yiri Cali.
+The man could not believe it. | Ninkii wuu rumaysan waayay.
+He paid for Ali's school for the next five years. | Wuxuu bixiyay lacagtii dugsiga Cali shanta sano ee xigay.
+? What did Ali sell? | Water | Newspapers | Fruit
+? How much did the man give him? | One hundred dollars | One dollar | Ten dollars
+? What did the man do for Ali? | He paid for his school. | He gave him a job. | He bought him a bus.
+# A new city | Magaalo cusub
+% B1
+Amina moved to London three years ago. | Aamina saddex sano ka hor ayay London u guurtay.
+At first, everything was difficult. | Marka hore wax walba way adkaayeen.
+People spoke too fast, and the weather was cold. | Dadku aad ayay u dhakhso hadli jireen, cimiladuna qabow ayay ahayd.
+She was afraid to speak because of her mistakes. | Way ka baqan jirtay inay hadasho qaladaadkeeda awgood.
+Then she met Sarah, a woman in her building. | Kadib waxay la kulantay Sarah, haweeney dhismaheeda deggan.
+Every Saturday they drank tea and talked for an hour. | Sabti walba shaah ayay cabbi jireen, saacadna way sheekaysan jireen.
+Sarah never laughed at her English. | Sarah weligeed Ingiriisigeeda kuma qoslin.
+After a year, Amina got a job in a hospital. | Sannad kadib, Aamina isbitaal ayay shaqo ka heshay.
+Now she helps other people who are new in the city. | Hadda waxay caawisaa dadka kale ee magaalada ku cusub.
+? Why was Amina afraid to speak? | Because of her mistakes | Because of the cold | Because of Sarah
+? How often did they meet? | Once a week | Every day | Once a year
+? Where does she work now? | In a hospital | In a school | In a shop
 # The small business | Ganacsigii yaraa
+% B1
 Khadija had only fifty dollars and a good idea. | Khadiija waxay haysatay konton doollar iyo fikrad fiican oo keliya.
 She bought flour, oil and sugar, and made sweets at home. | Bur, saliid iyo sonkor ayay iibsatay, xalwona guriga ayay ku samaysay.
 Her first customers were her neighbors. | Macaamiisheedii ugu horreeyay waxay ahaayeen deriskeeda.
@@ -1685,3 +2035,55 @@ Today she has her own bakery and eight workers. | Maanta waxay leedahay foorno u
 ? How much money did she have at the start? | Fifty dollars | Eight dollars | Two hundred dollars
 ? Who were her first customers? | Her neighbors | Three shops | Her workers
 ? What is her advice? | Start small, but start today. | Wait for more money. | Work alone.
+# Learning a language | Barashada luqad
+% B1
+Many people say that they are too old to learn. | Dad badan waxay yiraahdaan waan ka weynahay waxbarasho.
+This is not true. | Run ma aha.
+You can learn a language at any age. | Da' kasta luqad ayaad ku baran kartaa.
+The secret is not a good school or an expensive book. | Sirtu ma aha dugsi fiican ama buug qaali ah.
+The secret is to use the language every day. | Sirtu waa inaad luqadda maalin walba isticmaasho.
+Fifteen minutes a day is better than two hours on Friday. | Shan iyo toban daqiiqo maalintii ayaa ka fiican laba saacadood oo Jimcaha ah.
+Listen, repeat, and speak without fear. | Dhegeyso, ku celi, oo cabsi la'aan ku hadal.
+When you make a mistake, smile and try again. | Marka aad qaldanto, dhoollacaddee oo mar kale isku day.
+? What is the secret? | To use the language every day | To go to a good school | To buy books
+? What is better? | A little every day | A lot once a week | Only reading
+? What should you do after a mistake? | Try again | Stop speaking | Ask for money
+# The teacher who came back | Macallinkii soo noqday
+% B2
+Dr Nuur had been living in Canada for twenty years when his mother fell ill. | Dr Nuur labaatan sano ayuu Kanada ku noolaa markii hooyadii xanuunsatay.
+He flew home, expecting to stay for two weeks. | Guriga ayuu u duulay, isagoo filaya inuu laba toddobaad joogo.
+While he was visiting his old school, he noticed that there was no science teacher. | Intuu dugsigiisii hore booqanayay, wuxuu arkay inaan macallin saynis jirin.
+The pupils had been given books, but nobody could explain them. | Ardayda buugaag waa la siiyay, laakiin cidna uma sharxi karin.
+He offered to teach one lesson, and the classroom was soon full. | Wuxuu u bandhigay inuu hal cashar dhigo, fasalkiina dhakhso ayuu u buuxsamay.
+If he had gone back to Canada that week, his life would have been easier. | Haddii uu toddobaadkaas Kanada ku noqon lahaa, noloshiisu way fududaan lahayd.
+Instead, he called his employer and resigned. | Taas beddelkeeda, shaqadiisii ayuu wacay oo iska casilay.
+Ten years later, four of his former pupils are studying medicine. | Toban sano kadib, afar ka mid ah ardaydiisii hore caafimaad ayay bartaan.
+"I have earned less money," he says, "but I have never been richer." | "Lacag yar ayaan kasbaday," ayuu yiraahdaa, "laakiin weligay kama taajirsanayn."
+? Why did he fly home? | His mother was ill. | He had lost his job. | The school had invited him.
+? What was the problem at the school? | Nobody could teach science. | There were no books. | There were no pupils.
+? What does he mean by "richer"? | His life has more value. | He has more money. | He bought land.
+# The price of water | Qiimaha biyaha
+% C1
+Rarely has a resource been so abundant in one season and so scarce in the next. | Marar dhif ah ayaa kheyraad xilli u badnaa, xilliga xigana sidan u yaraa.
+In many dry regions, it is women and children who carry the burden of finding water. | Gobollo badan oo qalalan, haweenka iyo carruurta ayaa culayska biyo doonka qaada.
+Having walked for hours, they are often left with no time for school or paid work. | Iyagoo saacado lugeeyay, inta badan waqti dugsi ama shaqo lacag leh uma haraan.
+What is needed, experts argue, is not only more wells but better management. | Waxa loo baahan yahay, khubaradu waxay leeyihiin, ceelal badan oo keliya ma aha ee waa maamul fiican.
+Wells that were built without consulting the local people are said to fail twice as often. | Ceelasha la dhisay iyadoon dadka deegaanka lala tashan waxaa la yiraahdaa laba jibbaar ayay u fashilmaan.
+Were communities to own and repair them, the results would be very different. | Haddii bulshadu iska lahaan lahayd oo hagaajin lahayd, natiijadu aad ayay uga duwanaan lahayd.
+Seen in this light, water is as much a question of trust as of money. | Marka sidan loo eego, biyuhu waa arrin kalsooni sida ay lacagtu u tahay oo kale.
+? Who mostly carries the water? | Women and children | Experts | The owners of the wells
+? Why do many wells fail? | Local people were not asked. | They are too deep. | It rains too much.
+? What does the writer suggest? | Communities should own the wells. | Water should cost more. | People should move away.
+# On losing a language | Luqad lumisteeda
+% C2
+Seldom does a language vanish overnight; it is, rather, gradually surrendered. | Luqaddu habeen qura kuma dabar go'do; balse si tartiib ah ayaa looga tanaasulaa.
+First it retreats from the office, then from the school, and finally from the kitchen. | Marka hore xafiiska ayay ka gurataa, kadib dugsiga, ugu dambayntiina jikada.
+No sooner have the children stopped dreaming in it than its songs begin to fade. | Isla marka carruurtu joojiyaan inay ku riyoodaan, heesaheedu waxay bilaabaan inay libdhaan.
+To speak of mere communication is to miss the point. | In laga hadlo xiriir oo keliya waa in ujeeddada la seegay.
+Each language holds a way of dividing the world, a humour, a set of silences. | Luqad kastaa waxay haysaa hab dunida loo qaybiyo, kaftan, iyo aamusnaan u gaar ah.
+Notwithstanding the undeniable usefulness of English, it need not come at the cost of one's own tongue. | In kasta oo faa'iidada Ingiriisiga aan la dafiri karin, qasab ma aha inuu ku yimaado luqaddaada.
+Those who insist that a child be taught only one language underestimate children. | Kuwa ku adkaysta in ilmaha hal luqad oo keliya la baro carruurta ayay dhayalsadaan.
+The mind, unlike a suitcase, does not grow heavier as it is filled. | Maskaxdu, ka duwan boorsada, kuma culayso marka la buuxiyo.
+? How does a language disappear? | Slowly, place by place | In one night | Because of songs
+? What is the writer's view of English? | Useful, but not instead of your own language | Useless | More important than other languages
+? What does the suitcase show? | The mind has room for more. | Travel teaches languages. | Children get tired.
