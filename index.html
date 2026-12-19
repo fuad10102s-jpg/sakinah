@@ -111,16 +111,29 @@
           if (!sw.controller) return;
           sw.controller.postMessage(performance.getEntriesByType('resource').map(function (r) { return r.name; }));
         }
-        // a newer version is on the phone, ready for the next start
-        sw.addEventListener('message', function (e) {
-          if (!e.data || !e.data.ready || e.data.ready === '20261219144457' || document.getElementById('new')) return;
-          var b = document.createElement('button');
+        // a newer version: how far it is, when the user has asked, and when it is ready for the next start
+        var asked;
+        function sign(text, tap) {
+          var b = document.getElementById('new') || document.body.appendChild(document.createElement('button'));
           b.id = 'new';
           b.className = 'float';
-          b.textContent = 'New version ready · Update';
-          b.onclick = function () { location.reload(); }; // it stays until it is tapped
-          document.body.appendChild(b);
+          b.textContent = text;
+          b.onclick = tap;
+        }
+        function ready() {
+          clearInterval(asked);
+          asked = 0;
+          sign('New version ready · Update', function () { location.reload(); }); // it stays until it is tapped
+        }
+        sw.addEventListener('message', function (e) {
+          if (!e.data || e.data.build === '20261219150606' || !e.data.build) return;
+          if (e.data.ready) ready(); else if (asked) sign('New version · ' + Math.min(e.data.part, 99) + '%');
         });
+        window.loadNew = function () {
+          if (!asked) asked = setInterval(send, 10000); // what did not come is asked for again
+          sign('New version · 0%');
+          sw.getRegistration().then(function (r) { return r && r.update(); }).catch(function () {}).then(send);
+        };
         sw.addEventListener('controllerchange', send); // first visit, or a new version has taken over
         sw.register('sakinah_sw.js').then(send).catch(function () {});
         setTimeout(send, 10000); // the letters load after the first frame
@@ -379,8 +392,8 @@
     window.fresh = {
       ask: function (done) {
         fetch('sakinah_sw.js?now=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (t) {
-          var newer = t.indexOf('20261219144457') < 0;
-          if (newer && navigator.serviceWorker) navigator.serviceWorker.getRegistration().then(function (r) { if (r) r.update(); });
+          var newer = t.indexOf('20261219150606') < 0;
+          if (newer && window.loadNew) window.loadNew();
           done(newer);
         }, function () { done(false); });
       }
@@ -529,7 +542,7 @@ addEventListener("message", eventListener);
     if (!window._flutter) {
   window._flutter = {};
 }
-_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.6db41c38.js"},{}],"assetManifest":"AssetManifest.bin.60c93e90.json","fontManifest":"FontManifest.574c7893.json","extraAssets":{"NOTICES":"NOTICES.8154901c","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.1f657b18.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.574c7893.json","AssetManifest.bin":"AssetManifest.50d73a6b.bin"}};
+_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.024c447d.js"},{}],"assetManifest":"AssetManifest.bin.60c93e90.json","fontManifest":"FontManifest.574c7893.json","extraAssets":{"NOTICES":"NOTICES.8154901c","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.1f657b18.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.574c7893.json","AssetManifest.bin":"AssetManifest.50d73a6b.bin"}};
 
     // No serviceWorkerSettings: Flutter's own worker would fight with sakinah_sw.js and delay the start by up to 4 s.
     _flutter.loader.load();
