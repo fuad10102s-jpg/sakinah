@@ -126,7 +126,7 @@
           sign('New version ready · Update', function () { location.reload(); }); // it stays until it is tapped
         }
         sw.addEventListener('message', function (e) {
-          if (!e.data || e.data.build === '20261221090414' || !e.data.build) return;
+          if (!e.data || e.data.build === '20261221095001' || !e.data.build) return;
           if (e.data.ready) ready(); else if (asked) sign('New version · ' + Math.min(e.data.part, 99) + '%');
         });
         window.loadNew = function () {
@@ -290,6 +290,48 @@
         heard: function () { if (ear) ear.stop(); }
       };
     })();
+    // the recitation of the Quran that is kept here, ayah by ayah (lib/qibla_web.dart)
+    window.quran = (function () {
+      var last;
+      function store(reciter) { return caches.open('quran-' + reciter); }
+      function at(name) { return new URL('quran/' + name + '.mp3', document.baseURI).href; }
+      function split(path) { return path.split('/'); }
+      return {
+        find: function (path, done) {
+          if (!window.caches) return done('');
+          var p = split(path);
+          store(p[0]).then(function (s) { return s.match(at(p[1])); }).then(function (r) { return r && r.blob(); }).then(function (b) {
+            if (!b) return done('');
+            if (last) URL.revokeObjectURL(last);
+            last = URL.createObjectURL(new Blob([b], { type: 'audio/mpeg' }));
+            done(last);
+          }).catch(function () { done(''); });
+        },
+        list: function (reciter, done) {
+          if (!window.caches) return done('');
+          store(reciter).then(function (s) { return s.keys(); }).then(function (keys) {
+            done(keys.map(function (k) { return k.url.split('/').pop().replace('.mp3', ''); }).join(' '));
+          }).catch(function () { done(''); });
+        },
+        keep: function (path, url, done) {
+          if (!window.caches) return done('');
+          if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+          var p = split(path);
+          fetch(url).then(function (r) {
+            if (!r.ok) throw 0;
+            return r.blob();
+          }).then(function (b) {
+            return store(p[0]).then(function (s) { return s.put(at(p[1]), new Response(b)); });
+          }).then(function () { done('ok'); }, function () { done(''); });
+        },
+        drop: function (reciter, names, done) {
+          store(reciter).then(function (s) {
+            return Promise.all(names.split(' ').map(function (n) { return s.delete(at(n)); }));
+          }).then(function () { done('ok'); }, function () { done(''); });
+        }
+      };
+    })();
+
     // the voices that can be downloaded (lib/qibla_web.dart): a list of the texts, and their sounds in a few large parts
     window.voices = (function () {
       var here = {}, player, over; // what is loaded; who waits for the end
@@ -392,7 +434,7 @@
     window.fresh = {
       ask: function (done) {
         fetch('sakinah_sw.js?now=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (t) {
-          var newer = t.indexOf('20261221090414') < 0;
+          var newer = t.indexOf('20261221095001') < 0;
           if (newer && window.loadNew) window.loadNew();
           done(newer);
         }, function () { done(false); });
@@ -542,7 +584,7 @@ addEventListener("message", eventListener);
     if (!window._flutter) {
   window._flutter = {};
 }
-_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.43b54fc2.js"}],"assetManifest":"AssetManifest.bin.60c93e90.json","fontManifest":"FontManifest.1d7bd64a.json","extraAssets":{"NOTICES":"NOTICES.8154901c","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.f09f5468.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.1d7bd64a.json","AssetManifest.bin":"AssetManifest.50d73a6b.bin"}};
+_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.7c4d59f7.js"}],"assetManifest":"AssetManifest.bin.60c93e90.json","fontManifest":"FontManifest.f79c55d8.json","extraAssets":{"NOTICES":"NOTICES.8154901c","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.34bbbb32.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.f79c55d8.json","AssetManifest.bin":"AssetManifest.50d73a6b.bin"}};
 
     // No serviceWorkerSettings: Flutter's own worker would fight with sakinah_sw.js and delay the start by up to 4 s.
     _flutter.loader.load();
