@@ -132002,7 +132002,7 @@ r=A.a([],s)
 for(n=l[3],n=A.cy(n,0,A.dW(5,"count",t.S),n.$ti.i("aY.E")),l=n.$ti,n=new A.az(n,n.gB(0),l.i("az<aj.E>")),l=l.i("aj.E");n.n();){q=n.d
 if(q==null)q=l.a(q)
 r.push(new A.C(B.lk,A.d("\u2022  "+q,p,p,p,p,j.$3(14.5,B.t,o.a?B.p:B.o).aE(1.4),p,p,p),p))}r.push(B.ax)
-r.push(A.d("Open the file when it is downloaded, and tap Install. Everything you have stays.",p,p,p,p,j.$3(13,B.t,o.a?B.i:B.j).aE(1.45),p,p,p))
+r.push(A.d("Sakinah downloads it here, then Android asks to update it. Everything you have stays.",p,p,p,p,j.$3(13,B.t,o.a?B.i:B.j).aE(1.45),p,p,p))
 n=A.H(r,B.G,p,B.d,B.Q,0,B.n)
 return A.jb(A.a([A.bY(B.auD,new A.bdq(a),p),A.fF(B.aum,new A.bdr(a),p)],s),m,n,!0,k)},
 $S:36}
@@ -140226,7 +140226,7 @@ B.acK=new A.q("Which version is it?",!1)
 B.acL=new A.q(null,"Google gave no model for talking.")
 B.GZ=new A.q(null,"No answer came. Try again.")
 B.acR=new A.q(B.lZ,"EVC")
-B.ad_=new A.q("1.0.41",1073741824)
+B.ad_=new A.q("1.0.42",1073741824)
 B.ad0=new A.q(!0,!1)
 B.ad1=new A.q(!0,!0)
 B.ad4=new A.q(B.n_,B.mZ)
