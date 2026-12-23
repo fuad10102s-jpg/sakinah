@@ -3,8 +3,8 @@
   "entries": [
     {
       "url": "app.json",
-      "hash": "b4f9990a",
-      "size": 4651,
+      "hash": "26b21b90",
+      "size": 4770,
       "urlHashed": false
     },
     {
@@ -20,15 +20,15 @@
       "urlHashed": true
     },
     {
-      "url": "assets/FontManifest.b3f90dfe.json",
-      "hash": "b3f90dfe",
+      "url": "assets/FontManifest.5b98eb65.json",
+      "hash": "5b98eb65",
       "size": 265,
       "urlHashed": true
     },
     {
-      "url": "assets/NOTICES.c9b8c350",
-      "hash": "c9b8c350",
-      "size": 1391916,
+      "url": "assets/NOTICES.54d4d32d",
+      "hash": "54d4d32d",
+      "size": 1393660,
       "urlHashed": true
     },
     {
@@ -86,9 +86,9 @@
       "urlHashed": true
     },
     {
-      "url": "assets/fonts/MaterialIcons-Regular.d816179e.otf",
-      "hash": "d816179e",
-      "size": 33884,
+      "url": "assets/fonts/MaterialIcons-Regular.a30b4cd1.otf",
+      "hash": "a30b4cd1",
+      "size": 34032,
       "urlHashed": true
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "228821ca",
+      "hash": "d66d1bb9",
       "size": 14528,
       "urlHashed": false
     },
@@ -147,14 +147,14 @@
     },
     {
       "url": "index.html",
-      "hash": "dcccdaeb",
+      "hash": "d371e798",
       "size": 42788,
       "urlHashed": false
     },
     {
-      "url": "main.dart.722fc198.js",
-      "hash": "722fc198",
-      "size": 4257384,
+      "url": "main.dart.d6d944e1.js",
+      "hash": "d6d944e1",
+      "size": 4266120,
       "urlHashed": true
     },
     {
@@ -171,7 +171,7 @@
     },
     {
       "url": "version.json",
-      "hash": "69c9e50a",
+      "hash": "70a70a7b",
       "size": 94,
       "urlHashed": false
     }
