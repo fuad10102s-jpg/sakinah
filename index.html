@@ -126,7 +126,7 @@
           sign('New version ready · Update', function () { location.reload(); }); // it stays until it is tapped
         }
         sw.addEventListener('message', function (e) {
-          if (!e.data || e.data.build === '1798293138' || !e.data.build) return;
+          if (!e.data || e.data.build === '1798349815' || !e.data.build) return;
           if (e.data.ready) ready(); else if (asked) sign('New version · ' + Math.min(e.data.part, 99) + '%');
         });
         window.loadNew = function () {
@@ -458,12 +458,110 @@
     window.fresh = {
       ask: function (done) {
         fetch('sakinah_sw.js?now=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (t) {
-          var newer = t.indexOf('1798293138') < 0;
+          var newer = t.indexOf('1798349815') < 0;
           if (newer && window.loadNew) window.loadNew();
           done(newer);
         }, function () { done(false); });
       }
     };
+    // the talk by voice with Gemini Live (lib/qibla_web.dart, as LiveVoice in MainActivity.kt does on Android): the
+    // microphone at 16 kHz, the voice of the AI at 24 kHz, and the WebSocket. Half-duplex: while the AI speaks, and 400 ms
+    // after, the microphone is not sent, so that the AI does not hear itself.
+    window.live = (function () {
+      var ctx, stream, source, node, sink, links = {}, next = 1, end = 0, playing = [], quiet, audio, state;
+      function context() {
+        ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+        if (ctx.state !== 'running') ctx.resume().catch(function () {});
+        return ctx;
+      }
+      // a phone lets sound begin only from a tap: the first tap wakes it
+      document.addEventListener('pointerdown', function () { try { context(); } catch (e) {} }, true);
+      function tell(s) { if (state !== s) { state = s; if (audio) audio.state(s); } }
+      return {
+        allow: function (done) {
+          if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return done(false);
+          if (stream && stream.active) return done(true);
+          navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, channelCount: 1 } })
+            .then(function (s) { stream = s; done(true); }, function () { done(false); });
+        },
+        mic: function (each, changed) {
+          try {
+            var c = context(), rate = c.sampleRate / 16000;
+            audio = { each: each, state: changed };
+            state = null;
+            tell('listening');
+            source = c.createMediaStreamSource(stream);
+            node = c.createScriptProcessor(4096, 1, 1);
+            sink = c.createGain();
+            sink.gain.value = 0;
+            node.onaudioprocess = function (e) {
+              if (state !== 'listening' || !audio) return;
+              var x = e.inputBuffer.getChannelData(0), n = Math.floor(x.length / rate), out = new Int16Array(n);
+              for (var i = 0; i < n; i++) {
+                var a = Math.floor(i * rate), b = Math.min(x.length, Math.floor((i + 1) * rate)), sum = 0;
+                for (var j = a; j < b; j++) sum += x[j];
+                var v = sum / Math.max(1, b - a);
+                out[i] = v < 0 ? Math.max(-1, v) * 0x8000 : Math.min(1, v) * 0x7fff;
+              }
+              audio.each(new Uint8Array(out.buffer));
+            };
+            source.connect(node);
+            node.connect(sink);
+            sink.connect(c.destination);
+          } catch (e) {}
+        },
+        micStop: function () {
+          audio = null;
+          try { node.disconnect(); source.disconnect(); sink.disconnect(); } catch (e) {}
+          if (stream) stream.getTracks().forEach(function (t) { t.stop(); });
+          stream = null;
+          this.hush();
+        },
+        play: function (bytes) {
+          try {
+            var c = context(), pcm = new Int16Array(bytes.buffer, bytes.byteOffset, bytes.byteLength >> 1);
+            if (!pcm.length) return;
+            var buf = c.createBuffer(1, pcm.length, 24000), ch = buf.getChannelData(0);
+            for (var i = 0; i < pcm.length; i++) ch[i] = pcm[i] / 0x8000;
+            var s = c.createBufferSource();
+            s.buffer = buf;
+            s.connect(c.destination);
+            end = Math.max(end, c.currentTime + 0.05);
+            s.start(end);
+            end += buf.duration;
+            playing.push(s);
+            s.onended = function () { playing.splice(playing.indexOf(s), 1); };
+            clearTimeout(quiet);
+            tell('speaking');
+            quiet = setTimeout(function () { tell('listening'); }, (end - c.currentTime) * 1000 + 400);
+          } catch (e) {}
+        },
+        hush: function () {
+          playing.forEach(function (s) { try { s.stop(); } catch (e) {} });
+          playing = [];
+          end = 0;
+          clearTimeout(quiet);
+          tell('listening');
+        },
+        // the key goes in the address: a browser cannot give a WebSocket a header of its own (wss: it is encrypted)
+        link: function (url, opened, said, closed) {
+          var id = next++, ws;
+          try { ws = new WebSocket(url); } catch (e) { setTimeout(function () { opened(false); }); return id; }
+          ws.binaryType = 'arraybuffer';
+          links[id] = ws;
+          var open = false;
+          ws.onopen = function () { open = true; opened(true); };
+          ws.onmessage = function (e) {
+            said(typeof e.data === 'string' ? e.data : new TextDecoder().decode(new Uint8Array(e.data)));
+          };
+          ws.onerror = function () { if (!open) opened(false); };
+          ws.onclose = function (e) { delete links[id]; if (!open) opened(false); closed(e.code || 1006, e.reason || ''); };
+          return id;
+        },
+        send: function (id, text) { var ws = links[id]; if (ws && ws.readyState === 1) ws.send(text); },
+        close: function (id) { var ws = links[id]; if (ws) { delete links[id]; try { ws.close(); } catch (e) {} } }
+      };
+    })();
     // the backup file (lib/qibla_web.dart)
     window.files = (function () {
       return {
@@ -608,7 +706,7 @@ addEventListener("message", eventListener);
     if (!window._flutter) {
   window._flutter = {};
 }
-_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.90517944.js"}],"assetManifest":"AssetManifest.bin.60c93e90.json","fontManifest":"FontManifest.16ac4ff7.json","extraAssets":{"NOTICES":"NOTICES.54d4d32d","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.bcdd98ee.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.16ac4ff7.json","AssetManifest.bin":"AssetManifest.50d73a6b.bin"}};
+_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.0295b459.js"}],"assetManifest":"AssetManifest.bin.60c93e90.json","fontManifest":"FontManifest.b4bfa9bb.json","extraAssets":{"NOTICES":"NOTICES.54d4d32d","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.71903ebd.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.b4bfa9bb.json","AssetManifest.bin":"AssetManifest.50d73a6b.bin"}};
 
     // No serviceWorkerSettings: Flutter's own worker would fight with sakinah_sw.js and delay the start by up to 4 s.
     _flutter.loader.load();
