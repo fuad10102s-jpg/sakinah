@@ -126,7 +126,7 @@
           sign('New version ready · Update', function () { location.reload(); }); // it stays until it is tapped
         }
         sw.addEventListener('message', function (e) {
-          if (!e.data || e.data.build === '20261228112540' || !e.data.build) return;
+          if (!e.data || e.data.build === '20261228153925' || !e.data.build) return;
           if (e.data.ready) ready(); else if (asked) sign('New version · ' + Math.min(e.data.part, 99) + '%');
         });
         window.loadNew = function () {
@@ -490,7 +490,7 @@
     window.fresh = {
       ask: function (done) {
         fetch('sakinah_sw.js?now=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (t) {
-          var newer = t.indexOf('20261228112540') < 0;
+          var newer = t.indexOf('20261228153925') < 0;
           if (newer && window.loadNew) window.loadNew();
           done(newer);
         }, function () { done(false); });
@@ -500,7 +500,7 @@
     // microphone at 16 kHz, the voice of the AI at 24 kHz, and the WebSocket. Half-duplex: while the AI speaks, and 400 ms
     // after, the microphone is not sent, so that the AI does not hear itself.
     window.live = (function () {
-      var ctx, stream, source, node, sink, links = {}, next = 1, end = 0, playing = [], quiet, audio, state;
+      var ctx, stream, source, node, sink, links = {}, next = 1, end = 0, playing = [], quiet, audio, state, given = 0;
       function context() {
         ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
         if (ctx.state !== 'running') ctx.resume().catch(function () {});
@@ -509,6 +509,10 @@
       // a phone lets sound begin only from a tap: the first tap wakes it
       document.addEventListener('pointerdown', function () { try { context(); } catch (e) {} }, true);
       function tell(s) { if (state !== s) { state = s; if (audio) audio.state(s); } }
+      // how many samples were heard since the voice was last stopped: the 3D teacher moves her mouth with it
+      setInterval(function () {
+        if (audio && playing.length) audio.played(Math.max(0, Math.round(given - (end - ctx.currentTime + (ctx.outputLatency || 0)) * 24000)));
+      }, 100);
       return {
         allow: function (done) {
           if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return done(false);
@@ -516,10 +520,10 @@
           navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, channelCount: 1 } })
             .then(function (s) { stream = s; done(true); }, function () { done(false); });
         },
-        mic: function (each, changed) {
+        mic: function (each, changed, played) {
           try {
             var c = context(), rate = c.sampleRate / 16000;
-            audio = { each: each, state: changed };
+            audio = { each: each, state: changed, played: played };
             state = null;
             tell('listening');
             source = c.createMediaStreamSource(stream);
@@ -561,6 +565,7 @@
             end = Math.max(end, c.currentTime + 0.05);
             s.start(end);
             end += buf.duration;
+            given += pcm.length;
             playing.push(s);
             s.onended = function () { playing.splice(playing.indexOf(s), 1); };
             clearTimeout(quiet);
@@ -571,7 +576,7 @@
         hush: function () {
           playing.forEach(function (s) { try { s.stop(); } catch (e) {} });
           playing = [];
-          end = 0;
+          end = given = 0;
           clearTimeout(quiet);
           tell('listening');
         },
@@ -738,7 +743,7 @@ addEventListener("message", eventListener);
     if (!window._flutter) {
   window._flutter = {};
 }
-_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.a0904a66.js"}],"assetManifest":"AssetManifest.bin.60c93e90.json","fontManifest":"FontManifest.0e05bd7d.json","extraAssets":{"NOTICES":"NOTICES.54d4d32d","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.31312e78.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.0e05bd7d.json","AssetManifest.bin":"AssetManifest.50d73a6b.bin"}};
+_flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e5029f","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"ff8c68c4930436f8b0e9e18d75e8dd643c4f0c6fc26acb52de6ed7196b05d113"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.f788c681.js"}],"assetManifest":"AssetManifest.bin.16ba6c41.json","fontManifest":"FontManifest.adaabcaf.json","extraAssets":{"NOTICES":"NOTICES.54d4d32d","fonts/MaterialIcons-Regular.otf":"fonts/MaterialIcons-Regular.722b5273.otf","shaders/ink_sparkle.frag":"shaders/ink_sparkle.2dca5ab9.frag","shaders/stretch_effect.frag":"shaders/stretch_effect.ab412f07.frag","FontManifest.json":"FontManifest.adaabcaf.json","AssetManifest.bin":"AssetManifest.e1b04b65.bin"}};
 
     // No serviceWorkerSettings: Flutter's own worker would fight with sakinah_sw.js and delay the start by up to 4 s.
     _flutter.loader.load();

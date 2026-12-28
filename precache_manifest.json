@@ -3,25 +3,25 @@
   "entries": [
     {
       "url": "app.json",
-      "hash": "d2b0324f",
-      "size": 8093,
+      "hash": "d9df0151",
+      "size": 8220,
       "urlHashed": false
     },
     {
-      "url": "assets/AssetManifest.50d73a6b.bin",
-      "hash": "50d73a6b",
-      "size": 638,
+      "url": "assets/AssetManifest.bin.16ba6c41.json",
+      "hash": "16ba6c41",
+      "size": 1202,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.bin.60c93e90.json",
-      "hash": "60c93e90",
-      "size": 854,
+      "url": "assets/AssetManifest.e1b04b65.bin",
+      "hash": "e1b04b65",
+      "size": 900,
       "urlHashed": true
     },
     {
-      "url": "assets/FontManifest.0e05bd7d.json",
-      "hash": "0e05bd7d",
+      "url": "assets/FontManifest.adaabcaf.json",
+      "hash": "adaabcaf",
       "size": 265,
       "urlHashed": true
     },
@@ -35,6 +35,30 @@
       "url": "assets/assets/english.84d1a515.txt",
       "hash": "84d1a515",
       "size": 630694,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/face/LICENSE.d30ae316.txt",
+      "hash": "d30ae316",
+      "size": 2426,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/face/ear.0358f689.bin",
+      "hash": "0358f689",
+      "size": 14352,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/face/face.14a1c743.bin",
+      "hash": "14a1c743",
+      "size": 152822,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/face/face.6039f50a.webp",
+      "hash": "6039f50a",
+      "size": 103426,
       "urlHashed": true
     },
     {
@@ -86,9 +110,9 @@
       "urlHashed": true
     },
     {
-      "url": "assets/fonts/MaterialIcons-Regular.31312e78.otf",
-      "hash": "31312e78",
-      "size": 36592,
+      "url": "assets/fonts/MaterialIcons-Regular.722b5273.otf",
+      "hash": "722b5273",
+      "size": 37168,
       "urlHashed": true
     },
     {
@@ -117,7 +141,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "a032984e",
+      "hash": "f242a08d",
       "size": 14528,
       "urlHashed": false
     },
@@ -147,14 +171,14 @@
     },
     {
       "url": "index.html",
-      "hash": "fb9f6268",
-      "size": 49558,
+      "hash": "457d17af",
+      "size": 49935,
       "urlHashed": false
     },
     {
-      "url": "main.dart.a0904a66.js",
-      "hash": "a0904a66",
-      "size": 4415008,
+      "url": "main.dart.f788c681.js",
+      "hash": "f788c681",
+      "size": 4521812,
       "urlHashed": true
     },
     {
@@ -171,7 +195,7 @@
     },
     {
       "url": "version.json",
-      "hash": "f274dd04",
+      "hash": "7f646392",
       "size": 94,
       "urlHashed": false
     }
