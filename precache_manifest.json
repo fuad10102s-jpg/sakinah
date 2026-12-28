@@ -3,20 +3,20 @@
   "entries": [
     {
       "url": "app.json",
-      "hash": "d9df0151",
-      "size": 8220,
+      "hash": "dffbf804",
+      "size": 8309,
       "urlHashed": false
     },
     {
-      "url": "assets/AssetManifest.bin.16ba6c41.json",
-      "hash": "16ba6c41",
-      "size": 1202,
+      "url": "assets/AssetManifest.9f41863e.bin",
+      "hash": "9f41863e",
+      "size": 900,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.e1b04b65.bin",
-      "hash": "e1b04b65",
-      "size": 900,
+      "url": "assets/AssetManifest.bin.2bf9922d.json",
+      "hash": "2bf9922d",
+      "size": 1202,
       "urlHashed": true
     },
     {
@@ -38,9 +38,9 @@
       "urlHashed": true
     },
     {
-      "url": "assets/assets/face/LICENSE.d30ae316.txt",
-      "hash": "d30ae316",
-      "size": 2426,
+      "url": "assets/assets/face/LICENSE.4602fbb9.txt",
+      "hash": "4602fbb9",
+      "size": 2420,
       "urlHashed": true
     },
     {
@@ -50,15 +50,15 @@
       "urlHashed": true
     },
     {
-      "url": "assets/assets/face/face.14a1c743.bin",
-      "hash": "14a1c743",
-      "size": 152822,
+      "url": "assets/assets/face/face.6a5a2a6d.bin",
+      "hash": "6a5a2a6d",
+      "size": 100562,
       "urlHashed": true
     },
     {
-      "url": "assets/assets/face/face.6039f50a.webp",
-      "hash": "6039f50a",
-      "size": 103426,
+      "url": "assets/assets/face/face.ce4c42e0.webp",
+      "hash": "ce4c42e0",
+      "size": 189406,
       "urlHashed": true
     },
     {
@@ -141,7 +141,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "f242a08d",
+      "hash": "3170e675",
       "size": 14528,
       "urlHashed": false
     },
@@ -171,14 +171,14 @@
     },
     {
       "url": "index.html",
-      "hash": "457d17af",
+      "hash": "ac1da89b",
       "size": 49935,
       "urlHashed": false
     },
     {
-      "url": "main.dart.f788c681.js",
-      "hash": "f788c681",
-      "size": 4521812,
+      "url": "main.dart.ee59c434.js",
+      "hash": "ee59c434",
+      "size": 4515269,
       "urlHashed": true
     },
     {
@@ -195,7 +195,7 @@
     },
     {
       "url": "version.json",
-      "hash": "7f646392",
+      "hash": "129046da",
       "size": 94,
       "urlHashed": false
     }

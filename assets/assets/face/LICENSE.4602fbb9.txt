@@ -1,4 +1,4 @@
-The 3D teacher: the face of Female_Adult_10 and the hijab of Female_Adult_06 of the Microsoft Rocketbox Avatar Library (github.com/microsoft/Microsoft-Rocketbox), put together and made small.
+How the face of the 3D teacher moves, and its depth: taken from Female_Adult_10 and Female_Adult_06 of the Microsoft Rocketbox Avatar Library (github.com/microsoft/Microsoft-Rocketbox).
 
 MIT License
 
