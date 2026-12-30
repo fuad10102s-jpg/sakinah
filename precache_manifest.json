@@ -3,8 +3,8 @@
   "entries": [
     {
       "url": "app.json",
-      "hash": "5dd09ecc",
-      "size": 10814,
+      "hash": "3e9cef78",
+      "size": 10897,
       "urlHashed": false
     },
     {
@@ -141,7 +141,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "f1b85b19",
+      "hash": "2df08624",
       "size": 14528,
       "urlHashed": false
     },
@@ -171,14 +171,14 @@
     },
     {
       "url": "index.html",
-      "hash": "8683068a",
+      "hash": "20804d46",
       "size": 49935,
       "urlHashed": false
     },
     {
-      "url": "main.dart.41b2bf18.js",
-      "hash": "41b2bf18",
-      "size": 4762730,
+      "url": "main.dart.8afba981.js",
+      "hash": "8afba981",
+      "size": 4764252,
       "urlHashed": true
     },
     {
@@ -195,7 +195,7 @@
     },
     {
       "url": "version.json",
-      "hash": "0b39d9ef",
+      "hash": "25e9a8dc",
       "size": 94,
       "urlHashed": false
     }
