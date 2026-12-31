@@ -3,19 +3,19 @@
   "entries": [
     {
       "url": "app.json",
-      "hash": "dacff73f",
-      "size": 12360,
+      "hash": "72144ee8",
+      "size": 12507,
       "urlHashed": false
     },
     {
-      "url": "assets/AssetManifest.54df788f.bin",
-      "hash": "54df788f",
+      "url": "assets/AssetManifest.87ef0a94.bin",
+      "hash": "87ef0a94",
       "size": 900,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.bin.d94f1382.json",
-      "hash": "d94f1382",
+      "url": "assets/AssetManifest.bin.6c391160.json",
+      "hash": "6c391160",
       "size": 1202,
       "urlHashed": true
     },
@@ -50,15 +50,15 @@
       "urlHashed": true
     },
     {
-      "url": "assets/assets/face/face.6a5a2a6d.bin",
-      "hash": "6a5a2a6d",
-      "size": 100562,
+      "url": "assets/assets/face/face.642e11f1.bin",
+      "hash": "642e11f1",
+      "size": 116362,
       "urlHashed": true
     },
     {
-      "url": "assets/assets/face/face.ce4c42e0.webp",
-      "hash": "ce4c42e0",
-      "size": 189406,
+      "url": "assets/assets/face/face.d0d70b48.webp",
+      "hash": "d0d70b48",
+      "size": 190298,
       "urlHashed": true
     },
     {
@@ -141,7 +141,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "6ba7a81b",
+      "hash": "b5cce382",
       "size": 14528,
       "urlHashed": false
     },
@@ -171,14 +171,14 @@
     },
     {
       "url": "index.html",
-      "hash": "884be156",
+      "hash": "b919fda8",
       "size": 49975,
       "urlHashed": false
     },
     {
-      "url": "main.dart.85a8f4fa.js",
-      "hash": "85a8f4fa",
-      "size": 4925020,
+      "url": "main.dart.5b6f6058.js",
+      "hash": "5b6f6058",
+      "size": 4925998,
       "urlHashed": true
     },
     {
@@ -195,7 +195,7 @@
     },
     {
       "url": "version.json",
-      "hash": "e59b87b6",
+      "hash": "d4552cd0",
       "size": 94,
       "urlHashed": false
     }
